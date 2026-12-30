@@ -35,7 +35,7 @@
 
 ## <img src="assets/readme/icons/add.svg" width="20" height="20" alt=""> روابط
 
-[إضافة مشروع](docs/ADDING-A-PROJECT.md) · [دليل النشر](docs/PUBLISHING.md) · [التراخيص والإشعارات](NOTICE.md)
+[إضافة مشروع](docs/ADDING-A-PROJECT.md) · [دليل النشر](docs/PUBLISHING.md) · [التراخيص والإشعارات](NOTICE.md) · [قواعد المستودع](AGENTS.md)
 
 ---
 
