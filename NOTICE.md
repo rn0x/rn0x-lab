@@ -56,6 +56,8 @@
 |---|---|---|
 | audio.cpp (‏0xShug0/audio.cpp) | Apache-2.0 (© ShugoAI LLC) | لا تُرفع التنفيذيات في المستودع؛ يحمّلها `scripts/download_models.py` من إصدار `v0.9.10-preview` |
 | eSpeak-NG وبيانات `espeak-ng-data` | GPLv3+ | لا تُرفع في المستودع؛ يحمّلها السكربت من مستودع eSpeak-NG الرسمي (مطلوبة لـ Kokoro عبر audio.cpp) |
+| ESP32Servo (Kevin Harrington / John K. Bennett) | GNU LGPL | مكتبة سيرفو لـ ESP32 في مشروع `nissan-d22-plate-servo`؛ تُثبَّت من Arduino Library Manager ولا تُضمَّن في المستودع |
+| Arduino-ESP32 core | LGPL-2.1 | نواة ESP32 في Arduino IDE؛ تُثبَّت من Arduino Boards Manager ولا تُضمَّن في المستودع |
 | الحزم البرمجية (transcribe-cpp، tinyasr، faster-whisper، sherpa-onnx، vosk، onnxruntime، cactus-compute، llama-cpp-python، coqui-tts، …) | تراخيص مفتوحة خاصة بكل حزمة | تُثبَّت عبر pip ولا يُعاد توزيعها هنا |
 | مشروع `tiny-voca-arabic-space` (app.py، tiny_voca_ar، catt_tashkeel) | Apache-2.0 | نسخة من مساحة العرض/المصدر العامَّة لـ oddadmix؛ الأوزان مستبعدة |
 
@@ -66,6 +68,7 @@
 | FLEURS (Google) — 60 مقطعًا (30 `ar_eg` + 30 `en_us`) | CC BY 4.0 | مضمّنة في `speech-to-text-asr/audio/` لإعادة إنتاج القياس؛ المصدر: `google/fleurs` |
 | نصوص الاختبار في `text-to-speech/scripts/prompts.json` | من إعداد المشروع | مرخّصة CC BY 4.0 ضمن محتوى المكتبة |
 | العيّنات الصوتية المرجعية من `audarai/Audar-TTS-V1-Flash` (`samples/`) | تخضع لترخيص النموذج | يحمّلها السكربت إلى `models/audar-flash/samples/` |
+| صور وفيديو مشروع `nissan-d22-plate-servo` | CC BY 4.0 | من إنتاج صاحب المستودع ضمن محتوى المكتبة |
 
 ## 5) الخطوط
 

@@ -1,0 +1,7 @@
+{
+  "name": "Nissan D22 Plate Servo",
+  "subtitle": "esp32 · servo · iot",
+  "description": "التحكم بلوحة سيارة نيسان ددسن D22 عبر سيرفو RDS3218 ولوحة ESP32 مع صفحة تحكم عبر الواي فاي.",
+  "page": false,
+  "order": 3
+}
