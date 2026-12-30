@@ -15,7 +15,6 @@
 
 - **الموقع:** [lab.i8x.net](https://lab.i8x.net/)
 - **المستودع:** [github.com/rn0x/rn0x-lab](https://github.com/rn0x/rn0x-lab)
-- **المواضيع:** `speech-to-text` · `text-to-speech` · `asr` · `tts` · `arabic-nlp` · `cpu-inference` · `benchmark` · `reproducible-research`
 
 ## <img src="assets/readme/icons/projects.svg" width="22" height="22" alt=""> المشاريع
 

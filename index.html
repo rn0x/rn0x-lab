@@ -4,10 +4,10 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>rn0x-lab — مكتبة rn0x التقنية</title>
-<meta name="description" content="مكتبة rn0x التقنية: تجارب وقياسات وأكواد وتقارير تفاعلية قابلة لإعادة الإنتاج — ASR Lab 2026 ونَبْر لتحويل النص إلى كلام.">
+<meta name="description" content="مكتبة rn0x التقنية: مستودع شخصي للمشاريع والتجارب والأكواد والملفات والنتائج في مكان واحد.">
 <meta name="theme-color" content="#060911">
 <meta property="og:title" content="rn0x-lab — مكتبة rn0x التقنية">
-<meta property="og:description" content="تجارب وقياسات وتقارير تفاعلية قابلة لإعادة الإنتاج: ASR Lab 2026 ونَبْر TTS.">
+<meta property="og:description" content="مكتبة rn0x التقنية: مستودع شخصي للمشاريع والتجارب والأكواد والملفات والنتائج في مكان واحد.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://lab.i8x.net/">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230b1220'/%3E%3Cpath d='M14 44V20h7l12 15V20h7v24h-7L21 29v15z' fill='%235eead4'/%3E%3Ccircle cx='47' cy='40' r='5' fill='%23fbbf24'/%3E%3C/svg%3E">
@@ -16,11 +16,9 @@
 <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
 :root{
-  --bg:#060911; --bg-2:#0a1020; --panel:#0e1628; --panel-2:#111c33;
-  --line:rgba(148,163,184,.16); --line-strong:rgba(148,163,184,.28);
+  --bg:#060911; --panel:#0e1628; --line:rgba(148,163,184,.16); --line-strong:rgba(148,163,184,.28);
   --text:#e8eef7; --muted:#94a3b8; --dim:#64748b;
-  --teal:#5eead4; --sky:#7dd3fc; --amber:#fbbf24; --coral:#fb923c;
-  --radius:20px; --maxw:1120px;
+  --teal:#5eead4; --sky:#7dd3fc; --amber:#fbbf24;
   --font:"IBM Plex Sans Arabic","Segoe UI",Tahoma,Arial,sans-serif;
   --mono:"JetBrains Mono",ui-monospace,Consolas,monospace;
 }
@@ -29,17 +27,16 @@ html{scroll-behavior:smooth}
 body{
   margin:0; color:var(--text); font-family:var(--font); line-height:1.75;
   background:
-    radial-gradient(900px 520px at 85% -8%, rgba(94,234,212,.12), transparent 62%),
-    radial-gradient(820px 480px at 8% 4%, rgba(125,211,252,.10), transparent 60%),
-    radial-gradient(700px 420px at 50% 112%, rgba(251,191,36,.07), transparent 60%),
+    radial-gradient(900px 520px at 85% -8%, rgba(94,234,212,.11), transparent 62%),
+    radial-gradient(820px 480px at 8% 4%, rgba(125,211,252,.09), transparent 60%),
+    radial-gradient(700px 420px at 50% 112%, rgba(251,191,36,.06), transparent 60%),
     var(--bg);
   -webkit-font-smoothing:antialiased;
 }
 a{color:inherit; text-decoration:none}
-.wrap{max-width:var(--maxw); margin-inline:auto; padding-inline:22px}
+.wrap{max-width:1040px; margin-inline:auto; padding-inline:22px}
 ::selection{background:rgba(94,234,212,.28)}
 
-/* header */
 header.top{
   position:sticky; top:0; z-index:20;
   background:rgba(6,9,17,.78); backdrop-filter:blur(12px);
@@ -62,8 +59,7 @@ nav.links a:hover{color:var(--text); background:rgba(148,163,184,.10)}
 nav.links a.ext{color:var(--teal); border:1px solid rgba(94,234,212,.25)}
 nav.links a.ext:hover{background:rgba(94,234,212,.10)}
 
-/* hero */
-.hero{padding:78px 0 44px; position:relative}
+.hero{padding:84px 0 38px}
 .eyebrow{
   display:inline-flex; align-items:center; gap:9px; font-size:.82rem; color:var(--teal);
   border:1px solid rgba(94,234,212,.28); background:rgba(94,234,212,.07);
@@ -71,104 +67,87 @@ nav.links a.ext:hover{background:rgba(94,234,212,.10)}
 }
 .eyebrow .dot{width:7px; height:7px; border-radius:50%; background:var(--teal); box-shadow:0 0 0 4px rgba(94,234,212,.15)}
 h1{
-  font-size:clamp(2.15rem, 5.6vw, 3.9rem); line-height:1.2; margin:22px 0 14px;
+  font-size:clamp(2.1rem, 5.2vw, 3.5rem); line-height:1.25; margin:22px 0 16px;
   font-weight:700; letter-spacing:-.02em;
 }
 h1 .grad{
   background:linear-gradient(100deg, var(--teal), var(--sky) 55%, var(--amber));
   -webkit-background-clip:text; background-clip:text; color:transparent;
 }
-.lede{max-width:66ch; color:var(--muted); font-size:clamp(1.02rem, 1.6vw, 1.18rem); margin:0 0 30px}
-.stats{display:flex; flex-wrap:wrap; gap:12px; margin:0; padding:0; list-style:none}
-.stats li{
-  border:1px solid var(--line); background:rgba(14,22,40,.62); border-radius:14px;
-  padding:10px 16px; display:flex; align-items:baseline; gap:8px; font-size:.88rem; color:var(--muted);
-}
-.stats b{font-family:var(--mono); color:var(--text); font-size:1.02rem; font-weight:600}
+.lede{max-width:64ch; color:var(--muted); font-size:clamp(1.02rem, 1.6vw, 1.15rem); margin:0}
 
-/* section headings */
-.sec{padding:26px 0 8px}
-.sec-head{display:flex; align-items:end; justify-content:space-between; gap:16px; margin-bottom:22px; flex-wrap:wrap}
-.sec-head h2{font-size:clamp(1.35rem, 2.8vw, 1.9rem); margin:0; font-weight:700; letter-spacing:-.01em}
-.sec-head p{margin:0; color:var(--dim); font-size:.92rem}
+section.sec{padding:34px 0 4px}
+.sec-head{display:flex; align-items:end; justify-content:space-between; gap:16px; margin-bottom:18px; flex-wrap:wrap}
+.sec-head h2{font-size:clamp(1.3rem, 2.6vw, 1.7rem); margin:0; font-weight:700; letter-spacing:-.01em}
+.sec-head p{margin:0; color:var(--dim); font-size:.9rem}
 
-/* project cards */
-.projects{display:grid; grid-template-columns:repeat(2, minmax(0,1fr)); gap:20px}
-.card{
-  position:relative; display:flex; flex-direction:column; gap:16px;
-  background:linear-gradient(170deg, rgba(17,28,51,.92), rgba(10,16,32,.92));
-  border:1px solid var(--line); border-radius:var(--radius); padding:26px 26px 22px;
-  overflow:hidden; transition:transform .18s ease, border-color .18s ease, box-shadow .18s ease;
+/* index list of projects */
+.index{list-style:none; margin:0; padding:0; display:flex; flex-direction:column; gap:12px}
+.index li{
+  display:flex; align-items:center; gap:18px; padding:20px 22px;
+  border:1px solid var(--line); border-radius:16px;
+  background:linear-gradient(170deg, rgba(17,28,51,.72), rgba(10,16,32,.72));
+  transition:border-color .15s, transform .15s, background .15s;
 }
-.card::before{
-  content:""; position:absolute; inset-inline:0; top:0; height:3px;
-  background:linear-gradient(90deg, transparent, var(--accent, var(--teal)), transparent);
-  opacity:.85;
+.index li:hover{border-color:var(--line-strong); transform:translateY(-2px)}
+.index .num{font-family:var(--mono); font-size:.78rem; color:var(--dim); letter-spacing:.08em; flex:0 0 auto}
+.index .info{flex:1; min-width:0}
+.index .title{display:flex; align-items:baseline; gap:10px; flex-wrap:wrap}
+.index .title strong{font-size:1.18rem; font-weight:600}
+.index .title span{font-family:var(--mono); font-size:.76rem; color:var(--dim); direction:ltr}
+.index p{margin:2px 0 0; color:var(--muted); font-size:.92rem}
+.index .go{
+  flex:0 0 auto; display:inline-flex; align-items:center; gap:8px;
+  font-size:.88rem; font-weight:600; color:var(--teal);
+  border:1px solid rgba(94,234,212,.28); padding:8px 14px; border-radius:10px;
+  background:rgba(94,234,212,.06); transition:background .15s;
 }
-.card:hover{transform:translateY(-3px); border-color:var(--line-strong); box-shadow:0 18px 50px -22px rgba(0,0,0,.8)}
-.card.asr{--accent:var(--teal)}
-.card.tts{--accent:var(--amber)}
-.card-top{display:flex; align-items:center; justify-content:space-between; gap:12px}
-.num{font-family:var(--mono); font-size:.8rem; color:var(--dim); letter-spacing:.08em}
-.badge{
-  font-size:.74rem; font-weight:600; padding:3px 10px; border-radius:999px;
-  color:var(--accent); border:1px solid color-mix(in srgb, var(--accent) 38%, transparent);
-  background:color-mix(in srgb, var(--accent) 9%, transparent);
-}
-.card h3{margin:0; font-size:1.55rem; font-weight:700; line-height:1.35}
-.card h3 .en{display:block; font-family:var(--mono); font-size:.8rem; font-weight:500; color:var(--accent); letter-spacing:.01em; margin-top:4px; direction:ltr; text-align:right}
-.card p{margin:0; color:var(--muted); font-size:.96rem}
-.tags{display:flex; flex-wrap:wrap; gap:7px; margin:0; padding:0; list-style:none}
-.tags li{
-  font-family:var(--mono); font-size:.72rem; color:var(--muted); direction:ltr;
-  border:1px solid var(--line); background:rgba(148,163,184,.06); border-radius:8px; padding:3px 9px;
-}
-.mini{
-  display:grid; grid-template-columns:repeat(3, 1fr); gap:1px; margin-top:2px;
-  border:1px solid var(--line); border-radius:14px; overflow:hidden; background:var(--line);
-}
-.mini div{background:rgba(8,13,25,.72); padding:11px 12px; text-align:center}
-.mini b{display:block; font-family:var(--mono); font-size:1.02rem; color:var(--text); line-height:1.5}
-.mini span{font-size:.74rem; color:var(--dim)}
-.actions{display:flex; gap:10px; flex-wrap:wrap; margin-top:auto; padding-top:6px}
-.btn{
-  display:inline-flex; align-items:center; justify-content:center; gap:8px;
-  font-weight:600; font-size:.92rem; padding:11px 18px; border-radius:12px;
-  border:1px solid transparent; transition:background .15s, border-color .15s, transform .15s;
-}
-.btn.primary{background:linear-gradient(135deg, color-mix(in srgb, var(--accent) 88%, #fff 0%), color-mix(in srgb, var(--accent) 72%, #000 12%)); color:#04121a}
-.card.tts .btn.primary{color:#1c1204}
-.btn.primary:hover{filter:brightness(1.06)}
-.btn.ghost{color:var(--muted); border-color:var(--line-strong)}
-.btn.ghost:hover{color:var(--text); background:rgba(148,163,184,.08)}
-.btn:focus-visible, a:focus-visible{outline:2px solid var(--teal); outline-offset:3px; border-radius:12px}
+.index li:hover .go{background:rgba(94,234,212,.12)}
+.index li.tts .go{color:var(--amber); border-color:rgba(251,191,36,.28); background:rgba(251,191,36,.06)}
+.index li.tts:hover .go{background:rgba(251,191,36,.12)}
+.index .sub{display:block; margin-top:8px; font-size:.82rem; color:var(--dim)}
+.index .sub a{color:var(--muted); border-bottom:1px dotted rgba(148,163,184,.4)}
+.index .sub a:hover{color:var(--teal)}
 
-/* quick strip */
-.strip{
-  margin-top:38px; display:grid; grid-template-columns:repeat(3, minmax(0,1fr)); gap:16px;
-}
-.strip .cell{
+/* about grid */
+.about{display:grid; grid-template-columns:repeat(3, minmax(0,1fr)); gap:16px}
+.about .cell{
   border:1px dashed var(--line-strong); border-radius:16px; padding:18px 20px;
   background:rgba(10,16,32,.45);
 }
-.strip h4{margin:0 0 4px; font-size:.98rem; font-weight:600; display:flex; align-items:center; gap:8px}
-.strip h4 i{font-style:normal; font-family:var(--mono); color:var(--teal); font-size:.8rem}
-.strip p{margin:0; color:var(--muted); font-size:.86rem}
-.strip a{color:var(--sky); border-bottom:1px dotted rgba(125,211,252,.5)}
-.strip a:hover{color:var(--teal)}
+.about h3{margin:0 0 6px; font-size:.98rem; font-weight:600; display:flex; align-items:center; gap:9px}
+.about h3 i{font-style:normal; font-family:var(--mono); color:var(--teal); font-size:.78rem}
+.about p{margin:0; color:var(--muted); font-size:.88rem}
 
-/* footer */
-footer{margin-top:64px; border-top:1px solid var(--line); padding:30px 0 44px; color:var(--dim); font-size:.86rem}
-footer .row{display:flex; align-items:center; justify-content:space-between; gap:18px; flex-wrap:wrap}
-footer .lic{display:flex; flex-wrap:wrap; gap:6px 14px; align-items:center}
-footer a{color:var(--muted); border-bottom:1px solid transparent}
-footer a:hover{color:var(--teal); border-color:rgba(94,234,212,.4)}
+/* links strip */
+.links-row{
+  display:flex; flex-wrap:wrap; gap:8px 22px; align-items:center;
+  border-top:1px solid var(--line); border-bottom:1px solid var(--line);
+  padding:16px 0; margin-top:34px; font-size:.9rem; color:var(--muted);
+}
+.links-row a{color:var(--muted); border-bottom:1px dotted rgba(148,163,184,.4); transition:color .15s}
+.links-row a:hover{color:var(--teal); border-color:rgba(94,234,212,.5)}
+.links-row .sep{color:var(--dim)}
+
+footer{
+  margin-top:0; padding:26px 0 44px; color:var(--dim); font-size:.85rem;
+}
+footer .row{display:flex; align-items:center; justify-content:space-between; gap:16px; flex-wrap:wrap}
+footer .lic{display:flex; flex-wrap:wrap; gap:6px 12px; align-items:center}
+footer a{color:var(--muted)}
+footer a:hover{color:var(--teal)}
 footer .mono{font-family:var(--mono); font-size:.8rem}
-@media (max-width: 820px){
-  .projects{grid-template-columns:1fr}
-  .strip{grid-template-columns:1fr}
-  .hero{padding:54px 0 30px}
+
+a:focus-visible{outline:2px solid var(--teal); outline-offset:3px; border-radius:10px}
+
+@media (max-width: 760px){
+  .about{grid-template-columns:1fr}
+  .hero{padding:56px 0 26px}
   nav.links a:not(.ext){display:none}
+  .index li{flex-wrap:wrap; gap:10px 14px; padding:18px}
+  .index .info{flex-basis:100%; order:2}
+  .index .num{order:1}
+  .index .go{order:1; margin-inline-start:auto}
 }
 @media (prefers-reduced-motion: reduce){
   *{transition:none !important; scroll-behavior:auto !important}
@@ -185,7 +164,7 @@ footer .mono{font-family:var(--mono); font-size:.8rem}
     </a>
     <nav class="links" aria-label="التنقل الرئيسي">
       <a href="#projects">المشاريع</a>
-      <a href="#inside">داخل المكتبة</a>
+      <a href="#about">عن المكتبة</a>
       <a class="ext" href="https://github.com/rn0x/rn0x-lab" rel="noopener" target="_blank">GitHub ↗</a>
     </nav>
   </div>
@@ -195,18 +174,11 @@ footer .mono{font-family:var(--mono); font-size:.8rem}
   <section class="hero">
     <div class="wrap">
       <span class="eyebrow"><span class="dot" aria-hidden="true"></span> مكتبة تقنية شخصية · 2026</span>
-      <h1>أرشيف التجارب التقنية،<br><span class="grad">بأرقام قابلة للتتبع.</span></h1>
+      <h1>مكتبة rn0x <span class="grad">التقنية</span></h1>
       <p class="lede">
-        كل مشروع هنا تجربة مستقلة موثّقة من الصفر: الفكرة، المنهجية، الأكواد، البيانات الخام،
-        والنتائج في تقرير تفاعلي يعمل دون خادم. النماذج الثقيلة لا تُخزَّن في المستودع —
-        لكل مشروع دليل وسكربت يستعيدها بأمر واحد.
+        مساحة شخصية أجمع فيها المشاريع والتجارب والأكواد والملفات والنتائج التي أعمل عليها
+        وأحتاج الرجوع إليها. لكل مشروع مساره المستقل داخل المستودع وصفحته الخاصة.
       </p>
-      <ul class="stats" aria-label="إحصاءات المكتبة">
-        <li><b>2</b> مشروعان منشوران</li>
-        <li><b>34</b> تشغيل تقييم</li>
-        <li><b>CPU</b> فقط · دون GPU</li>
-        <li><b>100%</b> قابل لإعادة الإنتاج</li>
-      </ul>
     </div>
   </section>
 
@@ -214,105 +186,59 @@ footer .mono{font-family:var(--mono); font-size:.8rem}
     <div class="wrap">
       <div class="sec-head">
         <h2>المشاريع</h2>
-        <p>افتح التقرير التفاعلي مباشرة، أو تصفّح الكود والبيانات على GitHub.</p>
+        <p>فهرس المشاريع المنشورة حاليًا.</p>
       </div>
-
-      <div class="projects">
-        <!-- ASR Lab -->
-        <article class="card asr">
-          <div class="card-top">
-            <span class="num">01 / ASR</span>
-            <span class="badge">تقرير تفاعلي</span>
+      <ol class="index">
+        <li class="asr">
+          <span class="num">01</span>
+          <div class="info">
+            <div class="title"><strong>ASR Lab 2026</strong><span>speech-to-text</span></div>
+            <p>تقييم عملي لنماذج تحويل الكلام إلى نص بالعربية والإنجليزية.</p>
+            <span class="sub">التفاصيل داخل المشروع · <a href="https://github.com/rn0x/rn0x-lab/tree/main/speech-to-text-asr" target="_blank" rel="noopener">المجلد على GitHub</a></span>
           </div>
-          <h3>
-            ASR Lab 2026
-            <span class="en">speech-to-text · arabic + english</span>
-          </h3>
-          <p>
-            تقييم عملي مستقل لنماذج تحويل الكلام إلى نص الخفيفة على المعالج: WER/CER،
-            السرعة ×الزمن الحقيقي، ذروة الذاكرة، مع أمثلة حقيقية من FLEURS وتمييز الأخطاء
-            كلمةً بكلمة.
-          </p>
-          <ul class="tags" aria-label="وسوم المشروع">
-            <li>26 runs</li><li>FLEURS ar_eg · en_us</li><li>WER · CER</li><li>RTFx</li><li>CPU-only</li>
-          </ul>
-          <div class="mini" aria-label="أرقام مختارة">
-            <div><b>2.87%</b><span>أفضل WER عربي</span></div>
-            <div><b>31 MB</b><span>أخف نموذج · TinyASR</span></div>
-            <div><b>60</b><span>مقطعًا موحّدًا</span></div>
+          <a class="go" href="./speech-to-text-asr/">فتح الصفحة <span aria-hidden="true">←</span></a>
+        </li>
+        <li class="tts">
+          <span class="num">02</span>
+          <div class="info">
+            <div class="title"><strong>نَبْر — Text-to-Speech</strong><span>speech synthesis</span></div>
+            <p>اختبار عملي لنماذج تحويل النص إلى كلام بالعربية والإنجليزية.</p>
+            <span class="sub">التفاصيل داخل المشروع · <a href="https://github.com/rn0x/rn0x-lab/tree/main/text-to-speech" target="_blank" rel="noopener">المجلد على GitHub</a></span>
           </div>
-          <div class="actions">
-            <a class="btn primary" href="./speech-to-text-asr/">افتح التقرير <span aria-hidden="true">←</span></a>
-            <a class="btn ghost" href="https://github.com/rn0x/rn0x-lab/tree/main/speech-to-text-asr" target="_blank" rel="noopener">الأكواد والبيانات ↗</a>
-          </div>
-        </article>
-
-        <!-- Nabr TTS -->
-        <article class="card tts">
-          <div class="card-top">
-            <span class="num">02 / TTS</span>
-            <span class="badge">تقرير تفاعلي</span>
-          </div>
-          <h3>
-            نَبْر — Text-to-Speech
-            <span class="en">nabr · arabic + english · cpu</span>
-          </h3>
-          <p>
-            اختبار ثمانية نماذج TTS خفيفة على CPU فقط: 45 عيّنة صوتية موحّدة، مختبر استماع
-            تفاعلي، قياس WER بآسر آلي، السرعة، الذاكرة، وتردد الصوت الأساسي F0 — مع توصيات
-            عملية لكل استخدام.
-          </p>
-          <ul class="tags" aria-label="وسوم المشروع">
-            <li>8 models</li><li>45 clips</li><li>WER · RTF</li><li>F0</li><li>CPU-only</li>
-          </ul>
-          <div class="mini" aria-label="أرقام مختارة">
-            <div><b>2.5×</b><span>Phonon 40M · الأفضل للعربية</span></div>
-            <div><b>286 MB</b><span>Supertonic 3 · الأخف</span></div>
-            <div><b>55</b><span>ملفًا صوتيًا</span></div>
-          </div>
-          <div class="actions">
-            <a class="btn primary" href="./text-to-speech/">افتح التقرير <span aria-hidden="true">←</span></a>
-            <a class="btn ghost" href="https://github.com/rn0x/rn0x-lab/tree/main/text-to-speech" target="_blank" rel="noopener">الأكواد والبيانات ↗</a>
-          </div>
-        </article>
-      </div>
-
-      <div class="strip" id="inside">
-        <div class="cell">
-          <h4><i>01</i> تقرير تفاعلي</h4>
-          <p>صفحة واحدة ثابتة: جداول، رسوم، مقارنات، ومختبر استماع — تعمل محليًا ومن GitHub Pages.</p>
-        </div>
-        <div class="cell">
-          <h4><i>02</i> بيانات خام</h4>
-          <p>كل رقم في التقرير مولّد من ملفات JSON في <code>results/</code>، وكل التغييرات على السكربتات موثّقة.</p>
-        </div>
-        <div class="cell">
-          <h4><i>03</i> استعادة النماذج</h4>
-          <p>الأوزان الثقيلة خارج Git: سكربت تحميل لكل مشروع مع دليل <code>MODELS.md</code> بالمصادر والأحجام والتراخيص.</p>
-        </div>
-      </div>
+          <a class="go" href="./text-to-speech/">فتح الصفحة <span aria-hidden="true">←</span></a>
+        </li>
+      </ol>
     </div>
   </section>
 
-  <section class="sec" style="padding-bottom:6px">
+  <section class="sec" id="about">
     <div class="wrap">
       <div class="sec-head">
-        <h2>المكتبة كمرجع</h2>
-        <p>للإضافة والتوسعة: دليل المشروع الجديد، تراخيص الطرف الثالث، وسياسة النشر.</p>
+        <h2>عن المكتبة</h2>
       </div>
-      <div class="strip" style="margin-top:0">
+      <div class="about">
         <div class="cell">
-          <h4><i>+</i> أضف مشروعًا</h4>
-          <p>القواعد والقوالب خطوة بخطوة في <a href="https://github.com/rn0x/rn0x-lab/blob/main/docs/ADDING-A-PROJECT.md" target="_blank" rel="noopener">دليل إضافة مشروع</a>.</p>
+          <h3><i>01</i> مشروع لكل مجلد</h3>
+          <p>كل مشروع يجمع صفحته وأكواده ونتائجه وملفاته في مجلد واحد مستقل داخل المستودع.</p>
         </div>
         <div class="cell">
-          <h4><i>§</i> التراخيص</h4>
-          <p>الكود <a href="https://github.com/rn0x/rn0x-lab/blob/main/LICENSE" target="_blank" rel="noopener">MIT</a> · المحتوى <a href="https://github.com/rn0x/rn0x-lab/blob/main/LICENSE-CONTENT" target="_blank" rel="noopener">CC BY 4.0</a> · النماذج لأصحابها في <a href="https://github.com/rn0x/rn0x-lab/blob/main/NOTICE.md" target="_blank" rel="noopener">NOTICE</a>.</p>
+          <h3><i>02</i> ملفات قابلة للرجوع</h3>
+          <p>الأكواد والبيانات والنتائج والتقارير محفوظة في المستودع، ولكل صفحة تفاصيل مشروعها.</p>
         </div>
         <div class="cell">
-          <h4><i>↗</i> النشر</h4>
-          <p>GitHub Pages + دومين <span class="mono">lab.i8x.net</span> — الخطوات في <a href="https://github.com/rn0x/rn0x-lab/blob/main/docs/PUBLISHING.md" target="_blank" rel="noopener">دليل النشر</a>.</p>
+          <h3><i>03</i> استعادة الملفات الكبيرة</h3>
+          <p>ما لا يُرفع إلى Git من نماذج أو بيانات ثقيلة يُحفظ بدليل وسكربت داخل المشروع.</p>
         </div>
+      </div>
+
+      <div class="links-row">
+        <a href="https://github.com/rn0x/rn0x-lab" target="_blank" rel="noopener">المستودع على GitHub ↗</a>
+        <span class="sep">·</span>
+        <a href="https://github.com/rn0x/rn0x-lab/blob/main/docs/ADDING-A-PROJECT.md" target="_blank" rel="noopener">دليل إضافة مشروع</a>
+        <span class="sep">·</span>
+        <a href="https://github.com/rn0x/rn0x-lab/blob/main/docs/PUBLISHING.md" target="_blank" rel="noopener">دليل النشر</a>
+        <span class="sep">·</span>
+        <a href="https://github.com/rn0x/rn0x-lab/blob/main/NOTICE.md" target="_blank" rel="noopener">التراخيص والإشعارات</a>
       </div>
     </div>
   </section>
@@ -324,11 +250,9 @@ footer .mono{font-family:var(--mono); font-size:.8rem}
       <div class="lic">
         <span>© 2026 <b style="color:var(--text);font-weight:600">rn0x</b></span>
         <span>·</span>
-        <span>rn0x-lab · مكتبة شخصية مرجعية</span>
+        <span>rn0x-lab · مكتبة تقنية شخصية</span>
       </div>
       <div class="lic">
-        <a href="https://github.com/rn0x/rn0x-lab" target="_blank" rel="noopener">المستودع ↗</a>
-        <span>·</span>
         <a href="https://github.com/rn0x/rn0x-lab/blob/main/LICENSE" target="_blank" rel="noopener">MIT</a>
         <span>·</span>
         <a href="https://github.com/rn0x/rn0x-lab/blob/main/LICENSE-CONTENT" target="_blank" rel="noopener">CC BY 4.0</a>
