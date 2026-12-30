@@ -27,9 +27,9 @@
       <stop offset="0.6" stop-color="#7dd3fc" stop-opacity="0.45"/>
       <stop offset="1" stop-color="#fbbf24" stop-opacity="0"/>
     </linearGradient>
-    <linearGradient id="barGrad" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0" stop-color="#7dd3fc"/>
-      <stop offset="1" stop-color="#5eead4"/>
+    <linearGradient id="winBg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0e1a2f"/>
+      <stop offset="1" stop-color="#0a1324"/>
     </linearGradient>
     <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
       <path d="M40 0H0V40" fill="none" stroke="#7dd3fc" stroke-opacity="0.055" stroke-width="1"/>
@@ -43,41 +43,34 @@
     <circle cx="1080" cy="30" r="330" fill="url(#glowTeal)"/>
     <circle cx="140" cy="360" r="300" fill="url(#glowAmber)"/>
 
-    <!-- right-side signal artwork -->
+    <!-- neutral repository-window artwork -->
     <g>
-      <circle cx="1040" cy="170" r="92" fill="none" stroke="#5eead4" stroke-opacity="0.09" stroke-width="1"/>
-      <circle cx="1040" cy="170" r="142" fill="none" stroke="#5eead4" stroke-opacity="0.06" stroke-width="1"/>
-      <circle cx="1040" cy="170" r="192" fill="none" stroke="#5eead4" stroke-opacity="0.045" stroke-width="1"/>
-      <line x1="812" y1="170" x2="1236" y2="170" stroke="#5eead4" stroke-opacity="0.14" stroke-width="1"/>
-      <g fill="url(#barGrad)" opacity="0.62">
-        <rect x="822" y="158" width="6" height="24" rx="3"/>
-        <rect x="836" y="146" width="6" height="48" rx="3"/>
-        <rect x="850" y="132" width="6" height="76" rx="3"/>
-        <rect x="864" y="112" width="6" height="116" rx="3"/>
-        <rect x="878" y="138" width="6" height="64" rx="3"/>
-        <rect x="892" y="104" width="6" height="132" rx="3"/>
-        <rect x="906" y="76" width="6" height="188" rx="3"/>
-        <rect x="920" y="100" width="6" height="140" rx="3"/>
-        <rect x="934" y="126" width="6" height="88" rx="3"/>
-        <rect x="948" y="84" width="6" height="172" rx="3"/>
-        <rect x="962" y="58" width="6" height="224" rx="3"/>
-        <rect x="976" y="104" width="6" height="132" rx="3"/>
-        <rect x="990" y="72" width="6" height="196" rx="3"/>
-        <rect x="1004" y="96" width="6" height="148" rx="3"/>
-        <rect x="1018" y="128" width="6" height="84" rx="3"/>
-        <rect x="1032" y="66" width="6" height="208" rx="3"/>
-        <rect x="1046" y="44" width="6" height="252" rx="3" fill="#fbbf24" opacity="0.85"/>
-        <rect x="1060" y="88" width="6" height="164" rx="3"/>
-        <rect x="1074" y="118" width="6" height="104" rx="3"/>
-        <rect x="1088" y="80" width="6" height="180" rx="3"/>
-        <rect x="1102" y="108" width="6" height="124" rx="3"/>
-        <rect x="1116" y="134" width="6" height="72" rx="3"/>
-        <rect x="1130" y="94" width="6" height="152" rx="3"/>
-        <rect x="1144" y="124" width="6" height="92" rx="3"/>
-        <rect x="1158" y="142" width="6" height="56" rx="3"/>
-        <rect x="1172" y="118" width="6" height="104" rx="3"/>
-        <rect x="1186" y="150" width="6" height="40" rx="3"/>
-        <rect x="1200" y="158" width="6" height="24" rx="3"/>
+      <rect x="828" y="66" width="392" height="208" rx="18" fill="url(#winBg)" stroke="#22324c" stroke-width="1.5"/>
+      <circle cx="854" cy="90" r="5" fill="#f87171" opacity="0.75"/>
+      <circle cx="872" cy="90" r="5" fill="#fbbf24" opacity="0.75"/>
+      <circle cx="890" cy="90" r="5" fill="#5eead4" opacity="0.75"/>
+      <text x="1196" y="95" text-anchor="end" font-family="'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="12" fill="#6b819c">~/rn0x-lab</text>
+      <line x1="846" y1="108" x2="1202" y2="108" stroke="#1c2c45" stroke-width="1"/>
+
+      <g font-family="'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="15">
+        <rect x="854" y="132" width="9" height="9" rx="2.5" fill="#5eead4"/>
+        <text x="876" y="142" fill="#e2e8f0">projects/</text>
+
+        <rect x="854" y="164" width="9" height="9" rx="2.5" fill="#7dd3fc"/>
+        <text x="876" y="174" fill="#b8c6da">scripts/</text>
+
+        <rect x="854" y="196" width="9" height="9" rx="2.5" fill="#fbbf24"/>
+        <text x="876" y="206" fill="#b8c6da">docs/</text>
+
+        <rect x="854" y="228" width="9" height="9" rx="2.5" fill="#8ea3bf"/>
+        <text x="876" y="238" fill="#b8c6da">assets/</text>
+      </g>
+
+      <g font-family="'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="12" fill="#5a708c">
+        <text x="1198" y="142" text-anchor="end">folders</text>
+        <text x="1198" y="174" text-anchor="end">code</text>
+        <text x="1198" y="206" text-anchor="end">guides</text>
+        <text x="1198" y="238" text-anchor="end">media</text>
       </g>
     </g>
 
@@ -89,7 +82,7 @@
     <text x="184" y="130" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="56" font-weight="700" letter-spacing="-1.5" fill="url(#titleGrad)">rn0x-lab</text>
     <text x="187" y="166" font-family="'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="15" letter-spacing="4.4" fill="#7dd3fc">PERSONAL TECHNICAL LIBRARY</text>
     <rect x="187" y="190" width="420" height="2" fill="url(#lineGrad)"/>
-    <text x="187" y="226" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="17" fill="#94a3b8">Reproducible benchmarks, raw data, and interactive reports.</text>
+    <text x="187" y="226" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="17" fill="#94a3b8">Projects, code, files and notes — in one place.</text>
 
     <!-- meta chips -->
     <g font-family="'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="12" letter-spacing="1.3" fill="#cbd5e1">
@@ -102,7 +95,7 @@
     </g>
 
     <!-- corner note -->
-    <circle cx="1158" cy="305" r="4" fill="#5eead4"/>
-    <text x="1145" y="310" text-anchor="end" font-family="'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="13" fill="#8296b0">lab.i8x.net</text>
+    <circle cx="1088" cy="305" r="4" fill="#5eead4"/>
+    <text x="1076" y="310" text-anchor="end" font-family="'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="13" fill="#8296b0">lab.i8x.net</text>
   </g>
 </svg>

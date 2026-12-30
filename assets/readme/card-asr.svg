@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="560" height="256" viewBox="0 0 560 256" role="img" aria-label="ASR Lab 2026 - speech to text benchmark">
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="164" viewBox="0 0 560 164" role="img" aria-label="ASR Lab 2026 - project 01">
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
       <stop offset="0" stop-color="#101b31"/>
@@ -15,53 +15,30 @@
       <stop offset="1" stop-color="#0b1c30"/>
     </linearGradient>
     <radialGradient id="glow" cx="0.5" cy="0.5" r="0.5">
-      <stop offset="0" stop-color="#5eead4" stop-opacity="0.14"/>
+      <stop offset="0" stop-color="#5eead4" stop-opacity="0.12"/>
       <stop offset="1" stop-color="#5eead4" stop-opacity="0"/>
     </radialGradient>
   </defs>
 
-  <rect x="1" y="1" width="558" height="254" rx="18" fill="url(#bg)" stroke="#22324c" stroke-width="1.5"/>
-  <circle cx="470" cy="20" r="170" fill="url(#glow)"/>
+  <rect x="1" y="1" width="558" height="162" rx="18" fill="url(#bg)" stroke="#22324c" stroke-width="1.5"/>
+  <circle cx="470" cy="16" r="150" fill="url(#glow)"/>
   <rect x="22" y="1" width="516" height="3" rx="1.5" fill="url(#top)"/>
 
-  <!-- header row -->
-  <text x="26" y="36" font-family="'JetBrains Mono','SFMono-Regular',Consolas,monospace" font-size="11.5" letter-spacing="1.3" fill="#7dd3fc">01 / SPEECH-TO-TEXT</text>
-  <rect x="464" y="20" width="70" height="22" rx="11" fill="#0c2a2c" stroke="#5eead4" stroke-opacity="0.45"/>
-  <text x="499" y="35" text-anchor="middle" font-family="'JetBrains Mono','SFMono-Regular',Consolas,monospace" font-size="10" letter-spacing="1" fill="#5eead4">REPORT</text>
+  <text x="26" y="35" font-family="'JetBrains Mono','SFMono-Regular',Consolas,monospace" font-size="11.5" letter-spacing="1.3" fill="#7dd3fc">01 / PROJECT</text>
+  <rect x="464" y="19" width="70" height="22" rx="11" fill="#0c2a2c" stroke="#5eead4" stroke-opacity="0.45"/>
+  <text x="499" y="34" text-anchor="middle" font-family="'JetBrains Mono','SFMono-Regular',Consolas,monospace" font-size="10" letter-spacing="1" fill="#5eead4">REPORT</text>
 
-  <!-- icon tile: waveform -->
-  <rect x="26" y="58" width="56" height="56" rx="14" fill="url(#tile)" stroke="#5eead4" stroke-opacity="0.45"/>
-  <g fill="#5eead4">
-    <rect x="37" y="82" width="3.5" height="8" rx="1.75"/>
-    <rect x="43.5" y="76" width="3.5" height="20" rx="1.75"/>
-    <rect x="50" y="70" width="3.5" height="32" rx="1.75"/>
-    <rect x="56.5" y="78" width="3.5" height="16" rx="1.75"/>
-    <rect x="63" y="73" width="3.5" height="26" rx="1.75"/>
-    <rect x="69.5" y="80" width="3.5" height="12" rx="1.75"/>
+  <!-- neutral folder icon -->
+  <rect x="26" y="56" width="52" height="52" rx="13" fill="url(#tile)" stroke="#5eead4" stroke-opacity="0.45"/>
+  <g transform="translate(40.5,71)" fill="none" stroke="#5eead4" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M0 4a2 2 0 0 1 2-2h5l2.4 3H21a2 2 0 0 1 2 2V19a2 2 0 0 1-2 2H2a2 2 0 0 1-2-2V4Z"/>
+    <path d="M0 9.5h23"/>
   </g>
 
-  <!-- title -->
-  <text x="98" y="84" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="26" font-weight="700" fill="#f1f5f9">ASR Lab 2026</text>
-  <text x="98" y="106" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="13" fill="#8fa3bd">Arabic + English speech recognition</text>
+  <text x="94" y="80" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="26" font-weight="700" fill="#f1f5f9">ASR Lab 2026</text>
+  <text x="94" y="102" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="13" fill="#8fa3bd">Speech-to-text benchmark</text>
 
-  <line x1="26" y1="130" x2="534" y2="130" stroke="#1e2d45"/>
-
-  <!-- stat boxes -->
-  <g>
-    <rect x="26" y="146" width="162" height="52" rx="10" fill="#0a1426" stroke="#1f2f49"/>
-    <text x="42" y="171" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="19" font-weight="700" fill="#e8eef7">26 runs</text>
-    <text x="42" y="187" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="11.5" fill="#7f93ad">models &amp; quantizations</text>
-
-    <rect x="200" y="146" width="162" height="52" rx="10" fill="#0a1426" stroke="#1f2f49"/>
-    <text x="216" y="171" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="19" font-weight="700" fill="#e8eef7">60 clips</text>
-    <text x="216" y="187" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="11.5" fill="#7f93ad">FLEURS ar_eg + en_us</text>
-
-    <rect x="374" y="146" width="160" height="52" rx="10" fill="#0a1426" stroke="#1f2f49"/>
-    <text x="390" y="171" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="19" font-weight="700" fill="#e8eef7">WER · CER</text>
-    <text x="390" y="187" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="11.5" fill="#7f93ad">accuracy, speed, memory</text>
-  </g>
-
-  <!-- path -->
-  <text x="26" y="232" font-family="'JetBrains Mono','SFMono-Regular',Consolas,monospace" font-size="12" fill="#6b819c">lab.i8x.net/speech-to-text-asr</text>
-  <circle cx="518" cy="228" r="3" fill="#5eead4"/>
+  <line x1="26" y1="124" x2="534" y2="124" stroke="#1e2d45"/>
+  <text x="26" y="145" font-family="'JetBrains Mono','SFMono-Regular',Consolas,monospace" font-size="12" fill="#6b819c">lab.i8x.net/speech-to-text-asr</text>
+  <circle cx="518" cy="141" r="3" fill="#5eead4"/>
 </svg>
