@@ -1,0 +1,7 @@
+{
+  "name": "نَبْر — Nabr TTS",
+  "subtitle": "text-to-speech",
+  "description": "اختبار عملي لنماذج تحويل النص إلى كلام بالعربية والإنجليزية.",
+  "page": true,
+  "order": 2
+}

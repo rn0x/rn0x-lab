@@ -1,0 +1,7 @@
+{
+  "name": "ASR Lab 2026",
+  "subtitle": "speech-to-text",
+  "description": "تقييم عملي لنماذج تحويل الكلام إلى نص بالعربية والإنجليزية.",
+  "page": true,
+  "order": 1
+}

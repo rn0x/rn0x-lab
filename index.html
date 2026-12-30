@@ -4,10 +4,10 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>rn0x-lab — مكتبة rn0x التقنية</title>
-<meta name="description" content="مكتبة rn0x التقنية: مستودع شخصي للمشاريع والتجارب والأكواد والملفات والنتائج في مكان واحد.">
+<meta name="description" content="مكتبة rn0x التقنية: مساحة شخصية للمشاريع والأكواد والملفات والملاحظات.">
 <meta name="theme-color" content="#060911">
 <meta property="og:title" content="rn0x-lab — مكتبة rn0x التقنية">
-<meta property="og:description" content="مكتبة rn0x التقنية: مستودع شخصي للمشاريع والتجارب والأكواد والملفات والنتائج في مكان واحد.">
+<meta property="og:description" content="مكتبة rn0x التقنية: مساحة شخصية للمشاريع والأكواد والملفات والملاحظات.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://lab.i8x.net/">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230b1220'/%3E%3Cpath d='M14 44V20h7l12 15V20h7v24h-7L21 29v15z' fill='%235eead4'/%3E%3Ccircle cx='47' cy='40' r='5' fill='%23fbbf24'/%3E%3C/svg%3E">
@@ -81,15 +81,22 @@ section.sec{padding:34px 0 4px}
 .sec-head h2{font-size:clamp(1.3rem, 2.6vw, 1.7rem); margin:0; font-weight:700; letter-spacing:-.01em}
 .sec-head p{margin:0; color:var(--dim); font-size:.9rem}
 
-/* index list of projects */
+/* dynamic index list */
 .index{list-style:none; margin:0; padding:0; display:flex; flex-direction:column; gap:12px}
 .index li{
+  --accent:var(--teal);
   display:flex; align-items:center; gap:18px; padding:20px 22px;
   border:1px solid var(--line); border-radius:16px;
   background:linear-gradient(170deg, rgba(17,28,51,.72), rgba(10,16,32,.72));
-  transition:border-color .15s, transform .15s, background .15s;
+  transition:border-color .15s, transform .15s;
 }
+.index li:nth-child(even){--accent:var(--amber)}
 .index li:hover{border-color:var(--line-strong); transform:translateY(-2px)}
+.index li.empty{
+  justify-content:center; color:var(--dim); font-size:.9rem;
+  border-style:dashed; background:transparent;
+}
+.index li.empty a{color:var(--sky); border-bottom:1px dotted rgba(125,211,252,.45)}
 .index .num{font-family:var(--mono); font-size:.78rem; color:var(--dim); letter-spacing:.08em; flex:0 0 auto}
 .index .info{flex:1; min-width:0}
 .index .title{display:flex; align-items:baseline; gap:10px; flex-wrap:wrap}
@@ -98,13 +105,11 @@ section.sec{padding:34px 0 4px}
 .index p{margin:2px 0 0; color:var(--muted); font-size:.92rem}
 .index .go{
   flex:0 0 auto; display:inline-flex; align-items:center; gap:8px;
-  font-size:.88rem; font-weight:600; color:var(--teal);
-  border:1px solid rgba(94,234,212,.28); padding:8px 14px; border-radius:10px;
-  background:rgba(94,234,212,.06); transition:background .15s;
+  font-size:.88rem; font-weight:600; color:var(--accent);
+  border:1px solid color-mix(in srgb, var(--accent) 32%, transparent); padding:8px 14px; border-radius:10px;
+  background:color-mix(in srgb, var(--accent) 7%, transparent); transition:background .15s;
 }
-.index li:hover .go{background:rgba(94,234,212,.12)}
-.index li.tts .go{color:var(--amber); border-color:rgba(251,191,36,.28); background:rgba(251,191,36,.06)}
-.index li.tts:hover .go{background:rgba(251,191,36,.12)}
+.index li:hover .go{background:color-mix(in srgb, var(--accent) 14%, transparent)}
 .index .sub{display:block; margin-top:8px; font-size:.82rem; color:var(--dim)}
 .index .sub a{color:var(--muted); border-bottom:1px dotted rgba(148,163,184,.4)}
 .index .sub a:hover{color:var(--teal)}
@@ -119,9 +124,7 @@ section.sec{padding:34px 0 4px}
 .links-row a:hover{color:var(--teal); border-color:rgba(94,234,212,.5)}
 .links-row .sep{color:var(--dim)}
 
-footer{
-  margin-top:0; padding:26px 0 44px; color:var(--dim); font-size:.85rem;
-}
+footer{padding:26px 0 44px; color:var(--dim); font-size:.85rem}
 footer .row{display:flex; align-items:center; justify-content:space-between; gap:16px; flex-wrap:wrap}
 footer .lic{display:flex; flex-wrap:wrap; gap:6px 12px; align-items:center}
 footer a{color:var(--muted)}
@@ -161,11 +164,10 @@ a:focus-visible{outline:2px solid var(--teal); outline-offset:3px; border-radius
 <main>
   <section class="hero">
     <div class="wrap">
-      <span class="eyebrow"><span class="dot" aria-hidden="true"></span> مكتبة تقنية شخصية · 2026</span>
+      <span class="eyebrow"><span class="dot" aria-hidden="true"></span> مكتبة شخصية</span>
       <h1>مكتبة rn0x <span class="grad">التقنية</span></h1>
       <p class="lede">
-        مساحة شخصية أجمع فيها المشاريع والتجارب والأكواد والملفات والنتائج التي أعمل عليها
-        وأحتاج الرجوع إليها. لكل مشروع مساره المستقل داخل المستودع وصفحته الخاصة.
+        مساحة شخصية أجمع فيها المشاريع والأكواد والملفات والملاحظات التي أعمل عليها وأحتاج الرجوع إليها.
       </p>
     </div>
   </section>
@@ -174,27 +176,10 @@ a:focus-visible{outline:2px solid var(--teal); outline-offset:3px; border-radius
     <div class="wrap">
       <div class="sec-head">
         <h2>المشاريع</h2>
-        <p>فهرس المشاريع المنشورة حاليًا.</p>
+        <p>قائمة تُبنى تلقائيًا من مجلدات المستودع.</p>
       </div>
-      <ol class="index">
-        <li class="asr">
-          <span class="num">01</span>
-          <div class="info">
-            <div class="title"><strong>ASR Lab 2026</strong><span>speech-to-text</span></div>
-            <p>تقييم عملي لنماذج تحويل الكلام إلى نص بالعربية والإنجليزية.</p>
-            <span class="sub">التفاصيل داخل المشروع · <a href="https://github.com/rn0x/rn0x-lab/tree/main/speech-to-text-asr" target="_blank" rel="noopener">المجلد على GitHub</a></span>
-          </div>
-          <a class="go" href="./speech-to-text-asr/">فتح الصفحة <span aria-hidden="true">←</span></a>
-        </li>
-        <li class="tts">
-          <span class="num">02</span>
-          <div class="info">
-            <div class="title"><strong>نَبْر — Text-to-Speech</strong><span>speech synthesis</span></div>
-            <p>اختبار عملي لنماذج تحويل النص إلى كلام بالعربية والإنجليزية.</p>
-            <span class="sub">التفاصيل داخل المشروع · <a href="https://github.com/rn0x/rn0x-lab/tree/main/text-to-speech" target="_blank" rel="noopener">المجلد على GitHub</a></span>
-          </div>
-          <a class="go" href="./text-to-speech/">فتح الصفحة <span aria-hidden="true">←</span></a>
-        </li>
+      <ol class="index" id="project-list" aria-live="polite">
+        <li class="empty">جارٍ تحميل المشاريع…</li>
       </ol>
     </div>
   </section>
@@ -230,6 +215,133 @@ a:focus-visible{outline:2px solid var(--teal); outline-offset:3px; border-radius
     </div>
   </div>
 </footer>
+
+<script>
+(function () {
+  var REPO = "rn0x/rn0x-lab";
+  var BRANCH = "main";
+  var EXCLUDED = { "assets": true, "docs": true, "scripts": true };
+  var CACHE_KEY = "rn0x-lab:projects:v1";
+  var list = document.getElementById("project-list");
+  if (!list) return;
+
+  function el(tag, cls, text) {
+    var n = document.createElement(tag);
+    if (cls) n.className = cls;
+    if (text != null) n.textContent = text;
+    return n;
+  }
+
+  function render(projects) {
+    list.innerHTML = "";
+    if (!projects.length) {
+      list.appendChild(el("li", "empty", "لا توجد مشاريع بعد."));
+      return;
+    }
+    projects.forEach(function (p, i) {
+      var li = el("li");
+      li.appendChild(el("span", "num", String(i + 1).padStart(2, "0")));
+
+      var info = el("div", "info");
+      var title = el("div", "title");
+      title.appendChild(el("strong", "", p.name));
+      if (p.subtitle) title.appendChild(el("span", "", p.subtitle));
+      info.appendChild(title);
+      if (p.description) info.appendChild(el("p", "", p.description));
+
+      var folderUrl = "https://github.com/" + REPO + "/tree/" + BRANCH + "/" + encodeURIComponent(p.folder);
+      var sub = el("span", "sub", "التفاصيل داخل المشروع · ");
+      var gh = el("a", "", "المجلد على GitHub");
+      gh.href = folderUrl;
+      gh.target = "_blank";
+      gh.rel = "noopener";
+      sub.appendChild(gh);
+      info.appendChild(sub);
+      li.appendChild(info);
+
+      if (p.page) {
+        var go = el("a", "go", "فتح الصفحة ");
+        go.href = "./" + encodeURIComponent(p.folder) + "/";
+        var arrow = el("span", "", "←");
+        arrow.setAttribute("aria-hidden", "true");
+        go.appendChild(arrow);
+        li.appendChild(go);
+      }
+      list.appendChild(li);
+    });
+  }
+
+  function readCache() {
+    try {
+      var raw = localStorage.getItem(CACHE_KEY);
+      return raw ? JSON.parse(raw) : null;
+    } catch (e) { return null; }
+  }
+
+  function writeCache(projects) {
+    try { localStorage.setItem(CACHE_KEY, JSON.stringify(projects)); } catch (e) {}
+  }
+
+  function showError() {
+    list.innerHTML = "";
+    var li = el("li", "empty");
+    li.appendChild(document.createTextNode("تعذّر تحميل فهرس المشاريع الآن. "));
+    var a = el("a", "", "افتح قائمة المشاريع على GitHub");
+    a.href = "https://github.com/" + REPO;
+    a.target = "_blank";
+    a.rel = "noopener";
+    li.appendChild(a);
+    list.appendChild(li);
+  }
+
+  function load() {
+    fetch("https://api.github.com/repos/" + REPO + "/contents/?ref=" + BRANCH, {
+      headers: { "Accept": "application/vnd.github+json" }
+    })
+      .then(function (res) {
+        if (!res.ok) throw new Error("GitHub API " + res.status);
+        return res.json();
+      })
+      .then(function (items) {
+        var dirs = items.filter(function (it) {
+          return it.type === "dir" && it.name.charAt(0) !== "." && !EXCLUDED[it.name];
+        });
+        return Promise.all(dirs.map(function (dir, idx) {
+          var rawUrl = "https://raw.githubusercontent.com/" + REPO + "/" + BRANCH + "/" +
+            encodeURIComponent(dir.name) + "/project.json";
+          return fetch(rawUrl, { cache: "no-cache" })
+            .then(function (r) { return r.ok ? r.json() : {}; })
+            .catch(function () { return {}; })
+            .then(function (meta) {
+              meta = meta && typeof meta === "object" ? meta : {};
+              return {
+                folder: dir.name,
+                name: (typeof meta.name === "string" && meta.name.trim()) ? meta.name : dir.name,
+                subtitle: typeof meta.subtitle === "string" ? meta.subtitle : "",
+                description: typeof meta.description === "string" ? meta.description : "",
+                page: meta.page === true,
+                order: typeof meta.order === "number" ? meta.order : 1000 + idx
+              };
+            });
+        }));
+      })
+      .then(function (projects) {
+        projects.sort(function (a, b) {
+          return a.order - b.order || a.folder.localeCompare(b.folder);
+        });
+        render(projects);
+        writeCache(projects);
+      })
+      .catch(function () {
+        var cached = readCache();
+        if (cached && cached.length) render(cached);
+        else showError();
+      });
+  }
+
+  load();
+})();
+</script>
 
 </body>
 </html>
