@@ -109,16 +109,6 @@ section.sec{padding:34px 0 4px}
 .index .sub a{color:var(--muted); border-bottom:1px dotted rgba(148,163,184,.4)}
 .index .sub a:hover{color:var(--teal)}
 
-/* about grid */
-.about{display:grid; grid-template-columns:repeat(3, minmax(0,1fr)); gap:16px}
-.about .cell{
-  border:1px dashed var(--line-strong); border-radius:16px; padding:18px 20px;
-  background:rgba(10,16,32,.45);
-}
-.about h3{margin:0 0 6px; font-size:.98rem; font-weight:600; display:flex; align-items:center; gap:9px}
-.about h3 i{font-style:normal; font-family:var(--mono); color:var(--teal); font-size:.78rem}
-.about p{margin:0; color:var(--muted); font-size:.88rem}
-
 /* links strip */
 .links-row{
   display:flex; flex-wrap:wrap; gap:8px 22px; align-items:center;
@@ -141,7 +131,6 @@ footer .mono{font-family:var(--mono); font-size:.8rem}
 a:focus-visible{outline:2px solid var(--teal); outline-offset:3px; border-radius:10px}
 
 @media (max-width: 760px){
-  .about{grid-template-columns:1fr}
   .hero{padding:56px 0 26px}
   nav.links a:not(.ext){display:none}
   .index li{flex-wrap:wrap; gap:10px 14px; padding:18px}
@@ -164,7 +153,6 @@ a:focus-visible{outline:2px solid var(--teal); outline-offset:3px; border-radius
     </a>
     <nav class="links" aria-label="التنقل الرئيسي">
       <a href="#projects">المشاريع</a>
-      <a href="#about">عن المكتبة</a>
       <a class="ext" href="https://github.com/rn0x/rn0x-lab" rel="noopener" target="_blank">GitHub ↗</a>
     </nav>
   </div>
@@ -211,37 +199,17 @@ a:focus-visible{outline:2px solid var(--teal); outline-offset:3px; border-radius
     </div>
   </section>
 
-  <section class="sec" id="about">
-    <div class="wrap">
-      <div class="sec-head">
-        <h2>عن المكتبة</h2>
-      </div>
-      <div class="about">
-        <div class="cell">
-          <h3><i>01</i> مشروع لكل مجلد</h3>
-          <p>أي عمل يستحق الحفظ: كود، سكربت، أداة، تطبيق، تجربة، ملفات أو ملاحظات — في مجلد مستقل.</p>
-        </div>
-        <div class="cell">
-          <h3><i>02</i> ما يناسب المشروع</h3>
-          <p>لا بنية مفروضة: كل مشروع يضم ملفاته ووثائقه الخاصة، وصفحة منشورة إن كانت له صفحة.</p>
-        </div>
-        <div class="cell">
-          <h3><i>03</i> ملفات خارج Git</h3>
-          <p>أي ملفات كبيرة أو خارجية لا تُرفع إلى Git يُحفظ لها داخل المشروع رابط أو طريقة للحصول عليها.</p>
-        </div>
-      </div>
-
-      <div class="links-row">
-        <a href="https://github.com/rn0x/rn0x-lab" target="_blank" rel="noopener">المستودع على GitHub ↗</a>
-        <span class="sep">·</span>
-        <a href="https://github.com/rn0x/rn0x-lab/blob/main/docs/ADDING-A-PROJECT.md" target="_blank" rel="noopener">دليل إضافة مشروع</a>
-        <span class="sep">·</span>
-        <a href="https://github.com/rn0x/rn0x-lab/blob/main/docs/PUBLISHING.md" target="_blank" rel="noopener">دليل النشر</a>
-        <span class="sep">·</span>
-        <a href="https://github.com/rn0x/rn0x-lab/blob/main/NOTICE.md" target="_blank" rel="noopener">التراخيص والإشعارات</a>
-      </div>
+  <div class="wrap">
+    <div class="links-row">
+      <a href="https://github.com/rn0x/rn0x-lab" target="_blank" rel="noopener">المستودع على GitHub ↗</a>
+      <span class="sep">·</span>
+      <a href="https://github.com/rn0x/rn0x-lab/blob/main/docs/ADDING-A-PROJECT.md" target="_blank" rel="noopener">دليل إضافة مشروع</a>
+      <span class="sep">·</span>
+      <a href="https://github.com/rn0x/rn0x-lab/blob/main/docs/PUBLISHING.md" target="_blank" rel="noopener">دليل النشر</a>
+      <span class="sep">·</span>
+      <a href="https://github.com/rn0x/rn0x-lab/blob/main/NOTICE.md" target="_blank" rel="noopener">التراخيص والإشعارات</a>
     </div>
-  </section>
+  </div>
 </main>
 
 <footer>
