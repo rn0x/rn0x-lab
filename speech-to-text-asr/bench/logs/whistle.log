@@ -1,0 +1,37 @@
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+C:\Users\rn0x\AppData\Roaming\Python\Python314\site-packages\huggingface_hub\file_download.py:150: UserWarning: `huggingface_hub` cache-system uses symlinks by default to efficiently store duplicated files but your machine does not support them in C:\Users\rn0x\.cache\huggingface\hub\models--Cactus-Compute--whistle. Caching files will still work but in a degraded version that might require more space on your disk. This warning can be disabled by setting the `HF_HUB_DISABLE_SYMLINKS_WARNING` environment variable. For more details, see https://huggingface.co/docs/huggingface_hub/how-to-cache#limitations.
+To support symlinks on Windows, you either need to activate Developer Mode or to run Python as an administrator. In order to activate developer mode, see this article: https://docs.microsoft.com/en-us/windows/apps/get-started/enable-your-device-for-development
+  warnings.warn(message)
+[whistle] loaded in 2.2s arch= rss=113MB threads=4
+  en 12741024  12.6s  2.34s  Unfortunately steining traffic flow is difficult because driver behavi
+  en 51063800   8.5s  1.73s  However that is not true, although there is something written on the b
+  en 11593450  12.2s  2.62s  The sun darbans are the largest littoral mangrove bell in the world st
+  en 82683563   9.2s  1.96s  Divalve, who was married to two adult children, did not leave a big im
+  en 74893245  12.5s  2.62s  During the struggle for independence organized by the Mao movement, a 
+  en 10899527   6.8s  1.50s  He was subsequently relocated to Adambrook's Hospital in Cambridge.
+  en 23726747   5.9s  1.17s  People may not anticipate that patients and understanding are also nec
+  en 10894616  10.2s  2.10s  A well rounded athlete, the tiger can climb, though not well, swim, le
+  en 32084179   9.1s  1.99s  There are of course Christian theological explanations for this tradit
+  en 16336914   6.9s  1.56s  Goats seem to have been first domesticated roughly ten thousand years 
+  en 69236789  20.7s  4.25s  Word civilization comes from the waddin civilis, being civil, relayed 
+  en 68734478   5.6s  1.28s  The surface of the moon is made of rocks and dust, the outer layer of 
+  en 10411016  11.3s  2.12s  The city is also the base to climb the Nairi Gango Volcano along with 
+  en 13153302   7.4s  1.79s  Large areas further north are quite sparsely populated and some is nea
+  en 99995285   7.2s  1.76s  If you want to be close to the action you're going to have to get in e
+  en 15510957  10.5s  2.34s  Most of the smaller islands are independent nations, or associated wit
+  en 30839291   7.9s  1.81s  Otto Wa is kind of just charming by single capital and features in a w
+  en 66052724   8.6s  2.03s  Reentry shock comes on sooner than culture shock, there's less of a ho
+  en 39413516  10.7s  2.17s  ACIS EPC earlier launched worldwide for cost-saving functionality fact
+  en 13963903  10.1s  2.13s  Next Gen is a system the FAA claims would allow aircraft to fly shorte
+  en 67019916   7.3s  1.49s  The correlation between brain pathology and behavior supports scientis
+  en 12820699   4.9s  0.28s  It has brought us the train, the car and many other transportation dev
+  en 60754168   7.8s  2.00s  Due to the underwater topology the return flow was concentrated at a f
+  en 31119830   8.6s  1.70s  Saint Petersburg cruises include Time and Town. Cruise passengers are 
+  en 63063223   7.0s  1.57s  One can only wonder what the keyboard will become when something newer
+  en 13458636   6.7s  1.37s  They have feet with scales and claws, they lay eggs, and they walk on 
+  en 31604688   7.9s  1.68s  Last week many announced that Apple had informed it of thirty four add
+  en 13362021  10.3s  2.00s  Also, after revolution occupants were open to all male applicants, all
+  en 11531046   6.8s  1.40s  If you have watched the movie National Treasurer, you may think a trea
+  en 12728606  14.8s  2.77s  Similarly, by having a Schengen visa, you do not need to apply for vis
+[whistle/en] WER=12.46% (light 13.65%, raw 20.46%) CER=4.90% RTF=0.208 RTFx=4.8 p50=1882ms
+[whistle] wrote C:\Users\rn0x\Documents\Default Project\Speech-to-Text-ASR\results\whistle.json  peak_rss=142.2MB

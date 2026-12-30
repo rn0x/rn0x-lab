@@ -1,0 +1,104 @@
+ggml_vulkan: Found 2 Vulkan devices:
+ggml_vulkan: 0 = Intel(R) UHD Graphics (Intel Corporation) | uma: 1 | rebar: 1 | fp16: 1 | bf16: 0 | fp4: 0 | warp size: 32 | shared memory: 32768 | int dot: 1 | matrix cores: none
+ggml_vulkan: 1 = NVIDIA GeForce RTX 2050 (NVIDIA) | uma: 0 | rebar: 1 | fp16: 1 | bf16: 1 | fp4: 0 | warp size: 32 | shared memory: 49152 | int dot: 1 | matrix cores: NV_coopmat2
+load_backend: loaded Vulkan backend from C:\Users\rn0x\AppData\Roaming\Python\Python314\site-packages\transcribe_cpp_native\_native\ggml-vulkan.dll
+load_backend: loaded CPU backend from C:\Users\rn0x\AppData\Roaming\Python\Python314\site-packages\transcribe_cpp_native\_native\ggml-cpu-alderlake.dll
+parakeet: full-attention checkpoint; using local attention [256, 256]
+parakeet: using cpu backend (strict)
+parakeet: weights memory-mapped: 705.0 MiB in CPU_Mapped
+parakeet: promoted 48 conv pointwise weights from F16 → F32 for CPU backend
+[parakeet-v3-q8] loaded in 1.4s arch=parakeet rss=652MB threads=4
+parakeet@1395: sched buffer CPU -> 54.4 MB (extent 158)
+decoder: 55 iters, 44 tokens, T_enc=158  enc_proj=7.0 ms  pred=102.0 ms  joint=94.7 ms  conf=9.8 ms  total=213.5 ms  per_iter=3577 us
+parakeet@1395: sched buffer CPU -> 54.4 MB (extent 158)
+decoder: 55 iters, 44 tokens, T_enc=158  enc_proj=3.9 ms  pred=97.3 ms  joint=92.0 ms  conf=8.8 ms  total=202.1 ms  per_iter=3442 us
+  en 12741024  12.6s  2.93s  Unfortunately, studying traffic flow is difficult because driver's beh
+parakeet@1395: sched buffer CPU -> 36.7 MB (extent 107)
+decoder: 41 iters, 38 tokens, T_enc=107  enc_proj=4.5 ms  pred=78.9 ms  joint=65.0 ms  conf=11.1 ms  total=159.5 ms  per_iter=3511 us
+  en 51063800   8.5s  2.21s  However, that is not true. Although there is something written on the 
+parakeet@1395: sched buffer CPU -> 52.6 MB (extent 153)
+decoder: 64 iters, 56 tokens, T_enc=153  enc_proj=4.0 ms  pred=123.8 ms  joint=103.0 ms  conf=12.4 ms  total=243.2 ms  per_iter=3543 us
+  en 11593450  12.2s  3.26s  The Sundarbans are the largest littoral mangrove belt in the world str
+parakeet@1395: sched buffer CPU -> 39.7 MB (extent 116)
+decoder: 51 iters, 39 tokens, T_enc=116  enc_proj=3.8 ms  pred=87.3 ms  joint=83.5 ms  conf=10.3 ms  total=184.9 ms  per_iter=3348 us
+  en 82683563   9.2s  2.09s  Deval, who is married to two adult children, did not leave a big impre
+parakeet@1395: sched buffer CPU -> 53.9 MB (extent 157)
+decoder: 68 iters, 56 tokens, T_enc=157  enc_proj=3.5 ms  pred=102.7 ms  joint=97.1 ms  conf=13.1 ms  total=216.4 ms  per_iter=2938 us
+  en 74893245  12.5s  2.78s  During the struggle for independence organized by the Mao movement, a 
+parakeet@1395: sched buffer CPU -> 29.4 MB (extent 86)
+decoder: 36 iters, 28 tokens, T_enc=86  enc_proj=2.9 ms  pred=59.4 ms  joint=58.8 ms  conf=5.6 ms  total=126.7 ms  per_iter=3283 us
+  en 10899527   6.8s  1.38s  He was subsequently relocated to Aldinbrook's Hospital in Cambridge.
+parakeet@1395: sched buffer CPU -> 25.6 MB (extent 75)
+decoder: 31 iters, 29 tokens, T_enc=75  enc_proj=2.1 ms  pred=51.4 ms  joint=42.6 ms  conf=5.1 ms  total=101.2 ms  per_iter=3034 us
+  en 23726747   5.9s  1.17s  People may not anticipate that patience and understanding are also nec
+parakeet@1395: sched buffer CPU -> 43.9 MB (extent 128)
+decoder: 57 iters, 51 tokens, T_enc=128  enc_proj=2.8 ms  pred=79.8 ms  joint=68.4 ms  conf=9.7 ms  total=160.8 ms  per_iter=2601 us
+  en 10894616  10.2s  1.76s  A well-rounded athlete, the tiger can climb, though not well, swim, le
+parakeet@1395: sched buffer CPU -> 39.0 MB (extent 114)
+decoder: 51 iters, 45 tokens, T_enc=114  enc_proj=2.5 ms  pred=66.9 ms  joint=59.1 ms  conf=8.5 ms  total=136.9 ms  per_iter=2470 us
+  en 32084179   9.1s  1.41s  There are of course Christian theological explanations for this tradit
+parakeet@1395: sched buffer CPU -> 29.7 MB (extent 87)
+decoder: 45 iters, 38 tokens, T_enc=87  enc_proj=1.4 ms  pred=47.6 ms  joint=39.4 ms  conf=6.4 ms  total=94.7 ms  per_iter=1932 us
+  en 16336914   6.9s  0.92s  Goats seem to have been first domesticated roughly 10,000 years ago in
+parakeet@1395: sched buffer CPU -> 90.4 MB (extent 260)
+decoder: 91 iters, 70 tokens, T_enc=260  enc_proj=6.6 ms  pred=130.2 ms  joint=134.8 ms  conf=8.5 ms  total=280.0 ms  per_iter=2912 us
+  en 69236789  20.7s  3.01s  The word civilization comes from the Latin civilis meaning civil, rela
+parakeet@1395: sched buffer CPU -> 24.3 MB (extent 71)
+decoder: 38 iters, 36 tokens, T_enc=71  enc_proj=1.9 ms  pred=56.1 ms  joint=42.1 ms  conf=6.3 ms  total=106.3 ms  per_iter=2582 us
+  en 68734478   5.6s  0.91s  The surface of the Moon is made of rocks and dust, the outer layer of 
+parakeet@1395: sched buffer CPU -> 48.5 MB (extent 141)
+decoder: 57 iters, 45 tokens, T_enc=141  enc_proj=2.7 ms  pred=57.4 ms  joint=50.4 ms  conf=7.7 ms  total=118.2 ms  per_iter=1892 us
+  en 10411016  11.3s  1.58s  The city is also the base to climb the Naraigango volcano, along with 
+parakeet@1395: sched buffer CPU -> 32.0 MB (extent 93)
+decoder: 41 iters, 36 tokens, T_enc=93  enc_proj=1.8 ms  pred=60.4 ms  joint=49.7 ms  conf=6.5 ms  total=118.3 ms  per_iter=2685 us
+  en 13153302   7.4s  0.96s  Large areas further north are quite sparsely populated, and some is ne
+parakeet@1395: sched buffer CPU -> 31.0 MB (extent 90)
+decoder: 44 iters, 40 tokens, T_enc=90  enc_proj=2.3 ms  pred=48.3 ms  joint=39.9 ms  conf=6.2 ms  total=96.7 ms  per_iter=2005 us
+  en 99995285   7.2s  1.25s  If you want to be close to the action, you're going to have to get in 
+parakeet@1395: sched buffer CPU -> 45.2 MB (extent 132)
+decoder: 45 iters, 40 tokens, T_enc=132  enc_proj=2.1 ms  pred=47.3 ms  joint=39.0 ms  conf=5.7 ms  total=93.9 ms  per_iter=1916 us
+  en 15510957  10.5s  1.37s  Most of the smaller islands are independent nations, or associated wit
+parakeet@1395: sched buffer CPU -> 34.1 MB (extent 99)
+decoder: 56 iters, 50 tokens, T_enc=99  enc_proj=1.6 ms  pred=68.1 ms  joint=59.7 ms  conf=7.4 ms  total=136.8 ms  per_iter=2283 us
+  en 30839291   7.9s  1.01s  Otahua is Canada's charming bilingual capital, and features an array o
+parakeet@1395: sched buffer CPU -> 36.9 MB (extent 108)
+decoder: 54 iters, 48 tokens, T_enc=108  enc_proj=1.8 ms  pred=59.4 ms  joint=49.0 ms  conf=6.8 ms  total=116.9 ms  per_iter=2006 us
+  en 66052724   8.6s  1.24s  Re-entry shock comes on sooner than culture shock. There's less of a h
+parakeet@1395: sched buffer CPU -> 46.2 MB (extent 135)
+decoder: 66 iters, 56 tokens, T_enc=135  enc_proj=2.4 ms  pred=85.5 ms  joint=80.2 ms  conf=8.6 ms  total=176.7 ms  per_iter=2510 us
+  en 39413516  10.7s  1.36s  ASUS EPC, earlier launched worldwide for cost-saving functionality fac
+parakeet@1395: sched buffer CPU -> 43.3 MB (extent 126)
+decoder: 64 iters, 56 tokens, T_enc=126  enc_proj=2.1 ms  pred=79.9 ms  joint=70.1 ms  conf=9.8 ms  total=161.9 ms  per_iter=2343 us
+  en 13963903  10.1s  1.18s  Nextgen is a system the FAA claims would allow aircraft to fly shorter
+parakeet@1395: sched buffer CPU -> 31.5 MB (extent 92)
+decoder: 36 iters, 31 tokens, T_enc=92  enc_proj=2.6 ms  pred=54.7 ms  joint=48.9 ms  conf=6.7 ms  total=112.9 ms  per_iter=2878 us
+  en 67019916   7.3s  1.02s  The correlation between brain pathology and behavior supports scientis
+parakeet@1395: sched buffer CPU -> 20.9 MB (extent 61)
+decoder: 25 iters, 23 tokens, T_enc=61  enc_proj=1.4 ms  pred=27.8 ms  joint=21.6 ms  conf=2.7 ms  total=53.5 ms  per_iter=1979 us
+  en 12820699   4.9s  0.72s  It has brought us the train, the car and many other transportation dev
+parakeet@1395: sched buffer CPU -> 33.5 MB (extent 98)
+decoder: 50 iters, 46 tokens, T_enc=98  enc_proj=1.6 ms  pred=56.0 ms  joint=45.4 ms  conf=6.5 ms  total=109.5 ms  per_iter=2028 us
+  en 60754168   7.8s  1.00s  Due to the underwater topology, the return flow is concentrated at a f
+parakeet@1395: sched buffer CPU -> 36.9 MB (extent 108)
+decoder: 48 iters, 42 tokens, T_enc=108  enc_proj=2.0 ms  pred=56.4 ms  joint=46.7 ms  conf=6.9 ms  total=112.0 ms  per_iter=2148 us
+  en 31119830   8.6s  1.11s  St. Petersburg cruises include timentown, cruise passengers are exempt
+parakeet@1395: sched buffer CPU -> 30.0 MB (extent 88)
+decoder: 31 iters, 26 tokens, T_enc=88  enc_proj=1.8 ms  pred=48.3 ms  joint=43.6 ms  conf=4.9 ms  total=98.7 ms  per_iter=2966 us
+  en 63063223   7.0s  1.08s  One can only wonder what the keyboard will become when something newer
+parakeet@1395: sched buffer CPU -> 28.7 MB (extent 84)
+decoder: 42 iters, 38 tokens, T_enc=84  enc_proj=1.5 ms  pred=53.6 ms  joint=45.0 ms  conf=6.0 ms  total=106.2 ms  per_iter=2349 us
+  en 13458636   6.7s  0.97s  They have feet with scales and claws. They lay eggs, and they walk on 
+parakeet@1395: sched buffer CPU -> 34.1 MB (extent 99)
+decoder: 49 iters, 45 tokens, T_enc=99  enc_proj=2.0 ms  pred=64.1 ms  joint=51.6 ms  conf=7.4 ms  total=125.1 ms  per_iter=2361 us
+  en 31604688   7.9s  1.07s  Last week, media announced that Apple had informed it of 34 additional
+parakeet@1395: sched buffer CPU -> 44.2 MB (extent 129)
+decoder: 48 iters, 42 tokens, T_enc=129  enc_proj=3.0 ms  pred=51.7 ms  joint=41.0 ms  conf=5.9 ms  total=101.5 ms  per_iter=1930 us
+  en 13362021  10.3s  1.48s  Also after the Revolution occupants were opened to all male applicants
+parakeet@1395: sched buffer CPU -> 29.2 MB (extent 85)
+decoder: 47 iters, 45 tokens, T_enc=85  enc_proj=3.2 ms  pred=82.8 ms  joint=66.5 ms  conf=9.4 ms  total=161.9 ms  per_iter=3178 us
+  en 11531046   6.8s  1.10s  If you have watched the movie National Treasure, you may think a treas
+parakeet@1395: sched buffer CPU -> 63.8 MB (extent 186)
+decoder: 67 iters, 60 tokens, T_enc=186  enc_proj=3.0 ms  pred=77.1 ms  joint=64.8 ms  conf=8.9 ms  total=153.9 ms  per_iter=2119 us
+  en 12728606  14.8s  2.21s  Similarly, by having a Shenzhen visa you do not need to apply for visa
+[parakeet-v3-q8/en] WER=5.36% (light 5.71%, raw 12.34%) CER=2.34% RTF=0.165 RTFx=6.1 p50=1247ms
+[parakeet-v3-q8] wrote C:\Users\rn0x\Documents\Default Project\Speech-to-Text-ASR\results\parakeet-v3-q8.json  peak_rss=1340.3MB

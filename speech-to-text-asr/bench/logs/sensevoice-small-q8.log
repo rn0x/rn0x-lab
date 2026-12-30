@@ -1,0 +1,71 @@
+ggml_vulkan: Found 2 Vulkan devices:
+ggml_vulkan: 0 = Intel(R) UHD Graphics (Intel Corporation) | uma: 1 | rebar: 1 | fp16: 1 | bf16: 0 | fp4: 0 | warp size: 32 | shared memory: 32768 | int dot: 1 | matrix cores: none
+ggml_vulkan: 1 = NVIDIA GeForce RTX 2050 (NVIDIA) | uma: 0 | rebar: 1 | fp16: 1 | bf16: 1 | fp4: 0 | warp size: 32 | shared memory: 49152 | int dot: 1 | matrix cores: NV_coopmat2
+load_backend: loaded Vulkan backend from C:\Users\rn0x\AppData\Roaming\Python\Python314\site-packages\transcribe_cpp_native\_native\ggml-vulkan.dll
+load_backend: loaded CPU backend from C:\Users\rn0x\AppData\Roaming\Python\Python314\site-packages\transcribe_cpp_native\_native\ggml-cpu-alderlake.dll
+sensevoice: using cpu backend (strict)
+sensevoice: weights memory-mapped: 240.4 MiB in CPU_Mapped
+[sensevoice-small-q8] loaded in 0.4s arch=sensevoice rss=107MB threads=4
+sensevoice@469: sched buffer CPU -> 22.0 MB
+sensevoice@469: sched buffer CPU -> 22.0 MB
+  en 12741024  12.6s  0.91s  Unfortunately, stunning traffic flow is difficult because driver behav
+sensevoice@469: sched buffer CPU -> 14.9 MB
+  en 51063800   8.5s  0.67s  However, that is not true, although there is something written on the 
+sensevoice@469: sched buffer CPU -> 21.3 MB
+  en 11593450  12.2s  0.83s  The Sun Dbans are the largest littoral mangrove be in the world, stret
+sensevoice@469: sched buffer CPU -> 16.2 MB
+  en 82683563   9.2s  0.79s  Deval, who has marrieded two adult children, did not leave a big impre
+sensevoice@469: sched buffer CPU -> 21.8 MB
+  en 74893245  12.5s  0.93s  During the struggle for independenceence organized by the Mao movement
+sensevoice@469: sched buffer CPU -> 12.1 MB
+  en 10899527   6.8s  0.51s  He was subsequently relocated to Addinbrouck's Hospital in Cambridge.
+sensevoice@469: sched buffer CPU -> 10.5 MB
+  en 23726747   5.9s  0.48s  People may not anticipate that patience and understanding are also nec
+sensevoice@469: sched buffer CPU -> 17.8 MB
+  en 10894616  10.2s  0.81s  A well rounded athlete, the tiger can climb, though not well, swim, le
+sensevoice@469: sched buffer CPU -> 15.9 MB
+  en 32084179   9.1s  0.72s  There are, of course, Christian theological explanations for this trad
+sensevoice@469: sched buffer CPU -> 12.2 MB
+  en 16336914   6.9s  0.48s  Goats seem to have been first domesticated roughly 10000 years ago in 
+sensevoice@469: sched buffer CPU -> 35.8 MB
+  en 69236789  20.7s  1.73s  The word civilization comes from the Latin civilists, Me civil, relate
+sensevoice@469: sched buffer CPU -> 10.0 MB
+  en 68734478   5.6s  0.44s  The surface of the moon is made of rocks and dust. The outer layer of 
+sensevoice@469: sched buffer CPU -> 19.6 MB
+  en 10411016  11.3s  0.87s  The city is also the base to climb the Nraango volcano, along with som
+sensevoice@469: sched buffer CPU -> 13.1 MB
+  en 13153302   7.4s  0.50s  Large areas further north are quite sparsely populated, and some is ne
+sensevoice@469: sched buffer CPU -> 12.7 MB
+  en 99995285   7.2s  0.47s  If you want to be close to the action, you're going to have to get in 
+sensevoice@469: sched buffer CPU -> 18.3 MB
+  en 15510957  10.5s  0.74s  Most of the smaller islands are independent nations or associated with
+sensevoice@469: sched buffer CPU -> 13.9 MB
+  en 30839291   7.9s  0.52s  Ottawa is Canada's charming bilingual capital and features an array of
+sensevoice@469: sched buffer CPU -> 15.0 MB
+  en 66052724   8.6s  0.56s  Reentry shock comes on sooner than culture shock. There's less of a ho
+sensevoice@469: sched buffer CPU -> 18.7 MB
+  en 39413516  10.7s  0.92s  Asus EPC earlier launched worldwide for cost saving functionality fact
+sensevoice@469: sched buffer CPU -> 17.6 MB
+  en 13963903  10.1s  0.88s  Nextgenin is a system the FAA claims would allow aircraft to fly short
+sensevoice@469: sched buffer CPU -> 12.9 MB
+  en 67019916   7.3s  0.49s  The correlation between brain pathology and behavior supports scientis
+sensevoice@469: sched buffer CPU -> 8.7 MB
+  en 12820699   4.9s  0.36s  It has brought us the train, the car and many other transportation dev
+sensevoice@469: sched buffer CPU -> 13.7 MB
+  en 60754168   7.8s  0.52s  Due to the underwater topology, the return flow was concentrated at a 
+sensevoice@469: sched buffer CPU -> 15.0 MB
+  en 31119830   8.6s  0.60s  Saint Petersburg cruises include time in town. Cruise passengers are e
+sensevoice@469: sched buffer CPU -> 12.3 MB
+  en 63063223   7.0s  0.52s  One can only wonder what the keyboard will become when something newur
+sensevoice@469: sched buffer CPU -> 11.8 MB
+  en 13458636   6.7s  0.53s  They have feet with scales and claws. They lay eggs, and they walk on 
+sensevoice@469: sched buffer CPU -> 13.9 MB
+  en 31604688   7.9s  0.53s  Last week, many announced that Apple had informed it of 34 additional 
+sensevoice@469: sched buffer CPU -> 17.9 MB
+  en 13362021  10.3s  0.66s  Also after revolution occupants were open to all male applicants, allo
+sensevoice@469: sched buffer CPU -> 12.0 MB
+  en 11531046   6.8s  0.57s  If you have watched the movie National Treasure, you may think a treas
+sensevoice@469: sched buffer CPU -> 25.7 MB
+  en 12728606  14.8s  1.03s  Similarly, by having a Shenzhen visa, you do not need to apply for vis
+[sensevoice-small-q8/en] WER=7.41% (light 8.25%, raw 15.58%) CER=3.37% RTF=0.074 RTFx=13.4 p50=585ms
+[sensevoice-small-q8] wrote C:\Users\rn0x\Documents\Default Project\Speech-to-Text-ASR\results\sensevoice-small-q8.json  peak_rss=441.4MB

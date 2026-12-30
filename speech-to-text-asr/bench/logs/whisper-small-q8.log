@@ -1,0 +1,133 @@
+ggml_vulkan: Found 2 Vulkan devices:
+ggml_vulkan: 0 = Intel(R) UHD Graphics (Intel Corporation) | uma: 1 | rebar: 1 | fp16: 1 | bf16: 0 | fp4: 0 | warp size: 32 | shared memory: 32768 | int dot: 1 | matrix cores: none
+ggml_vulkan: 1 = NVIDIA GeForce RTX 2050 (NVIDIA) | uma: 0 | rebar: 1 | fp16: 1 | bf16: 1 | fp4: 0 | warp size: 32 | shared memory: 49152 | int dot: 1 | matrix cores: NV_coopmat2
+load_backend: loaded Vulkan backend from C:\Users\rn0x\AppData\Roaming\Python\Python314\site-packages\transcribe_cpp_native\_native\ggml-vulkan.dll
+load_backend: loaded CPU backend from C:\Users\rn0x\AppData\Roaming\Python\Python314\site-packages\transcribe_cpp_native\_native\ggml-cpu-alderlake.dll
+whisper: using cpu backend (strict)
+whisper: weights memory-mapped: 255.4 MiB in CPU_Mapped
+[whisper-small-q8] loaded in 0.5s arch=whisper rss=138MB threads=4
+whisper@642: sched buffer CPU -> 32.3 MB
+whisper@642: sched buffer CPU -> 32.3 MB
+  ar 80630185  18.6s  6.28s  ومن بين أكثر الطرق شيوان التي تستخدم لتوضيح أهمية تنشأة الاجتماعية الإ
+whisper@642: sched buffer CPU -> 32.3 MB
+  ar 14207593  15.3s  4.93s  تشمل الموضوعات الأخرى المدرجة على جدوى الأعمال بالي الحفاظ على الغبات 
+whisper@642: sched buffer CPU -> 32.3 MB
+  ar 10366294  10.9s  5.10s  بسفة رياضياً شاملاً يمكن للنمر التصلق وإن لم يكن زالك بشكل جيد والسباح
+whisper@642: sched buffer CPU -> 32.3 MB
+  ar 18227539  14.5s  4.95s  استقال هون وسيتم استبداله في مجلس الوزراء بعدو البرلمان إد دافي من الم
+whisper@642: sched buffer CPU -> 32.3 MB
+  ar 18137127  15.6s  5.06s  تقرى مدينة سانترا الرومنتي كيا ذات الجمال الخلاب ناحية الشمال في مكان 
+whisper@642: sched buffer CPU -> 32.3 MB
+  ar 38511005  11.9s  4.80s  التقص القاسي هو المستاح العام لأي ظاهرة مناخية خطيرة قد تسبب ضررا أو ت
+whisper@642: sched buffer CPU -> 32.3 MB
+  ar 45203785  11.5s  4.82s  تملأ الغابات الكسيفة منتزة بحيرود بليفيتش الوطني وتشكلها بالأساس أججور
+whisper@642: sched buffer CPU -> 32.3 MB
+  ar 11967256  12.5s  4.84s  لمدينة برشلونة لغتين رسمية هما كتالونية والأسبانية يفضل حوالي نصف السك
+whisper@642: sched buffer CPU -> 32.3 MB
+  ar 12896123   6.1s  4.06s  و بوغمة من ذلك فإن منطوكت شنجن تعمل لنحدد ميك دولة واحدة في هذا الشأن
+whisper@642: sched buffer CPU -> 32.3 MB
+  ar 11777717   7.9s  4.42s  تصنع النباتات طعمها من الشمس من خلال التنفيل الضوء كما يوفيرون الظل
+whisper@642: sched buffer CPU -> 32.3 MB
+  ar 13556266  12.1s  4.30s  وأضافه أنه مع ذلك لا ينبغي أن يجبر على تحمل إلتزامات تتجاوز مرحلة نموه
+whisper@642: sched buffer CPU -> 32.3 MB
+  ar 93607078  15.9s  5.70s  كان يعمل أيضا في نقش الأوراق النقضية للعديد من البلدان ومن الأمثلة الح
+whisper@642: sched buffer CPU -> 32.3 MB
+  ar 88654394   9.5s  5.40s  إذا أردت أن تقترب من الأحداث، يجب عليك أن تدخل باكرا، وذلك للحصول على 
+whisper@642: sched buffer CPU -> 32.3 MB
+  ar 12983716   6.6s  3.85s  سرع المابدرت بريطانيا بمحاصرت ألمانيا بحري بعد اندلاع المناوشات
+whisper@642: sched buffer CPU -> 32.3 MB
+  ar 89853736  11.3s  4.71s  النقد الليبرالي لمجهود إعادة الإعمار قد ركز على منح عقود إعادة الإعمار
+whisper@642: sched buffer CPU -> 32.3 MB
+  ar 18057767  16.3s  5.87s  تتفاوت سياسات الغاء ولكن اعتباراً من اواخر اوزور لم تعد معظم سياسات ال
+whisper@642: sched buffer CPU -> 32.3 MB
+  ar 77487416   8.3s  4.07s  يشارك الجميع في المجتمع ويستخدمون أنظمة المواصلات يشتك الجميع من أنظمة
+whisper@642: sched buffer CPU -> 32.3 MB
+  ar 92671086  13.3s  3.94s  كان لدى الصين القديمة طريقة فريدة لعاد الفترات الزمانية المختلفة كانت 
+whisper@642: sched buffer CPU -> 32.3 MB
+  ar 15772381  10.0s  4.25s  تمكن العلماء من استنتاج أن المدد داكنة تؤثر على المدد داكنة الأخرى بنف
+whisper@642: sched buffer CPU -> 32.3 MB
+  ar 14265345  11.2s  3.99s  بدأ كومه 53 عام حكمه في وقت مبكر هذا العام ووقع مشروع قنون الشهر الماض
+whisper@642: sched buffer CPU -> 32.3 MB
+  ar 29235487  11.0s  4.69s  إذا لم تكن موتداً على القيادة على الطرق الريفية، فكن حذراً يوجد دائماً
+whisper@642: sched buffer CPU -> 32.3 MB
+  ar 65586982  11.7s  4.41s  ولا شيء يمكن رؤيته غير السماء الصافية الجميلة فوق الجبال الكثيرة المحي
+whisper@642: sched buffer CPU -> 32.3 MB
+  ar 78985186   5.3s  3.24s  إن فجرتكم بلا واحدة خارج مكتب الحاكم العين
+whisper@642: sched buffer CPU -> 32.3 MB
+  ar 32878237  10.6s  4.37s  ونتيجة لذلك يدخل الفنان واللفائف القمبة على خشبة المصرح ويشجع المصرح ن
+whisper@642: sched buffer CPU -> 32.3 MB
+  ar 11364966   6.7s  4.14s  كر في مصار التزلق على الجليد بعتباره مصاراً مماثل للمشي لمسافات طويلاً
+whisper@642: sched buffer CPU -> 32.3 MB
+  ar 34551831   9.0s  4.04s  السباعة هي بشكل اسي خليط من اسنين أو أكسر من المعيدين لا تنس أن هناك ا
+whisper@642: sched buffer CPU -> 32.3 MB
+  ar 10035416  14.2s  4.35s  تغادر حافلات المحطة دخلية بين المناطق عبر النهر في خلال اليوم على الرغ
+whisper@642: sched buffer CPU -> 32.3 MB
+  ar 16282306   7.7s  3.80s  خلق كل شيء في الكون من مدى خلق كل المواد من جزيئات صغيرة تسمى بالذرات
+whisper@642: sched buffer CPU -> 32.3 MB
+  ar 22355278   4.7s  3.50s  كما أثنى الزملاء المصارع على لونة
+whisper@642: sched buffer CPU -> 32.3 MB
+  ar 18022802   8.3s  3.66s  كما أنه من بعد السورة كانت المهن مفتوحة لجميع المتقدمين الزكور منما سم
+[whisper-small-q8/ar] WER=26.01% (light 27.04%, raw 37.61%) CER=6.78% RTF=0.413 RTFx=2.4 p50=4389ms
+whisper@642: sched buffer CPU -> 32.3 MB
+whisper@642: sched buffer CPU -> 32.3 MB
+  en 12741024  12.6s  3.27s  Unfortunately, stunning traffic flow is difficult because driver behav
+whisper@642: sched buffer CPU -> 32.3 MB
+  en 51063800   8.5s  3.28s  However, that is not true. Although there is something written on the 
+whisper@642: sched buffer CPU -> 32.3 MB
+  en 11593450  12.2s  3.44s  The Sundarbans are the largest littoral mangrove bell in the world, st
+whisper@642: sched buffer CPU -> 32.3 MB
+  en 82683563   9.2s  3.60s  Deval, who was married to two adult children, did not leave a big impr
+whisper@642: sched buffer CPU -> 32.3 MB
+  en 74893245  12.5s  3.82s  During the struggle for independence organized by the Mao movement, a 
+whisper@642: sched buffer CPU -> 32.3 MB
+  en 10899527   6.8s  3.06s  He was subsequently relocated to Addenbrook's Hospital in Cambridge.
+whisper@642: sched buffer CPU -> 32.3 MB
+  en 23726747   5.9s  3.05s  People may not anticipate that patience and understanding are also nec
+whisper@642: sched buffer CPU -> 32.3 MB
+  en 10894616  10.2s  3.41s  A well-rounded athlete, the tiger can climb, though not well, swim, le
+whisper@642: sched buffer CPU -> 32.3 MB
+  en 32084179   9.1s  3.89s  There are of course Christian theological explanations for this tradit
+whisper@642: sched buffer CPU -> 32.3 MB
+  en 16336914   6.9s  3.70s  Goats seem to have been first domesticated roughly 10,000 years ago in
+whisper@642: sched buffer CPU -> 32.3 MB
+  en 69236789  20.7s  3.28s  The word civilization comes from the Latin civilis, meaning civil, rel
+whisper@642: sched buffer CPU -> 32.3 MB
+  en 68734478   5.6s  3.14s  The surface of the moon is made of rocks and dust. The outer layer of 
+whisper@642: sched buffer CPU -> 32.3 MB
+  en 10411016  11.3s  3.25s  The city is also the base to climb the Nairai Gango volcano along with
+whisper@642: sched buffer CPU -> 32.3 MB
+  en 13153302   7.4s  2.96s  Large areas further north are quite sparsely populated and some is nea
+whisper@642: sched buffer CPU -> 32.3 MB
+  en 99995285   7.2s  3.35s  If you want to be close to the action, you're going to have to get in 
+whisper@642: sched buffer CPU -> 32.3 MB
+  en 15510957  10.5s  3.00s  Most of the smaller islands are independent nations or associated with
+whisper@642: sched buffer CPU -> 32.3 MB
+  en 30839291   7.9s  4.07s  Ottawa is kind of just charming by the Angle of Capital and features a
+whisper@642: sched buffer CPU -> 32.3 MB
+  en 66052724   8.6s  4.29s  Reentry shock comes on sooner than culture shock. There's less of a ho
+whisper@642: sched buffer CPU -> 32.3 MB
+  en 39413516  10.7s  5.51s  ASIS-EPC earlier launched worldwide for cost-saving functionality fact
+whisper@642: sched buffer CPU -> 32.3 MB
+  en 13963903  10.1s  4.01s  Next Gen is a system the FAA claims would allow aircraft to fly shorte
+whisper@642: sched buffer CPU -> 32.3 MB
+  en 67019916   7.3s  3.21s  The correlation between brain pathology and behavior supports scientis
+whisper@642: sched buffer CPU -> 32.3 MB
+  en 12820699   4.9s  2.95s  It has brought us the train, the car, and many other transportation de
+whisper@642: sched buffer CPU -> 32.3 MB
+  en 60754168   7.8s  3.22s  Due to the underwater topology, the return flow was concentrated at a 
+whisper@642: sched buffer CPU -> 32.3 MB
+  en 31119830   8.6s  3.41s  St. Petersburg Cruises include time and town. Cruise passengers are ex
+whisper@642: sched buffer CPU -> 32.3 MB
+  en 63063223   7.0s  3.12s  One can only wonder what the keyboard will become when something newer
+whisper@642: sched buffer CPU -> 32.3 MB
+  en 13458636   6.7s  3.34s  They have feet width scales and claws. They lay eggs and they walk on 
+whisper@642: sched buffer CPU -> 32.3 MB
+  en 31604688   7.9s  3.04s  Last week, media announced that Apple had informed it of 34 additional
+whisper@642: sched buffer CPU -> 32.3 MB
+  en 13362021  10.3s  3.96s  Also, after Revolution, occupants were open to all male applicants, al
+whisper@642: sched buffer CPU -> 32.3 MB
+  en 11531046   6.8s  3.17s  If you have watched the movie National Treasure, you may think a treas
+whisper@642: sched buffer CPU -> 32.3 MB
+  en 12728606  14.8s  3.16s  Similarly, by having a Shenzhen visa, you do not need to apply for vis
+[whisper-small-q8/en] WER=8.83% (light 9.37%, raw 15.58%) CER=3.67% RTF=0.376 RTFx=2.7 p50=3280ms
+[whisper-small-q8] wrote C:\Users\rn0x\Documents\Default Project\Speech-to-Text-ASR\results\whisper-small-q8.json  peak_rss=532.1MB

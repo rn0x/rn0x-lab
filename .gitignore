@@ -1,0 +1,34 @@
+# --- Python ---
+__pycache__/
+*.py[cod]
+.venv*/
+venv/
+.env
+
+# --- Downloaded models & weights (never committed — see each project's MODELS.md) ---
+**/models/
+*.gguf
+*.safetensors
+*.onnx
+*.bin
+*.pth
+*.pt
+*.tflite
+*.rknn
+
+# --- Downloaded tool binaries (TTS: see text-to-speech/MODELS.md) ---
+text-to-speech/tools/audio.cpp/*.exe
+text-to-speech/tools/audio.cpp/*.dll
+text-to-speech/tools/audio.cpp/espeak-ng-data/
+text-to-speech/tools/audio.cpp/tools/
+text-to-speech/tools/*.zip
+text-to-speech/tools/tiny-voca-arabic-space/.git/
+text-to-speech/tools/tiny-voca-arabic-space/model.json
+text-to-speech/tools/tiny-voca-arabic-space/catt_tashkeel/onnx_models/
+
+# --- OS / editors ---
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/

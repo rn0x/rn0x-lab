@@ -1,0 +1,39 @@
+{
+  "requests": [
+    {
+      "id": "_warmup_en",
+      "text": "This is a short warm-up sentence for the speech engine.",
+      "seed": 42,
+      "language": "en-us",
+      "voice_id": "am_onyx"
+    },
+    {
+      "id": "en_core",
+      "text": "Artificial intelligence is changing how companies work, but real success starts with understanding people and their needs.",
+      "seed": 42,
+      "language": "en-us",
+      "voice_id": "am_onyx"
+    },
+    {
+      "id": "en_numbers",
+      "text": "The launch is scheduled for March 15, 2026, and we expect 25,000 users in Q1, with revenue reaching $3.5 million.",
+      "seed": 42,
+      "language": "en-us",
+      "voice_id": "am_onyx"
+    },
+    {
+      "id": "en_long",
+      "text": "In the quiet hours before sunrise, the city breathes differently. Delivery trucks hum along empty avenues, bakers slide warm trays into bright windows, and early commuters watch the sky turn from ink to copper. Every street feels like a promise waiting to be kept.",
+      "seed": 42,
+      "language": "en-us",
+      "voice_id": "am_onyx"
+    },
+    {
+      "id": "en_expressive",
+      "text": "Wait — you built the entire prototype yourself in one weekend? That's incredible! Tell me everything, right now.",
+      "seed": 42,
+      "language": "en-us",
+      "voice_id": "am_onyx"
+    }
+  ]
+}

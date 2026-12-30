@@ -1,0 +1,87 @@
+{
+  "model_id": "phonon_ar_40m",
+  "runner": "audiocpp",
+  "load_ms": 621.75,
+  "total_wall_s": 19.776,
+  "peak_rss_mb": 527.3,
+  "warmups": [
+    {
+      "wav": "results\\raw\\phonon_ar_40m\\_warmup_ar.wav",
+      "wall_ms": 1076.62,
+      "audio_duration_s": 2.8,
+      "sample_rate": 24000,
+      "rtf": 0.3845,
+      "seed": 42
+    }
+  ],
+  "tasks": {
+    "ar_msa": {
+      "wav": "results\\raw\\phonon_ar_40m\\ar_msa.wav",
+      "wall_ms": 4166.93,
+      "audio_duration_s": 8.8,
+      "sample_rate": 24000,
+      "rtf": 0.4735,
+      "seed": 42
+    },
+    "ar_tashkeel": {
+      "wav": "results\\raw\\phonon_ar_40m\\ar_tashkeel.wav",
+      "wall_ms": 2423.61,
+      "audio_duration_s": 4.8,
+      "sample_rate": 24000,
+      "rtf": 0.5049,
+      "seed": 42
+    },
+    "ar_numbers": {
+      "wav": "results\\raw\\phonon_ar_40m\\ar_numbers.wav",
+      "wall_ms": 3732.19,
+      "audio_duration_s": 9.12,
+      "sample_rate": 24000,
+      "rtf": 0.4092,
+      "seed": 42
+    },
+    "ar_code_switch": {
+      "wav": "results\\raw\\phonon_ar_40m\\ar_code_switch.wav",
+      "wall_ms": 2271.49,
+      "audio_duration_s": 6.96,
+      "sample_rate": 24000,
+      "rtf": 0.3264,
+      "seed": 42
+    },
+    "ar_long": {
+      "wav": "results\\raw\\phonon_ar_40m\\ar_long.wav",
+      "wall_ms": 5483.04,
+      "audio_duration_s": 16.48,
+      "sample_rate": 24000,
+      "rtf": 0.3327,
+      "seed": 42
+    }
+  },
+  "meta": {
+    "name": "Phonon 40M Arabic",
+    "name_ar": "فونون 40M — العربية",
+    "vendor": "Gradium",
+    "params": "≈40M",
+    "languages": [
+      "ar"
+    ],
+    "voice": "Bilal",
+    "voice_id": "bilal",
+    "license": "CC BY-NC 4.0",
+    "commercial": false,
+    "cloning": "عبر Gradium Studio (خارجي)",
+    "runtime": "audio.cpp 0.9.10 · GGUF Q8_0 · CPU",
+    "url": "https://huggingface.co/gradium/phonon-40m-ar",
+    "source_note": "اختُبر عبر تحويل GGUF الرسمي من audio.cpp (الوزن الأصلي على HF يحتاج قبول بوابة).",
+    "tone": "#f0b35b",
+    "released": "ديسمبر 2026",
+    "tasks": [
+      "ar_msa",
+      "ar_tashkeel",
+      "ar_numbers",
+      "ar_code_switch",
+      "ar_long"
+    ]
+  },
+  "error": null,
+  "elapsed_s": 19.78
+}

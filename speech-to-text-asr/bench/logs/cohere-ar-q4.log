@@ -1,0 +1,103 @@
+ggml_vulkan: Found 2 Vulkan devices:
+ggml_vulkan: 0 = Intel(R) UHD Graphics (Intel Corporation) | uma: 1 | rebar: 1 | fp16: 1 | bf16: 0 | fp4: 0 | warp size: 32 | shared memory: 32768 | int dot: 1 | matrix cores: none
+ggml_vulkan: 1 = NVIDIA GeForce RTX 2050 (NVIDIA) | uma: 0 | rebar: 1 | fp16: 1 | bf16: 1 | fp4: 0 | warp size: 32 | shared memory: 49152 | int dot: 1 | matrix cores: NV_coopmat2
+load_backend: loaded Vulkan backend from C:\Users\rn0x\AppData\Roaming\Python\Python314\site-packages\transcribe_cpp_native\_native\ggml-vulkan.dll
+load_backend: loaded CPU backend from C:\Users\rn0x\AppData\Roaming\Python\Python314\site-packages\transcribe_cpp_native\_native\ggml-cpu-alderlake.dll
+cohere: using cpu backend (strict)
+cohere: weights memory-mapped: 1485.5 MiB in CPU_Mapped
+cohere: fused Q bias into pos_u/pos_v for 48 encoder blocks
+cohere: promoted 96 conv pointwise weights from F16 → F32 for CPU backend
+[cohere-ar-q4] loaded in 1.2s arch=cohere_asr rss=1527MB
+cohere@759: sched buffer CPU -> 264.8 MB
+cohere kv_cache: allocated 39.3 MB (f16) (self: 1024 session x 8 layers, cross: 233 T_enc x 8 layers)
+cohere@759: sched buffer CPU -> 264.8 MB
+  ar 80630185  18.6s  8.75s  ومن بين أكثر الطرق شيوعاً التي تستخدم لتوضيح أهمية التنشأة الاجتماعية 
+cohere@759: sched buffer CPU -> 217.8 MB
+cohere kv_cache: allocated 38.0 MB (f16) (self: 1024 session x 8 layers, cross: 192 T_enc x 8 layers)
+  ar 14207593  15.3s  6.99s  تشمل الموضوعات الأخرى المدرجة على جدول أعمال "بالي" الحفاظ على الغابات
+cohere@759: sched buffer CPU -> 155.6 MB
+cohere kv_cache: allocated 36.3 MB (f16) (self: 1024 session x 8 layers, cross: 137 T_enc x 8 layers)
+  ar 10366294  10.9s  6.04s  بصفة رياضية شاملة، يمكن للنمر التسلق (وإن لم يكن ذلك بشكل جيد) والسباح
+cohere@759: sched buffer CPU -> 206.8 MB
+cohere kv_cache: allocated 37.7 MB (f16) (self: 1024 session x 8 layers, cross: 182 T_enc x 8 layers)
+  ar 18227539  14.5s  7.39s  استقال هوهن وسيتم استبداله في مجلس الوزراء بعضو البرلمان إيد ديفي. من 
+cohere@759: sched buffer CPU -> 222.2 MB
+cohere kv_cache: allocated 38.1 MB (f16) (self: 1024 session x 8 layers, cross: 196 T_enc x 8 layers)
+  ar 18137127  15.6s  7.63s  تقع مدينة سنترا، الرومانتيكية ذات الجمال الخلاب ناحية الشمال، في مكان 
+cohere@759: sched buffer CPU -> 169.3 MB
+cohere kv_cache: allocated 36.7 MB (f16) (self: 1024 session x 8 layers, cross: 149 T_enc x 8 layers)
+  ar 38511005  11.9s  5.47s  الطقس القاسي هو المصطلح العام لأي ظاهرة مناخية خطيرة قد تسبب ضرراً أو 
+cohere@759: sched buffer CPU -> 164.2 MB
+cohere kv_cache: allocated 36.5 MB (f16) (self: 1024 session x 8 layers, cross: 145 T_enc x 8 layers)
+  ar 45203785  11.5s  6.93s  تملأ الغابات الكثيفة منتزه بحيرات بليفيتش الوطني، وتشكلها بالأساس أشجا
+cohere@759: sched buffer CPU -> 177.8 MB
+cohere kv_cache: allocated 36.9 MB (f16) (self: 1024 session x 8 layers, cross: 157 T_enc x 8 layers)
+  ar 11967256  12.5s  6.40s  لمدينة برشلونة لغتان رسميتان هما الكاتالونية والإسبانية. يفضل حوالي نص
+cohere@759: sched buffer CPU -> 87.4 MB
+cohere kv_cache: allocated 34.4 MB (f16) (self: 1024 session x 8 layers, cross: 77 T_enc x 8 layers)
+  ar 12896123   6.1s  3.26s  وبالرغم من ذلك، فإن منطقة "شنغن" تعني إلى حد ما كدولة واحدة في هذا الش
+cohere@759: sched buffer CPU -> 113.0 MB
+cohere kv_cache: allocated 35.1 MB (f16) (self: 1024 session x 8 layers, cross: 100 T_enc x 8 layers)
+  ar 11777717   7.9s  3.85s  تصنع النباتات طعامها من الشمس من خلال التمثيل الضوئي، كما يوفرون الظل.
+cohere@759: sched buffer CPU -> 171.7 MB
+cohere kv_cache: allocated 36.7 MB (f16) (self: 1024 session x 8 layers, cross: 151 T_enc x 8 layers)
+  ar 13556266  12.1s  6.41s  وأضاف أنه مع ذلك، لا ينبغي أن يجبروا على تحمل التزامات تتجاوز مرحلة نم
+cohere@759: sched buffer CPU -> 226.2 MB
+cohere kv_cache: allocated 38.2 MB (f16) (self: 1024 session x 8 layers, cross: 199 T_enc x 8 layers)
+  ar 93607078  15.9s  8.11s  كان يعمل أيضاً في نقش الأوراق النقدية للعديد من البلدان، ومن الأمثلة ا
+cohere@759: sched buffer CPU -> 135.3 MB
+cohere kv_cache: allocated 35.7 MB (f16) (self: 1024 session x 8 layers, cross: 119 T_enc x 8 layers)
+  ar 88654394   9.5s  4.13s  إذا أردت أن تقترب من الأحداث، فيجب عليك أن تدخل باكراً وذلك للحصول على
+cohere@759: sched buffer CPU -> 94.2 MB
+cohere kv_cache: allocated 34.6 MB (f16) (self: 1024 session x 8 layers, cross: 83 T_enc x 8 layers)
+  ar 12983716   6.6s  2.30s  سرعان ما بادرت بريطانيا بمحاصرة ألمانيا بحريًا بعد اندلاع المناوشات.
+cohere@759: sched buffer CPU -> 160.8 MB
+cohere kv_cache: allocated 36.4 MB (f16) (self: 1024 session x 8 layers, cross: 142 T_enc x 8 layers)
+  ar 89853736  11.3s  4.17s  النقد الليبرالي لمجهود إعادة الإعمار قد ركّز على منح عقود إعادة الإعما
+cohere@759: sched buffer CPU -> 231.4 MB
+cohere kv_cache: allocated 38.4 MB (f16) (self: 1024 session x 8 layers, cross: 204 T_enc x 8 layers)
+  ar 18057767  16.3s  6.09s  تتفاوت سياسات الإلغاء ولكن اعتباراً من أواخر آذار، لم تعد معظم سياسات 
+cohere@759: sched buffer CPU -> 118.1 MB
+cohere kv_cache: allocated 35.2 MB (f16) (self: 1024 session x 8 layers, cross: 104 T_enc x 8 layers)
+  ar 77487416   8.3s  3.50s  يشارك الجميع في المجتمع ويستخدمون أنظمة المواصلات. يشتكي الجميع من أنظ
+cohere@759: sched buffer CPU -> 189.8 MB
+cohere kv_cache: allocated 37.2 MB (f16) (self: 1024 session x 8 layers, cross: 167 T_enc x 8 layers)
+  ar 92671086  13.3s  6.24s  كان لدى الصين القديمة طريقة فريدة لعرض الفترات الزمنية المختلفة. كانت 
+cohere@759: sched buffer CPU -> 142.0 MB
+cohere kv_cache: allocated 35.9 MB (f16) (self: 1024 session x 8 layers, cross: 125 T_enc x 8 layers)
+  ar 15772381  10.0s  5.12s  تمكن العلماء من استنتاج أن المادة الداكنة تؤثر على المادة الداكنة الأخ
+cohere@759: sched buffer CPU -> 159.2 MB
+cohere kv_cache: allocated 36.4 MB (f16) (self: 1024 session x 8 layers, cross: 140 T_enc x 8 layers)
+  ar 14265345  11.2s  5.10s  بدأ كومو 53 عام حكمه في وقت مبكر هذا العام، ووقع مشروع قانون الشهر الم
+cohere@759: sched buffer CPU -> 156.4 MB
+cohere kv_cache: allocated 36.3 MB (f16) (self: 1024 session x 8 layers, cross: 138 T_enc x 8 layers)
+  ar 29235487  11.0s  5.05s  إذا لم تكن معتاداً على القيادة على الطرق الريفية، فكن حذراً. يوجد دائم
+cohere@759: sched buffer CPU -> 166.6 MB
+cohere kv_cache: allocated 36.6 MB (f16) (self: 1024 session x 8 layers, cross: 147 T_enc x 8 layers)
+  ar 65586982  11.7s  5.77s  ولا شيء يمكن رؤيته غير السماء الصافية الجميلة فوق الجبال الكثيرة المحي
+cohere@759: sched buffer CPU -> 75.5 MB
+cohere kv_cache: allocated 34.1 MB (f16) (self: 1024 session x 8 layers, cross: 67 T_enc x 8 layers)
+  ar 78985186   5.3s  2.87s  انفجرت قنبلة واحدة خارج مكتب الحاكم العام.
+cohere@759: sched buffer CPU -> 151.2 MB
+cohere kv_cache: allocated 36.2 MB (f16) (self: 1024 session x 8 layers, cross: 133 T_enc x 8 layers)
+  ar 32878237  10.6s  6.10s  ونتيجة لذلك، يدخن الفنانون لفائف القنب على خشبة المسرح ويشجع المسرح نف
+cohere@759: sched buffer CPU -> 95.0 MB
+cohere kv_cache: allocated 34.6 MB (f16) (self: 1024 session x 8 layers, cross: 84 T_enc x 8 layers)
+  ar 11364966   6.7s  3.99s  فكر في مسار التزلج على الجليد باعتباره مسارًا مماثلًا للمشي لمسافات طو
+cohere@759: sched buffer CPU -> 128.4 MB
+cohere kv_cache: allocated 35.5 MB (f16) (self: 1024 session x 8 layers, cross: 113 T_enc x 8 layers)
+  ar 34551831   9.0s  5.05s  السباك هي بشكل أساسي خليط من اثنين أو أكثر من المعادن، لا تنس أن هناك 
+cohere@759: sched buffer CPU -> 201.7 MB
+cohere kv_cache: allocated 37.6 MB (f16) (self: 1024 session x 8 layers, cross: 178 T_enc x 8 layers)
+  ar 10035416  14.2s  7.29s  تغادر الحافلات المحطّة الداخليّة بين المناطق عبر النهر في خلال اليوم، 
+cohere@759: sched buffer CPU -> 109.6 MB
+cohere kv_cache: allocated 35.0 MB (f16) (self: 1024 session x 8 layers, cross: 97 T_enc x 8 layers)
+  ar 16282306   7.7s  3.95s  خُلِقَ كل شيء في الكون من مادة. خُلقت كل المواد من جزيئات صغيرة تُسمى 
+cohere@759: sched buffer CPU -> 67.7 MB
+cohere kv_cache: allocated 33.9 MB (f16) (self: 1024 session x 8 layers, cross: 60 T_enc x 8 layers)
+  ar 22355278   4.7s  2.68s  كما أثنى الزملاء المصارعون على لونا.
+cohere@759: sched buffer CPU -> 118.1 MB
+cohere kv_cache: allocated 35.2 MB (f16) (self: 1024 session x 8 layers, cross: 104 T_enc x 8 layers)
+  ar 18022802   8.3s  4.85s  كما أنه من بعد الثورة، كانت المهن مفتوحة لجميع المتقدمين الذكور مما سم
+[cohere-ar-q4/ar] WER=4.08% (light 4.25%, raw 14.70%) CER=1.07% RTF=0.492 RTFx=2.0 p50=5294ms
+[cohere-ar-q4] wrote C:\Users\rn0x\Documents\Default Project\Speech-to-Text-ASR\results\cohere-ar-q4.json  peak_rss=2931.1MB

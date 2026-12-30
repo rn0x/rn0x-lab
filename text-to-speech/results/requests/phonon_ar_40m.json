@@ -1,0 +1,52 @@
+{
+  "requests": [
+    {
+      "id": "_warmup_ar",
+      "text": "مرحباً بكم في هذا الاختبار الصوتي القصير.",
+      "seed": 42,
+      "options": {
+        "voice_embedding_file": "models/Gradium-Phonon-GGUF/40m-ar/embeddings/bilal.safetensors"
+      }
+    },
+    {
+      "id": "ar_msa",
+      "text": "الذكاء الاصطناعي يغيّر طريقة عمل الشركات، لكن النجاح الحقيقي يبدأ من فهم الإنسان واحتياجاته قبل كتابة أي سطر برمجي.",
+      "seed": 42,
+      "options": {
+        "voice_embedding_file": "models/Gradium-Phonon-GGUF/40m-ar/embeddings/bilal.safetensors"
+      }
+    },
+    {
+      "id": "ar_tashkeel",
+      "text": "الْعِلْمُ نُورٌ وَالْجَهْلُ ظَلَامٌ، وَمَنْ جَدَّ وَجَدَ، وَمَنْ زَرَعَ حَصَدَ.",
+      "seed": 42,
+      "options": {
+        "voice_embedding_file": "models/Gradium-Phonon-GGUF/40m-ar/embeddings/bilal.safetensors"
+      }
+    },
+    {
+      "id": "ar_numbers",
+      "text": "حَضَرَ 3,500 زائر يوم 15 مارس 2026، وبلغت الإيرادات 125,750 ريالًا.",
+      "seed": 42,
+      "options": {
+        "voice_embedding_file": "models/Gradium-Phonon-GGUF/40m-ar/embeddings/bilal.safetensors"
+      }
+    },
+    {
+      "id": "ar_code_switch",
+      "text": "عندي meeting الساعة 3:30 مع الـ team بخصوص الـ presentation الجديد، خلينا نأجل الـ deadline ليوم الخميس.",
+      "seed": 42,
+      "options": {
+        "voice_embedding_file": "models/Gradium-Phonon-GGUF/40m-ar/embeddings/bilal.safetensors"
+      }
+    },
+    {
+      "id": "ar_long",
+      "text": "في صباحٍ هادئ، خرجَ الباحثُ من مختبره الصغير حاملًا دفترًا مليئًا بالملاحظات. كان يعلم أن الطريق إلى حلِّ المشكلة طويل، لكنه كان واثقًا أن الصبر والتجربة سيقودانه إلى الإجابة الصحيحة، فبدأ يومه بابتسامةٍ وأملٍ جديد.",
+      "seed": 42,
+      "options": {
+        "voice_embedding_file": "models/Gradium-Phonon-GGUF/40m-ar/embeddings/bilal.safetensors"
+      }
+    }
+  ]
+}

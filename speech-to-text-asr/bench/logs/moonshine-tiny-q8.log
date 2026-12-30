@@ -1,0 +1,72 @@
+ggml_vulkan: Found 2 Vulkan devices:
+ggml_vulkan: 0 = Intel(R) UHD Graphics (Intel Corporation) | uma: 1 | rebar: 1 | fp16: 1 | bf16: 0 | fp4: 0 | warp size: 32 | shared memory: 32768 | int dot: 1 | matrix cores: none
+ggml_vulkan: 1 = NVIDIA GeForce RTX 2050 (NVIDIA) | uma: 0 | rebar: 1 | fp16: 1 | bf16: 1 | fp4: 0 | warp size: 32 | shared memory: 49152 | int dot: 1 | matrix cores: NV_coopmat2
+load_backend: loaded Vulkan backend from C:\Users\rn0x\AppData\Roaming\Python\Python314\site-packages\transcribe_cpp_native\_native\ggml-vulkan.dll
+load_backend: loaded CPU backend from C:\Users\rn0x\AppData\Roaming\Python\Python314\site-packages\transcribe_cpp_native\_native\ggml-cpu-alderlake.dll
+moonshine_streaming: using cpu backend (strict)
+moonshine_streaming: weights memory-mapped: 46.6 MiB in CPU_Mapped
+[moonshine-tiny-q8] loaded in 0.3s arch=moonshine_streaming rss=114MB threads=4
+moonshine_streaming@498: sched buffer CPU -> 20.1 MB
+moonshine_streaming@498: sched buffer CPU -> 20.1 MB
+  en 12741024  12.6s  0.30s  Unfortunately, stunning traffic flow is difficult because dryer behavi
+moonshine_streaming@498: sched buffer CPU -> 11.5 MB
+  en 51063800   8.5s  0.26s  However, that is not true, although there is something written on the 
+moonshine_streaming@498: sched buffer CPU -> 19.2 MB
+  en 11593450  12.2s  0.36s  The Sundarbans are the largest littoral mangrove belt in the world str
+moonshine_streaming@498: sched buffer CPU -> 12.8 MB
+  en 82683563   9.2s  0.26s  Devolve. He was married to two adult children. Didn't I leave a big im
+moonshine_streaming@498: sched buffer CPU -> 19.9 MB
+  en 74893245  12.5s  0.30s  During the struggle for independence organized by the Mao movement, a 
+moonshine_streaming@498: sched buffer CPU -> 8.5 MB
+  en 10899527   6.8s  0.19s  He was subsequently relocated to Edinburgh, Sospatallan, Cambridge.
+moonshine_streaming@498: sched buffer CPU -> 7.1 MB
+  en 23726747   5.9s  0.19s  People may not anticipate that patience and understanding are also nec
+moonshine_streaming@498: sched buffer CPU -> 14.7 MB
+  en 10894616  10.2s  0.37s  A well-rounded athlete, the tire can climb, though not well, swim, lea
+moonshine_streaming@498: sched buffer CPU -> 12.5 MB
+  en 32084179   9.1s  0.32s  There are, of course, Christians theological explanations for this tra
+moonshine_streaming@498: sched buffer CPU -> 8.6 MB
+  en 16336914   6.9s  0.20s  Goats seemed to have been first domesticated roughly ten thousand year
+moonshine_streaming@498: sched buffer CPU -> 43.1 MB
+moonshine_streaming run: output began repeating a 6-token block; decode stopped with the repeats dropped (40 tokens kept). The transcript may be incomplete.
+  en 69236789  20.7s  0.67s  Words ofization comes from the Latin "civilus" meaning "civil" related
+moonshine_streaming@498: sched buffer CPU -> 6.6 MB
+  en 68734478   5.6s  0.17s  The surface of the moon is made of rocks and dust, the outer layer of 
+moonshine_streaming@498: sched buffer CPU -> 17.0 MB
+  en 10411016  11.3s  0.36s  The city is also the base to climb the Nairai-Dongo volcano along with
+moonshine_streaming@498: sched buffer CPU -> 9.5 MB
+  en 13153302   7.4s  0.19s  Large areas further north are quite sparsely populated and some is nea
+moonshine_streaming@498: sched buffer CPU -> 9.1 MB
+  en 99995285   7.2s  0.22s  If you want to be close to the action you're going to have to get in e
+moonshine_streaming@498: sched buffer CPU -> 15.4 MB
+  en 15510957  10.5s  0.21s  Most smaller islands are independent nations, more associated with Fra
+moonshine_streaming@498: sched buffer CPU -> 10.4 MB
+  en 30839291   7.9s  0.20s  Photo-1 is kind of just charming by the local popular features and arr
+moonshine_streaming@498: sched buffer CPU -> 11.6 MB
+  en 66052724   8.6s  0.23s  Reentry shot comes on sooner than Culture Shot, there's less of a hone
+moonshine_streaming@498: sched buffer CPU -> 15.9 MB
+  en 39413516  10.7s  0.34s  Aces EPC earlier launched worldwide for cost-saving functionality fact
+moonshine_streaming@498: sched buffer CPU -> 14.5 MB
+  en 13963903  10.1s  0.29s  Next gen is a system the FAA claims would allow aircraft to fly shorte
+moonshine_streaming@498: sched buffer CPU -> 9.3 MB
+  en 67019916   7.3s  0.15s  The correlation between brain pathology and behavior supports scientis
+moonshine_streaming@498: sched buffer CPU -> 5.5 MB
+  en 12820699   4.9s  0.13s  It has brought us a train, the car, and many other transportation devi
+moonshine_streaming@498: sched buffer CPU -> 10.2 MB
+  en 60754168   7.8s  0.24s  It did to begin your water to polish you the return flow is concentrat
+moonshine_streaming@498: sched buffer CPU -> 11.6 MB
+  en 31119830   8.6s  0.24s  St. Petersburg cruises include time and town. Cruise passengers are ex
+moonshine_streaming@498: sched buffer CPU -> 8.7 MB
+  en 63063223   7.0s  0.16s  One can only wonder what the keyboard will become when something newer
+moonshine_streaming@498: sched buffer CPU -> 8.2 MB
+  en 13458636   6.7s  0.19s  They have feet with scales and claws, they lay eggs, and they walk on 
+moonshine_streaming@498: sched buffer CPU -> 10.4 MB
+  en 31604688   7.9s  0.20s  Last week, Median Elsa Apple had informed it a 34 additional overheati
+moonshine_streaming@498: sched buffer CPU -> 14.9 MB
+  en 13362021  10.3s  0.21s  Also after revolution occupants were open to all male applicants, allo
+moonshine_streaming@498: sched buffer CPU -> 8.4 MB
+  en 11531046   6.8s  0.18s  If you have watched the movie National Treasure, you may think a treas
+moonshine_streaming@498: sched buffer CPU -> 25.6 MB
+  en 12728606  14.8s  0.39s  Similarly, by having a Shenzhen visa, you do not need to apply for vis
+[moonshine-tiny-q8/en] WER=19.09% (light 20.00%, raw 25.32%) CER=10.01% RTF=0.028 RTFx=35.7 p50=227ms
+[moonshine-tiny-q8] wrote C:\Users\rn0x\Documents\Default Project\Speech-to-Text-ASR\results\moonshine-tiny-q8.json  peak_rss=290.0MB

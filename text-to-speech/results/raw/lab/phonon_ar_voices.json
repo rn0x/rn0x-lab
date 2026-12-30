@@ -1,0 +1,20 @@
+{
+  "requests": [
+    {
+      "id": "phonon_ar_ammar",
+      "text": "الذكاء الاصطناعي يغيّر طريقة عمل الشركات، لكن النجاح الحقيقي يبدأ من فهم الإنسان واحتياجاته قبل كتابة أي سطر برمجي.",
+      "seed": 42,
+      "options": {
+        "voice_embedding_file": "models/Gradium-Phonon-GGUF/40m-ar/embeddings/ammar.safetensors"
+      }
+    },
+    {
+      "id": "phonon_ar_suhaib",
+      "text": "الذكاء الاصطناعي يغيّر طريقة عمل الشركات، لكن النجاح الحقيقي يبدأ من فهم الإنسان واحتياجاته قبل كتابة أي سطر برمجي.",
+      "seed": 42,
+      "options": {
+        "voice_embedding_file": "models/Gradium-Phonon-GGUF/40m-ar/embeddings/suhaib.safetensors"
+      }
+    }
+  ]
+}

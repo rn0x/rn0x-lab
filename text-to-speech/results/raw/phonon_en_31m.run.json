@@ -1,0 +1,78 @@
+{
+  "model_id": "phonon_en_31m",
+  "runner": "audiocpp",
+  "load_ms": 567.28,
+  "total_wall_s": 17.356,
+  "peak_rss_mb": 464.3,
+  "warmups": [
+    {
+      "wav": "results\\raw\\phonon_en_31m\\_warmup_en.wav",
+      "wall_ms": 1390.29,
+      "audio_duration_s": 3.28,
+      "sample_rate": 24000,
+      "rtf": 0.4239,
+      "seed": 42
+    }
+  ],
+  "tasks": {
+    "en_core": {
+      "wav": "results\\raw\\phonon_en_31m\\en_core.wav",
+      "wall_ms": 2861.39,
+      "audio_duration_s": 7.44,
+      "sample_rate": 24000,
+      "rtf": 0.3846,
+      "seed": 42
+    },
+    "en_numbers": {
+      "wav": "results\\raw\\phonon_en_31m\\en_numbers.wav",
+      "wall_ms": 4153.15,
+      "audio_duration_s": 10.32,
+      "sample_rate": 24000,
+      "rtf": 0.4024,
+      "seed": 42
+    },
+    "en_long": {
+      "wav": "results\\raw\\phonon_en_31m\\en_long.wav",
+      "wall_ms": 5222.25,
+      "audio_duration_s": 17.12,
+      "sample_rate": 24000,
+      "rtf": 0.305,
+      "seed": 42
+    },
+    "en_expressive": {
+      "wav": "results\\raw\\phonon_en_31m\\en_expressive.wav",
+      "wall_ms": 3161.59,
+      "audio_duration_s": 7.44,
+      "sample_rate": 24000,
+      "rtf": 0.4249,
+      "seed": 42
+    }
+  },
+  "meta": {
+    "name": "Phonon 31M English",
+    "name_ar": "فونون 31M — الإنجليزية",
+    "vendor": "Gradium",
+    "params": "≈31M",
+    "languages": [
+      "en"
+    ],
+    "voice": "Preston",
+    "voice_id": "preston",
+    "license": "Apache 2.0",
+    "commercial": true,
+    "cloning": "لا (أصوات جاهزة + Voice Builder سابقًا)",
+    "runtime": "audio.cpp 0.9.10 · GGUF Q8_0 · CPU",
+    "url": "https://huggingface.co/gradium/phonon-31m-en",
+    "source_note": "الوزن الأصلي مفتوح (Apache 2.0) ويُحمّل دون بوابة.",
+    "tone": "#f0b35b",
+    "released": "أكتوبر 2026",
+    "tasks": [
+      "en_core",
+      "en_numbers",
+      "en_long",
+      "en_expressive"
+    ]
+  },
+  "error": null,
+  "elapsed_s": 17.36
+}

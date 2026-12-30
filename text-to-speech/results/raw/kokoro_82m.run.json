@@ -1,0 +1,78 @@
+{
+  "model_id": "kokoro_82m",
+  "runner": "audiocpp",
+  "load_ms": 1214.94,
+  "total_wall_s": 36.394,
+  "peak_rss_mb": 1562.0,
+  "warmups": [
+    {
+      "wav": "results\\raw\\kokoro_82m\\_warmup_en.wav",
+      "wall_ms": 2610.26,
+      "audio_duration_s": 3.825,
+      "sample_rate": 24000,
+      "rtf": 0.6824,
+      "seed": 42
+    }
+  ],
+  "tasks": {
+    "en_core": {
+      "wav": "results\\raw\\kokoro_82m\\en_core.wav",
+      "wall_ms": 5318.54,
+      "audio_duration_s": 7.625,
+      "sample_rate": 24000,
+      "rtf": 0.6975,
+      "seed": 42
+    },
+    "en_numbers": {
+      "wav": "results\\raw\\kokoro_82m\\en_numbers.wav",
+      "wall_ms": 8302.85,
+      "audio_duration_s": 10.85,
+      "sample_rate": 24000,
+      "rtf": 0.7652,
+      "seed": 42
+    },
+    "en_long": {
+      "wav": "results\\raw\\kokoro_82m\\en_long.wav",
+      "wall_ms": 13284.6,
+      "audio_duration_s": 16.55,
+      "sample_rate": 24000,
+      "rtf": 0.8027,
+      "seed": 42
+    },
+    "en_expressive": {
+      "wav": "results\\raw\\kokoro_82m\\en_expressive.wav",
+      "wall_ms": 5663.05,
+      "audio_duration_s": 6.975,
+      "sample_rate": 24000,
+      "rtf": 0.8119,
+      "seed": 42
+    }
+  },
+  "meta": {
+    "name": "Kokoro 82M",
+    "name_ar": "كوكورو 82M",
+    "vendor": "hexgrad",
+    "params": "82M",
+    "languages": [
+      "en"
+    ],
+    "voice": "am_onyx",
+    "voice_id": "am_onyx",
+    "license": "Apache 2.0",
+    "commercial": true,
+    "cloning": "لا",
+    "runtime": "audio.cpp 0.9.10 · GGUF Q8_0 + eSpeak-ng · CPU",
+    "url": "https://huggingface.co/hexgrad/Kokoro-82M",
+    "source_note": "لا يدعم العربية؛ يُستخدم كخط أساس إنجليزي خفيف. يتطلب مكتبة eSpeak-ng للتحويل الصوتي.",
+    "tone": "#8fb8ff",
+    "released": "يناير 2025",
+    "tasks": [
+      "en_core",
+      "en_numbers",
+      "en_long",
+      "en_expressive"
+    ]
+  },
+  "error": null,
+  "elapsed_s": 36.4
+}

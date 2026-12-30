@@ -1,0 +1,1122 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>أفضل نماذج تحويل الكلام إلى نص خفيفة (عربي + إنجليزي) — تقييم عملي 2026</title>
+<meta name="description" content="بحث وتقييم عملي لـ 25+ نموذج ASR خفيف يدعم العربية والإنجليزية: دقة WER/CER، السرعة على المعالج، الذاكرة، الحجم، والترخيص.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@300;400;500;600;700&family=Readex+Pro:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* ============================== tokens ============================== */
+:root{
+  --bg:#060913; --bg2:#0a1022; --card:rgba(17,25,48,.72); --card2:rgba(12,18,38,.9);
+  --line:rgba(148,163,184,.14); --line2:rgba(148,163,184,.26);
+  --txt:#e8eefb; --muted:#94a3b8; --dim:#64748b;
+  --cyan:#22d3ee; --violet:#a78bfa; --gold:#f5c26b; --green:#34d399; --red:#fb7185; --amber:#fbbf24; --blue:#60a5fa; --pink:#f472b6;
+  --grad:linear-gradient(90deg,#22d3ee,#818cf8 45%,#f5c26b);
+  --grad2:linear-gradient(135deg,#0ea5e9,#6366f1 55%,#a855f7);
+  --radius:20px;
+  --font:'IBM Plex Sans Arabic','Readex Pro',system-ui,'Segoe UI',Tahoma,sans-serif;
+  --display:'Readex Pro','IBM Plex Sans Arabic',system-ui,sans-serif;
+  --mono:'JetBrains Mono',ui-monospace,Consolas,monospace;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0; font-family:var(--font); color:var(--txt); background:var(--bg);
+  -webkit-font-smoothing:antialiased; line-height:1.75; overflow-x:hidden;
+}
+body::before{
+  content:""; position:fixed; inset:0; z-index:-2; pointer-events:none;
+  background:
+    radial-gradient(900px 520px at 85% -5%, rgba(34,211,238,.14), transparent 60%),
+    radial-gradient(900px 620px at 8% 8%, rgba(139,92,246,.15), transparent 62%),
+    radial-gradient(1000px 700px at 50% 110%, rgba(245,194,107,.08), transparent 60%),
+    linear-gradient(180deg,#060913,#080d1c 45%,#060913);
+}
+body::after{
+  content:""; position:fixed; inset:0; z-index:-1; pointer-events:none; opacity:.35;
+  background-image:linear-gradient(rgba(148,163,184,.055) 1px, transparent 1px),linear-gradient(90deg, rgba(148,163,184,.055) 1px, transparent 1px);
+  background-size:56px 56px; mask-image:radial-gradient(ellipse at 50% 0%, #000 20%, transparent 75%);
+}
+a{color:var(--cyan); text-decoration:none}
+a:hover{text-decoration:underline}
+.wrap{max-width:1200px; margin:0 auto; padding:0 22px}
+.ltr{direction:ltr; unicode-bidi:isolate; font-family:var(--mono)}
+.mono{font-family:var(--mono)}
+::selection{background:rgba(34,211,238,.32)}
+
+/* ============================== nav ============================== */
+nav.top{
+  position:sticky; top:0; z-index:50; backdrop-filter:blur(16px); -webkit-backdrop-filter:blur(16px);
+  background:rgba(6,9,19,.74); border-bottom:1px solid var(--line);
+}
+nav.top .inner{max-width:1200px; margin:0 auto; padding:10px 22px; display:flex; align-items:center; gap:18px; flex-wrap:wrap}
+.brand{display:flex; align-items:center; gap:10px; font-family:var(--display); font-weight:600; font-size:15px; white-space:nowrap}
+.brand .dot{width:28px; height:28px; border-radius:9px; background:var(--grad2); display:grid; place-items:center; font-size:14px; box-shadow:0 0 22px rgba(99,102,241,.55)}
+.brand small{color:var(--muted); font-family:var(--mono); font-weight:400; font-size:11px; margin-inline-start:4px}
+nav.top .links{display:flex; gap:4px; flex-wrap:wrap; margin-inline-start:auto}
+nav.top .links a{
+  color:#cbd5e1; font-size:13px; padding:6px 11px; border-radius:999px; text-decoration:none; transition:.2s; white-space:nowrap;
+}
+nav.top .links a:hover{background:rgba(148,163,184,.12); color:#fff}
+
+/* ============================== hero ============================== */
+header.hero{padding:74px 0 36px; position:relative}
+.kicker{
+  display:inline-flex; align-items:center; gap:8px; font-family:var(--mono); font-size:12px; letter-spacing:.04em;
+  color:var(--cyan); background:rgba(34,211,238,.08); border:1px solid rgba(34,211,238,.25); padding:5px 13px; border-radius:999px;
+}
+.kicker i{width:7px; height:7px; border-radius:50%; background:var(--cyan); box-shadow:0 0 10px var(--cyan); animation:pulse 2s infinite}
+@keyframes pulse{50%{opacity:.35}}
+h1{
+  font-family:var(--display); font-weight:600; font-size:clamp(30px,4.6vw,54px); line-height:1.28; margin:20px 0 14px;
+  letter-spacing:-.01em;
+}
+h1 .g{background:var(--grad); -webkit-background-clip:text; background-clip:text; color:transparent}
+.lead{color:#b6c2d9; font-size:clamp(15px,1.6vw,18.5px); max-width:880px; margin:0 0 26px}
+.hero-stats{display:grid; grid-template-columns:repeat(auto-fit,minmax(150px,1fr)); gap:12px; margin:26px 0 8px}
+.stat{
+  background:var(--card); border:1px solid var(--line); border-radius:16px; padding:16px 16px 13px; position:relative; overflow:hidden;
+}
+.stat::before{content:""; position:absolute; inset-inline-start:0; top:0; bottom:0; width:3px; background:var(--grad)}
+.stat b{display:block; font-family:var(--display); font-size:26px; font-weight:600; line-height:1.25; color:#fff}
+.stat span{font-size:12.5px; color:var(--muted)}
+.winners{display:grid; grid-template-columns:repeat(auto-fit,minmax(250px,1fr)); gap:14px; margin-top:26px}
+.win{
+  position:relative; background:linear-gradient(160deg,rgba(25,36,68,.92),rgba(11,17,36,.92)); border:1px solid var(--line2);
+  border-radius:var(--radius); padding:18px 18px 16px; overflow:hidden; transition:.25s;
+}
+.win:hover{transform:translateY(-3px); border-color:rgba(34,211,238,.4); box-shadow:0 18px 50px -20px rgba(34,211,238,.35)}
+.win .medal{position:absolute; inset-inline-start:14px; top:13px; font-size:22px; opacity:.95}
+.win .cap{font-size:12px; color:var(--cyan); font-family:var(--mono); margin-bottom:4px; padding-inline-start:32px; min-height:22px}
+.win h3{margin:0 0 2px; font-family:var(--display); font-size:19px; font-weight:600}
+.win .why{font-size:13px; color:var(--muted); margin-top:6px; min-height:42px}
+.win .big{display:flex; gap:14px; margin-top:10px; flex-wrap:wrap}
+.win .big div{background:rgba(2,6,18,.45); border:1px solid var(--line); border-radius:12px; padding:7px 11px; font-size:12px; color:var(--muted)}
+.win .big b{display:block; font-family:var(--mono); font-size:16.5px; color:#fff; font-weight:600}
+
+/* ============================== sections ============================== */
+section{padding:54px 0 10px; scroll-margin-top:64px}
+.sec-head{margin-bottom:24px; max-width:900px}
+.sec-head .no{font-family:var(--mono); font-size:12px; color:var(--gold); letter-spacing:.08em}
+.sec-head h2{font-family:var(--display); font-size:clamp(23px,3vw,34px); font-weight:600; margin:4px 0 8px; line-height:1.35}
+.sec-head p{color:var(--muted); margin:0; font-size:15px}
+.card{background:var(--card); border:1px solid var(--line); border-radius:var(--radius); padding:20px}
+.grid2{display:grid; grid-template-columns:repeat(auto-fit,minmax(320px,1fr)); gap:16px; align-items:start}
+.grid2>*{min-width:0}
+.note{font-size:12.5px; color:var(--dim); margin-top:10px}
+
+/* tldr */
+.tldr{display:grid; grid-template-columns:repeat(auto-fit,minmax(270px,1fr)); gap:14px}
+.tldr .card{padding:18px 18px 16px; position:relative}
+.tldr h4{margin:0 0 6px; font-size:15.5px; font-family:var(--display); font-weight:600; display:flex; align-items:center; gap:8px}
+.tldr h4 .ic{width:26px; height:26px; border-radius:8px; display:grid; place-items:center; font-size:13px; background:rgba(34,211,238,.12); border:1px solid rgba(34,211,238,.25)}
+.tldr p{margin:0; font-size:13.5px; color:#b6c2d9}
+.tldr .hl{color:#fff; font-weight:600}
+
+/* controls */
+.controls{display:flex; gap:10px; align-items:center; flex-wrap:wrap; margin-bottom:14px}
+.seg{display:inline-flex; background:rgba(15,23,45,.9); border:1px solid var(--line); border-radius:12px; padding:3px; gap:2px}
+.seg button{
+  background:transparent; border:0; color:var(--muted); font-family:var(--font); font-size:13px; padding:6px 14px; border-radius:9px; cursor:pointer; transition:.2s;
+}
+.seg button.on{background:rgba(34,211,238,.16); color:#fff; box-shadow:inset 0 0 0 1px rgba(34,211,238,.3)}
+.chips{display:flex; gap:6px; flex-wrap:wrap}
+.chip{
+  border:1px solid var(--line); background:rgba(15,23,45,.7); color:#cbd5e1; font-size:12px; padding:5px 11px; border-radius:999px; cursor:pointer; transition:.2s; font-family:var(--font);
+}
+.chip.on{background:rgba(167,139,250,.18); border-color:rgba(167,139,250,.45); color:#fff}
+input.search{
+  background:rgba(15,23,45,.85); border:1px solid var(--line); color:var(--txt); border-radius:11px; padding:8px 13px; font-family:var(--font); font-size:13px; min-width:190px; outline:none;
+}
+input.search:focus{border-color:rgba(34,211,238,.5)}
+
+/* table */
+.table-wrap{overflow-x:auto; border:1px solid var(--line); border-radius:18px; background:rgba(10,16,35,.72)}
+table{border-collapse:collapse; width:100%; min-width:960px; font-size:13.5px}
+thead th{
+  position:sticky; top:0; background:rgba(13,20,42,.97); z-index:2; text-align:right; padding:12px 12px; font-weight:600; color:#cbd5e1;
+  font-size:12.5px; border-bottom:1px solid var(--line2); white-space:nowrap; cursor:pointer; user-select:none;
+}
+thead th .arr{opacity:.35; font-size:10px; margin-inline-start:3px}
+thead th.sorted .arr{opacity:1; color:var(--cyan)}
+thead th.nosort{cursor:default}
+tbody td{padding:11px 12px; border-bottom:1px solid rgba(148,163,184,.08); vertical-align:middle}
+tbody tr:hover{background:rgba(34,211,238,.045)}
+tbody tr:last-child td{border-bottom:0}
+.mname{display:flex; flex-direction:column; gap:3px; min-width:190px}
+.mname b{font-weight:600; font-size:14px; color:#f1f5f9}
+.mname span{font-size:11.5px; color:var(--dim)}
+.rank{font-family:var(--mono); color:var(--dim); font-size:12px}
+.wbar{height:5px; border-radius:4px; background:rgba(148,163,184,.15); margin-top:5px; overflow:hidden; width:110px}
+.wbar i{display:block; height:100%; border-radius:4px; background:linear-gradient(90deg,#34d399,#fbbf24 55%,#fb7185); transition:width .6s}
+.num{font-family:var(--mono); font-weight:500; white-space:nowrap}
+.sub{display:block; font-size:10.5px; color:var(--dim); font-weight:400; margin-top:1px}
+.badge{display:inline-flex; align-items:center; gap:4px; font-size:11px; padding:2px 8px; border-radius:999px; border:1px solid var(--line); white-space:nowrap; font-family:var(--mono)}
+.badge.ultra{background:rgba(52,211,153,.12); border-color:rgba(52,211,153,.35); color:#6ee7b7}
+.badge.light{background:rgba(34,211,238,.12); border-color:rgba(34,211,238,.35); color:#67e8f9}
+.badge.mid{background:rgba(251,191,36,.12); border-color:rgba(251,191,36,.35); color:#fcd34d}
+.badge.heavy{background:rgba(251,113,133,.12); border-color:rgba(251,113,133,.35); color:#fda4af}
+.badge.ok{background:rgba(52,211,153,.1); border-color:rgba(52,211,153,.3); color:#6ee7b7}
+.badge.no{background:rgba(148,163,184,.08); color:var(--dim); text-decoration:line-through}
+.medal-s{font-size:14px; margin-inline-end:3px}
+
+/* charts */
+.chart-card{padding:18px 14px 10px 18px; overflow:hidden}
+.chart-card h3{margin:0 0 2px; font-family:var(--display); font-size:17px; font-weight:600}
+.chart-card .sub-t{font-size:12.5px; color:var(--muted); margin-bottom:8px}
+.chart-wrap svg{width:100%; height:auto; display:block; font-family:var(--font); direction:ltr}
+.legend{display:flex; flex-wrap:wrap; gap:6px 14px; padding:6px 8px 8px; font-size:11.5px; color:var(--muted)}
+.legend i{display:inline-block; width:9px; height:9px; border-radius:50%; margin-inline-end:5px}
+
+/* model cards */
+.models-grid{display:grid; grid-template-columns:repeat(auto-fill,minmax(330px,1fr)); gap:14px}
+.mcard{
+  background:linear-gradient(165deg,rgba(20,30,58,.85),rgba(10,16,34,.9)); border:1px solid var(--line); border-radius:18px; padding:16px 16px 14px;
+  display:flex; flex-direction:column; gap:9px; transition:.25s; position:relative; scroll-margin-top:80px;
+}
+.mcard:hover{border-color:rgba(148,163,184,.38); transform:translateY(-2px)}
+.mcard .top{display:flex; align-items:flex-start; justify-content:space-between; gap:8px}
+.mcard h4{margin:0; font-family:var(--display); font-size:16px; font-weight:600; line-height:1.45}
+.mcard .fam{font-size:11.5px; color:var(--dim); font-family:var(--mono)}
+.mcard p.notes{margin:0; font-size:12.8px; color:#a9b7cf; line-height:1.7}
+.mstats{display:grid; grid-template-columns:repeat(4,1fr); gap:6px}
+.mstats div{background:rgba(2,6,18,.45); border:1px solid var(--line); border-radius:11px; padding:7px 6px; text-align:center}
+.mstats b{display:block; font-family:var(--mono); font-size:13.5px; color:#fff}
+.mstats span{font-size:10px; color:var(--dim)}
+.mstats .na b{color:var(--dim)}
+.mlinks{display:flex; gap:8px; flex-wrap:wrap; align-items:center; margin-top:auto; padding-top:4px}
+.mlinks a{font-size:11.5px; padding:4px 10px; border-radius:9px; border:1px solid var(--line); background:rgba(15,23,45,.7); color:#cbd5e1; text-decoration:none}
+.mlinks a:hover{border-color:rgba(34,211,238,.5); color:#fff}
+.mlinks .sp{flex:1}
+
+/* examples */
+.ex-bar{display:flex; gap:10px; flex-wrap:wrap; align-items:center; margin-bottom:14px}
+select.sel{background:rgba(15,23,45,.9); color:var(--txt); border:1px solid var(--line); border-radius:11px; padding:8px 12px; font-family:var(--font); font-size:13px; outline:none; max-width:100%}
+.ex-card{padding:18px 20px}
+.ex-clip{border:1px solid var(--line); border-radius:15px; padding:13px 15px; background:rgba(7,12,27,.55); margin-bottom:12px}
+.ex-clip .meta{display:flex; gap:8px; flex-wrap:wrap; align-items:center; font-size:11.5px; color:var(--muted); margin-bottom:8px}
+.ex-line{font-size:15.5px; line-height:2.05}
+.ex-line .lbl{display:inline-block; font-family:var(--mono); font-size:10.5px; padding:1px 7px; border-radius:6px; margin-inline-end:8px; vertical-align:middle}
+.lbl.ref{background:rgba(96,165,250,.14); color:#93c5fd; border:1px solid rgba(96,165,250,.3)}
+.lbl.hyp{background:rgba(52,211,153,.12); color:#6ee7b7; border:1px solid rgba(52,211,153,.3)}
+.tok-ok{color:#e2e8f0}
+.tok-bad{color:#fecdd3; background:rgba(251,113,133,.17); border-bottom:2px solid #fb7185; border-radius:4px; padding:0 3px}
+.tok-miss{color:#fde68a; background:rgba(251,191,36,.13); border-bottom:2px dashed #fbbf24; border-radius:4px; padding:0 3px; text-decoration:line-through; text-decoration-color:rgba(251,191,36,.55)}
+.ex-empty{color:var(--muted); text-align:center; padding:30px}
+
+/* landscape / timeline */
+.timeline{position:relative; padding-inline-start:22px; margin-top:6px}
+.timeline::before{content:""; position:absolute; inset-inline-start:5px; top:6px; bottom:6px; width:2px; background:linear-gradient(180deg,#22d3ee,#818cf8,#f5c26b)}
+.tl{position:relative; padding:0 0 20px 0}
+.tl::before{content:""; position:absolute; inset-inline-start:-22px; top:7px; width:12px; height:12px; border-radius:50%; background:#0b1226; border:2.5px solid var(--cyan); box-shadow:0 0 0 4px rgba(34,211,238,.12)}
+.tl .when{font-family:var(--mono); font-size:11.5px; color:var(--gold)}
+.tl h4{margin:2px 0 3px; font-family:var(--display); font-size:16.5px; font-weight:600}
+.tl p{margin:0; color:#a9b7cf; font-size:13.5px}
+.tl .links{display:flex; gap:8px; flex-wrap:wrap; margin-top:6px}
+.tl .links a{font-size:11.5px; font-family:var(--mono); color:var(--cyan)}
+.stars{display:inline-flex; align-items:center; gap:4px; font-family:var(--mono); font-size:11px; color:#fcd34d; background:rgba(251,191,36,.1); border:1px solid rgba(251,191,36,.25); border-radius:999px; padding:1px 8px; margin-inline-start:6px; vertical-align:middle}
+
+/* links cards */
+.links-grid{display:grid; grid-template-columns:repeat(auto-fit,minmax(320px,1fr)); gap:14px; margin-top:16px}
+.linkcard{position:relative; background:linear-gradient(160deg,rgba(24,35,66,.9),rgba(10,16,34,.92)); border:1px solid var(--line2); border-radius:18px; padding:18px}
+.linkcard .tag{font-family:var(--mono); font-size:11px; color:var(--cyan)}
+.linkcard h4{margin:3px 0 6px; font-size:17px; font-family:var(--display)}
+.linkcard p{margin:0 0 8px; font-size:13.3px; color:#a9b7cf}
+.linkcard ul{margin:0; padding-inline-start:18px; font-size:13px; color:#c3cfe3}
+.linkcard li{margin-bottom:4px}
+
+/* method */
+.method-grid{display:grid; grid-template-columns:repeat(auto-fit,minmax(290px,1fr)); gap:14px}
+.method-grid h4{margin:0 0 6px; font-family:var(--display); font-size:15.5px}
+.method-grid p, .method-grid li{font-size:13.2px; color:#a9b7cf}
+.method-grid ul{margin:0; padding-inline-start:18px}
+code.inline{font-family:var(--mono); font-size:12px; background:rgba(148,163,184,.12); padding:1px 6px; border-radius:6px; color:#c7d2fe; direction:ltr; display:inline-block}
+pre{font-family:var(--mono); font-size:12.2px; background:rgba(2,6,18,.65); border:1px solid var(--line); border-radius:12px; padding:12px 14px; overflow-x:auto; direction:ltr; text-align:left; color:#c7d2fe; line-height:1.65; white-space:pre-wrap; word-break:break-word}
+.warn{border-inline-start:3px solid var(--amber); background:rgba(251,191,36,.06); padding:12px 14px; border-radius:10px; font-size:13px; color:#e5d3a4}
+.warn b{color:#fde68a}
+
+/* footer */
+footer{margin-top:56px; border-top:1px solid var(--line); padding:26px 0 40px; color:var(--dim); font-size:12.5px}
+footer .inner{max-width:1200px; margin:0 auto; padding:0 22px; display:flex; gap:16px; flex-wrap:wrap; justify-content:space-between}
+
+/* reveal */
+.reveal{opacity:0; transform:translateY(16px); transition:opacity .7s ease, transform .7s ease}
+.reveal.in{opacity:1; transform:none}
+@media (prefers-reduced-motion:reduce){.reveal{opacity:1; transform:none; transition:none}}
+@media (max-width:720px){
+  header.hero{padding-top:44px}
+  nav.top .links{display:none}
+  .mstats{grid-template-columns:repeat(2,1fr)}
+  section{padding-top:40px}
+}
+</style>
+</head>
+<body>
+
+<nav class="top">
+  <div class="inner">
+    <div class="brand"><span class="dot">🎙️</span> ASR Lab <small>bench·2026</small></div>
+    <div class="links">
+      <a href="#tldr">الخلاصة</a>
+      <a href="#leaderboard">لوحة الصدارة</a>
+      <a href="#charts">المقارنة البصرية</a>
+      <a href="#picks">التوصيات</a>
+      <a href="#models">بطاقات النماذج</a>
+      <a href="#examples">أمثلة حقيقية</a>
+      <a href="#landscape">المشهد 2026</a>
+      <a href="#method">المنهجية</a>
+    </div>
+  </div>
+</nav>
+
+<header class="hero">
+  <div class="wrap">
+    <span class="kicker"><i></i> تقييم عملي مستقل · 30 ديسمبر 2026 · تشغيل محلي بالكامل على CPU</span>
+    <h1>أفضل نماذج <span class="g">تحويل الكلام إلى نص</span> خفيفة الوزن<br>للعربية والإنجليزية في 2026</h1>
+    <p class="lead">اختبرنا <b id="stat-models">—</b> نموذجًا وتكوينًا مختلفًا — من نماذج بحجم 17 ميجابايت تعمل على الهاتف إلى نماذج 2 مليار معامل — على نفس التتبعات الصوتية الحقيقية من <b>FLEURS</b>، وقسنا الدقة (WER/CER) والسرعة الفعلية على المعالج والذاكرة وحجم النموذج والترخيص. الهدف: إجابة واضحة لأفضل خيار للعربية والإنجليزية على أجهزة محدودة مثل الهواتف وأجهزة CPU.</p>
+    <div class="hero-stats" id="hero-stats"></div>
+    <div class="winners" id="hero-winners"></div>
+  </div>
+</header>
+
+<main>
+<section id="tldr">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="no">01 · الإجابة المختصرة</div>
+      <h2>خلاصة في ست نقاط</h2>
+      <p>كل الأرقام أدناه مقاسة محليًا على 30 مقطعًا عربيًا (328 ثانية) و30 مقطعًا إنجليزيًا (276 ثانية) من مجموعة اختبار FLEURS، بأربعة خيوط معالج CPU فقط.</p>
+    </div>
+    <div class="tldr" id="tldr-cards"></div>
+  </div>
+</section>
+
+<section id="leaderboard">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="no">02 · النتائج</div>
+      <h2>لوحة الصدارة التفاعلية</h2>
+      <p>اضغط على عناوين الأعمدة للترتيب. <b>WER</b> = نسبة الخطأ في الكلمات (أقل = أفضل) بعد التطبيع القياسي؛ <b>CER</b> = نسبة الخطأ في الأحرف؛ <b>×الزمن الحقيقي</b> = كم ثانية صوت يعالجها النموذج في ثانية واحدة (أعلى = أسرع).</p>
+    </div>
+    <div class="controls">
+      <div class="seg" id="lb-lang">
+        <button data-lang="ar" class="on">العربية</button>
+        <button data-lang="en">English</button>
+      </div>
+      <div class="chips" id="lb-size">
+        <button class="chip on" data-size="all">كل الأحجام</button>
+        <button class="chip" data-size="ultra">فائق الخفة ≤120MB</button>
+        <button class="chip" data-size="light">خفيف ≤500MB</button>
+        <button class="chip" data-size="mid">متوسط ≤1.3GB</button>
+        <button class="chip" data-size="heavy">كبير &gt;1.3GB</button>
+      </div>
+      <input class="search" id="lb-search" type="search" placeholder="ابحث باسم النموذج أو العائلة…">
+    </div>
+    <div class="table-wrap">
+      <table id="lb-table">
+        <thead><tr id="lb-head"></tr></thead>
+        <tbody id="lb-body"></tbody>
+      </table>
+    </div>
+    <p class="note" id="lb-note"></p>
+  </div>
+</section>
+
+<section id="charts">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="no">03 · المقارنة البصرية</div>
+      <h2>الدقة مقابل الحجم والسرعة</h2>
+      <p>كل نقطة = نموذج. كلما اتجهت للأسفل كانت الدقة أفضل، وكلما اتجهت لليمين كان النموذج أسرع (أو أكبر حجمًا). المنطقة المثالية هي أسفل اليمين في مخطط السرعة وأسفل اليسار في مخطط الحجم.</p>
+    </div>
+    <div class="controls">
+      <div class="seg" id="ch-lang">
+        <button data-lang="ar" class="on">العربية</button>
+        <button data-lang="en">English</button>
+      </div>
+    </div>
+    <div class="grid2">
+      <div class="card chart-card">
+        <h3>الدقة مقابل السرعة</h3>
+        <div class="sub-t">المحور الأفقي: ×الزمن الحقيقي (لوغاريتمي) · العمودي: WER %</div>
+        <div class="chart-wrap" id="chart-speed"></div>
+        <div class="legend" id="legend-speed"></div>
+      </div>
+      <div class="card chart-card">
+        <h3>الدقة مقابل حجم النموذج</h3>
+        <div class="sub-t">المحور الأفقي: حجم الملف بالميجابايت (لوغاريتمي) · العمودي: WER %</div>
+        <div class="chart-wrap" id="chart-size"></div>
+        <div class="legend" id="legend-size"></div>
+      </div>
+    </div>
+    <div class="card chart-card" style="margin-top:16px">
+      <h3>السرعة الفعلية على المعالج (4 خيوط)</h3>
+      <div class="sub-t">×الزمن الحقيقي — كم ثانية صوت تُفرَّغ في ثانية واحدة. الخط المتقطع = الزمن الحقيقي (1×). العلامة * تعني أن النموذج قيس على 16 خيطًا (Sirocco) بدل 4.</div>
+      <div class="chart-wrap" id="chart-bars"></div>
+    </div>
+  </div>
+</section>
+
+<section id="picks">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="no">04 · التوصيات</div>
+      <h2>أي نموذج تختار؟</h2>
+      <p>التوصيات مبنية على القياسات الفعلية في هذه الصفحة، مع مراعاة الترخيص وإمكانية التشغيل على أجهزة محدودة.</p>
+    </div>
+    <div class="grid2" id="pick-cards"></div>
+    <div style="height:18px"></div>
+    <div class="table-wrap">
+      <table id="usecase-table" style="min-width:820px">
+        <thead><tr><th class="nosort">الحالة / الجهاز</th><th class="nosort">الخيار الأول</th><th class="nosort">بديل</th><th class="nosort">لماذا؟</th></tr></thead>
+        <tbody id="usecase-body"></tbody>
+      </table>
+    </div>
+    <p class="note">التوصيات تُحسب تلقائيًا من نتائج القياس في هذه الصفحة (أقل WER ضمن كل فئة حجم) — إن أضفت نموذجًا جديدًا إلى <span class="ltr">results/</span> وأعدت بناء الصفحة ستتحدث التوصيات تلقائيًا.</p>
+    <div style="height:14px"></div>
+    <div class="warn"><b>تنبيه تراخيص:</b> بعض النماذج ممتازة تقنيًا لكن ترخيصها غير تجاري أو مقيّد (Sirocco: CC-BY-NC، Moonshine العربية: ترخيص مجتمع Moonshine، Nawah: «بدون ترخيص» بحسب بطاقته). للاستخدام التجاري تحقق من الترخيص أولًا — البدائل المفتوحة بالكامل (Apache-2.0/MIT) هي Cohere وQwen3-ASR وTinyASR وWhisper وOmnilingual وParakeet.</div>
+
+    <div style="height:22px"></div>
+    <div class="card">
+      <h3 style="margin:0 0 4px;font-family:var(--display);font-size:18px">البدء السريع — وصفات جاهزة</h3>
+      <p class="note" style="margin-top:0">أوامر مختصرة لإعادة إنتاج أبرز الخيارات محليًا (Python 3.10+). على أندرويد: TinyASR عبر C API/JNI أو مكتبة Rust، أو sherpa-onnx (يدعم Whisper/Parakeet/Omnilingual/Qwen3-ASR) عبر AAR.</p>
+      <div class="grid2" style="margin-top:12px">
+        <div>
+          <div style="font-size:12.5px;color:var(--cyan);font-family:var(--mono);margin-bottom:6px">TinyASR — أفضل خيار فائق الخفة (عربي/إنجليزي)</div>
+          <pre>pip install tinyasr
+python -c "import tinyasr; m=tinyasr.Model('ar', threads=4); print(m.transcribe('audio.wav', language='ar').text)"</pre>
+        </div>
+        <div>
+          <div style="font-size:12.5px;color:var(--cyan);font-family:var(--mono);margin-bottom:6px">Cohere Transcribe 2 Nano — أفضل دقة عربية/إنجليزية بحجم ~530MB</div>
+          <pre>pip install transcribe-cpp
+hf download handy-computer/cohere-transcribe-2.0-nano-gguf cohere-transcribe-2.0-nano-Q8_0.gguf --local-dir models
+python -c "import transcribe_cpp as t, soundfile as sf; pcm,_=sf.read('audio.wav',dtype='float32'); m=t.Model('models/cohere-transcribe-2.0-nano-Q8_0.gguf',backend='cpu'); print(m.session(n_threads=4).run(pcm,language='ar',timestamps='none').text)"</pre>
+        </div>
+        <div>
+          <div style="font-size:12.5px;color:var(--cyan);font-family:var(--mono);margin-bottom:6px">Whisper عبر faster-whisper — الخيار المألوف متعدد اللغات</div>
+          <pre>pip install faster-whisper
+python -c "from faster_whisper import WhisperModel; m=WhisperModel('small',device='cpu',compute_type='int8',cpu_threads=4); segs,_=m.transcribe('audio.wav',language='ar',beam_size=1); print(''.join(s.text for s in segs))"</pre>
+        </div>
+        <div>
+          <div style="font-size:12.5px;color:var(--cyan);font-family:var(--mono);margin-bottom:6px">Cohere Transcribe 2.0 / Nano الأصلية عبر transformers ≥ 5.27 (تُحمّل تلقائيًا بصيغة bf16)</div>
+          <pre>pip install "transformers[torch,audio]>=5.27.0"
+from transformers import AutoModelForSpeechSeq2Seq, AutoProcessor
+mid = "CohereLabs/cohere-transcribe-2.0"   # أو cohere-transcribe-2.0-nano
+p = AutoProcessor.from_pretrained(mid); m = AutoModelForSpeechSeq2Seq.from_pretrained(mid)
+x = p.apply_transcription_request("audio.wav", language="ar")
+print(p.decode(m.generate(**x), skip_special_tokens=True, audio_chunk_index=x["audio_chunk_index"])[0])</pre>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="models">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="no">05 · بطاقات النماذج</div>
+      <h2>كل النماذج المُختبرة بالتفصيل</h2>
+      <p>مرتبة حسب WER العربي. الأرقام: WER بعد التطبيع، السرعة ×الزمن الحقيقي، الذاكرة التقديرية للعملية (RSS).</p>
+    </div>
+    <div class="controls">
+      <div class="chips" id="models-filter">
+        <button class="chip on" data-f="all">الكل</button>
+        <button class="chip" data-f="ar">يدعم العربية</button>
+        <button class="chip" data-f="ultra">≤120MB</button>
+        <button class="chip" data-f="oss">ترخيص مفتوح</button>
+      </div>
+    </div>
+    <div class="models-grid" id="models-grid"></div>
+  </div>
+</section>
+
+<section id="examples">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="no">06 · أمثلة حقيقية</div>
+      <h2>ماذا كتب كل نموذج فعلًا؟</h2>
+      <p>اختر نموذجًا ومقطعًا لترى النص المرجعي مقابل مخرج النموذج، مع تمييز الكلمات الخاطئة بالأحمر والكلمات المحذوفة بالذهبي. التلوين يعتمد على مقارنة الكلمات بعد التطبيع القياسي.</p>
+    </div>
+    <div class="ex-bar">
+      <select class="sel" id="ex-model"></select>
+      <div class="seg" id="ex-lang">
+        <button data-lang="ar" class="on">عربي</button>
+        <button data-lang="en">English</button>
+      </div>
+      <select class="sel" id="ex-clip"></select>
+    </div>
+    <div class="card ex-card" id="ex-view"></div>
+  </div>
+</section>
+
+<section id="landscape">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="no">07 · البحث والمشهد</div>
+      <h2>خريطة مشاريع ASR الخفيفة في 2026</h2>
+      <p>ملخص البحث في Hugging Face وGitHub: المشروعان اللذان أرسلتهما، ثم الخط الزمني لأهم الإصدارات، ثم الأرقام المعلنة من المطوّرين (FLEURS) للمقارنة مع قياساتنا.</p>
+    </div>
+
+    <div class="links-grid">
+      <div class="linkcard">
+        <div class="tag">github.com/dkaraush/tinyasr · HF: TelegramMessenger/TinyASR</div>
+        <h4>TinyASR — من تيليجرام <span class="stars">★ 10.2k خلال 7 أسابيع</span></h4>
+        <p>مكتبة Rust خفيفة + 38 حزمة لغوية INT4 بحجم 30–38 ميجابايت لكل حزمة تغطي 75 لغة، مع بث حي + تمريرة ثانية، VAD مدمج، ترقيم وعلامات ترقيم، وكشف لغة منطوقة (tinylid 4MB). تعمل على الهاتف (Galaxy Z Fold7) والمتصفح (WASM) وx86/ARM عبر SIMD.</p>
+        <ul>
+          <li>الأرقام المعلنة: FLEURS عربي <b>5.0% / 2.0%</b> (WER/CER)، إنجليزي <b>7.8% / 3.4%</b>.</li>
+          <li>في اختبارنا: <b id="tiny-ar-line">—</b> (عربي) و<b id="tiny-en-line">—</b> (إنجليزي) بحزمة ~30MB على 4 خيوط CPU.</li>
+          <li>الترخيص: Apache-2.0 للنماذج (المكتبة Rust/WASM). الأنسب لتطبيقات أندرويد/iOS/ويب تريد تفريغًا فوريًا محليًا.</li>
+        </ul>
+      </div>
+      <div class="linkcard">
+        <div class="tag">huggingface.co/spaces/CohereLabs/cohere-transcribe-2.0</div>
+        <h4>Cohere Transcribe 2.0 و Nano <span class="stars">★ 1.5k+ إعجاب</span></h4>
+        <p>السبيس الرسمي يجرب عائلة Cohere Transcribe 2 (2B و450M «Nano»): 14 لغة منها العربية والإنجليزية، مع كشف لغة تلقائي، علامات ترقيم، طوابع زمنية على مستوى الكلمة ومحاذاة قسرية. نُفِّذ عبر Gradio API (يتطلب توكن HF للاستدعاء البرمجي).</p>
+        <ul>
+          <li>الأرقام المعلنة على FLEURS: 2B عربي <b>3.23%</b> / إنجليزي <b>2.98%</b>؛ Nano عربي <b>4.35%</b> / إنجليزي <b>3.95%</b>.</li>
+          <li>في اختبارنا المحلي (GGUF عبر transcribe.cpp): <b id="cohere-line">—</b>.</li>
+          <li>Cohere 2.0 تصدّر لوحة Open ASR الإنجليزية عند الإصدار (4.97% متوسط 9 مجموعات)، وNano يتفوق على الإصدار السابق 03-2026 بربع المعاملات.</li>
+        </ul>
+      </div>
+    </div>
+
+    <div style="height:22px"></div>
+    <div class="grid2">
+      <div class="card">
+        <h3 style="margin:0 0 4px;font-family:var(--display);font-size:18px">الخط الزمني — كيف وصلنا إلى هنا</h3>
+        <div class="timeline" id="timeline"></div>
+      </div>
+      <div class="card">
+        <h3 style="margin:0 0 4px;font-family:var(--display);font-size:18px">أرقام المطوّرين المعلنة (FLEURS WER %)</h3>
+        <p style="font-size:12.5px;color:var(--muted);margin:0 0 10px">للمقارنة فقط: كل مطوّر يطبّع النص ويختار تقسيمًا مختلفًا قليلًا، لذلك قد تختلف عن قياسنا الموحّد.</p>
+        <div class="table-wrap" style="border-radius:14px">
+          <table style="min-width:0" id="pub-table">
+            <thead><tr><th class="nosort">النموذج</th><th class="nosort">عربي</th><th class="nosort">إنجليزي</th><th class="nosort">المصدر</th></tr></thead>
+            <tbody id="pub-body"></tbody>
+          </table>
+        </div>
+        <p class="note">قيم مختارة من بطاقات النماذج ولوحة Cohere (ديسمبر 2026). «—» = اللغة غير مدعومة. TinyASR يستخدم تطبيعًا مختلفًا وقد يكون أكثر تسامحًا.</p>
+      </div>
+    </div>
+    <div style="height:16px"></div>
+    <div class="grid2">
+      <div class="card">
+        <h4 style="margin:0 0 8px;font-family:var(--display);font-size:16px">فُحصت واستُبعدت من القياس الكامل — والسبب</h4>
+        <ul style="margin:0;padding-inline-start:18px;font-size:13px;color:#a9b7cf">
+          <li><b>Parakeet v3 / SenseVoice / Moonshine streaming / Whistle / Granite Speech 5.0 / GigaAM / Canary / Voxtral Realtime</b>: لا تدعم العربية أصلًا — اختبرنا منها أربعة كممثلين للإنجليزية فقط.</li>
+          <li><b>Whisper large-v3 (1.5B)</b>: أبطأ من turbo وبنفس الدقة أو أقل حسب أرقام Cohere (9.50% عربي مقابل 5.71% لـ turbo) — استُبدل بـ turbo.</li>
+          <li><b>Cohere Transcribe 03-2026</b>: تجاوزه الإصدار 2.0 وNano (7.27% ← 3.23% عربي، 5.54% ← 2.98% إنجليزي).</li>
+          <li><b>Moonshine tiny-ar (27M)</b>: أفضلية base-ar واضحة بنفس البصمة تقريبًا (35MB ← 77MB).</li>
+          <li><b>Whisper large-v3-turbo عبر transcribe.cpp</b>: اكتفينا بمقارنة المحركات على whisper-small (transcribe.cpp مقابل faster-whisper) وبالـ turbo عبر faster-whisper لأن زمن التشغيل على 4 خيوط تجاوز 12 دقيقة.</li>
+        </ul>
+      </div>
+      <div class="card">
+        <h4 style="margin:0 0 8px;font-family:var(--display);font-size:16px">خيارات واعدة لم تُقَس هنا (تحتاج GPU/بيئة خاصة)</h4>
+        <ul style="margin:0;padding-inline-start:18px;font-size:13px;color:#a9b7cf">
+          <li><b>Voxtral-Mini-4B-Realtime-Arabic</b> (Mistral, أكتوبر 2026): 4B بث لحظي؛ أرقام OAAL 26.86% وFLEURS عربي 7.72% — يحتاج vLLM وذاكرة كبيرة.</li>
+          <li><b>Audar-ASR-V2-Edge</b> (1.73GB، MLX لآبل سيليكون): 17.60% متوسط OAAL (أفضل من Sirocco) — حصري لـ Apple Silicon.</li>
+          <li><b>Audar-ASR-V1-Flash</b> (GGUF متعدد الوسائط 1.2GB/Q4 397MB): 32.04% OAAL.</li>
+          <li><b>VibeVoice-ASR</b> (Microsoft، 50+ لغة): تفريغ 60 دقيقة دفعة واحدة مع المتحدثين والطوابع الزمنية — 7B+.</li>
+          <li><b>Parakeet Ultra</b> (Moondream): نسخة محسّنة من Parakeet v3 (إنجليزي/أوروبي فقط).</li>
+          <li><b>Sygma-ASR-Arabic</b> (لا أوزان منشورة بعد)، <b>Lansy-ASR-Arabic-v1</b> (مقيد الوصول)، <b>Musci-ASR</b> (غير منشور).</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="method">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="no">08 · المنهجية والحدود</div>
+      <h2>كيف قسنا، وما الذي يجب أن تعرفه</h2>
+    </div>
+    <div class="method-grid">
+      <div class="card">
+        <h4>بيانات الاختبار</h4>
+        <ul>
+          <li><b>FLEURS test</b> (Google): قراءة صوتية حقيقية متنوعة اللهجات والمتحدثين.</li>
+          <li>العربية: <span class="ltr">ar_eg</span> — 30 مقطعًا (328.3 ثانية)، 428 مقطعًا متاحًا، اختيار موزّع بانتظام.</li>
+          <li>الإنجليزية: <span class="ltr">en_us</span> — 30 مقطعًا (276.3 ثانية) من 647.</li>
+          <li>نفس المقاطع لكل النماذج. النص المرجعي = العمود المطبّع من FLEURS.</li>
+        </ul>
+      </div>
+      <div class="card">
+        <h4>العتاد والإعداد</h4>
+        <ul>
+          <li>Intel Core i5-12450H (8 أنوية / 12 خيطًا)، 24GB RAM، Windows 11، Python 3.14.</li>
+          <li><b>4 خيوط CPU فقط</b> لكل النماذج (محاكاة هاتف/جهاز محدود)، بدون GPU. الاستثناء الوحيد: Sirocco (2.1B) على 16 خيطًا و~9GB ذاكرة لأنه لا يعمل عمليًا على جهاز محدود.</li>
+          <li>التردد مقيد عند 2.0GHz في بيئة الاختبار؛ على حاسوب مكتبي حديث قد تكون السرعة أعلى حتى ~2×.</li>
+          <li>فك ترميز جشع (greedy، <code class="inline">beam=1</code>) حيث ينطبق، بدون VAD، بدون محاولات إعادة.</li>
+          <li>السرعة = زمن الاستدلال فقط بعد تسخين، بدون تحميل النموذج. الحجم = ملف النموذج المكمّم الفعلي.</li>
+        </ul>
+      </div>
+      <div class="card">
+        <h4>التطبيع والمقاييس</h4>
+        <ul>
+          <li><b>WER (قياسي)</b>: إزالة الترقيم وحالة الأحرف؛ للعربية إزالة التشكيل والتطويل، توحيد الألف والياء والتاء المربوطة (ى→ي، ة→ه، ؤ→و، ئ→ي).</li>
+          <li><b>WER (خفيف)</b>: نفس الشيء بدون طيّ (ى/ة/ؤ/ئ) — يفضّله بعض القادة العرب.</li>
+          <li><b>WER (خام)</b>: مع الترقيم وحالة الأحرف كما هي — يظهر أثر التنسيق.</li>
+          <li>المتوسط على مستوى المجموعة (micro) عبر <code class="inline">jiwer</code>، وليس متوسط نسب كل مقطع.</li>
+        </ul>
+      </div>
+      <div class="card">
+        <h4>حدود يجب معرفتها</h4>
+        <ul>
+          <li>30 مقطعًا لكل لغة يعطي هامش خطأ إحصائيًا (~±1–2 نقطة WER)؛ الترتيب المتقارب قد يتغير.</li>
+          <li>FLEURS عربية = فصحى مقروءة بلهجة مصرية خفيفة، وليست محادثات عامية أو لهجات خليجية/مغاربية. لقياس اللهجات استخدم OAAL.</li>
+          <li>فك الترميز جشع (<code class="inline">beam=1، temperature=0</code>) في كل المحركات لتوحيد المقارنة. Whisper قد يتحسن قليلًا مع beam=5، لكنه قد يكرر أحيانًا على مقاطع نادرة (حدث مع Whisper base في مقطع إنجليزي واحد: «Tuba Tuba Tuba…»).</li>
+          <li>GPU لم يُستخدم؛ الأرقام خاصة بـ CPU فقط (RTX 2050 متاح لكن خارج نطاق «الأجهزة المحدودة»).</li>
+          <li>القياس جرى على جهاز مكتبي مشترك (تطبيقات أخرى تعمل في الخلفية) وبتردد مقيد 2GHz؛ لذا الفروق الصغيرة في السرعة (&lt; ~25%) بين نموذجين ليست معنوية. اعتمد على رتبة الحجم: 35×–55× (فائق الخفة)، 10×–25× (خفيف)، 3×–10× (متوسط)، 1×–3× (ثقيل)، أقل من 1× (يفوق الزمن الحقيقي).</li>
+        </ul>
+      </div>
+    </div>
+    <div style="height:14px"></div>
+    <div class="card">
+      <h4 style="margin:0 0 8px;font-family:var(--display)">إعادة الإنتاج</h4>
+      <pre># 1) تنزيل البيانات والنماذج
+python bench/download_models.py
+hf download huaxel/TinyASR-GGUF ...   # (اختياري) نسخ GGUF من TinyASR
+
+# 2) تشغيل نموذج واحد (4 خيوط CPU، حفظ تدريجي في results/)
+python bench/run_one.py cohere-nano-q8
+
+# 3) تجميع النتائج وبناء الصفحة
+python bench/combine.py
+python bench/build_report.py</pre>
+      <p class="note">جميع الأكواد والنتائج الخام (نص كل مقطع لكل نموذج) موجودة في مجلد <span class="ltr">bench/</span> و<span class="ltr">results/</span> داخل المشروع. تاريخ القياس: 30 ديسمبر 2026.</p>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="inner">
+    <div>أُعدّ هذا التقرير ببحث وقياس محليين · <span class="ltr">ASR Lab 2026</span></div>
+    <div>المصادر: Hugging Face · GitHub · بطاقات النماذج الرسمية · FLEURS (Google)</div>
+  </div>
+</footer>
+
+<script>
+/*__BENCH__*/
+</script>
+<script>
+(function(){
+"use strict";
+const DATA = window.BENCH;
+const $ = (s, el=document) => el.querySelector(s);
+const $$ = (s, el=document) => Array.from(el.querySelectorAll(s));
+const iso = s => '\u2066'+s+'\u2069';
+const pct = v => (v==null ? '—' : iso((v*100).toFixed(2)+'%'));
+const pct1 = v => (v==null ? '—' : iso((v*100).toFixed(1)+'%'));
+const xrt = v => (v==null ? '—' : iso((v>=10 ? v.toFixed(1) : v.toFixed(2))+'×'));
+const sz = mb => mb==null ? '—' : iso(mb>=1000 ? (mb/1000).toFixed(2)+' GB' : Math.round(mb)+' MB');
+const esc = s => String(s==null?'':s).replace(/[&<>"']/g, c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const tier = mb => mb<=120?'ultra': mb<=500?'light': mb<=1300?'mid':'heavy';
+const TIER_AR = {ultra:'فائق الخفة', light:'خفيف', mid:'متوسط', heavy:'كبير'};
+const ENGINE = {tcpp:'transcribe.cpp · GGUF', faster_whisper:'faster-whisper · CT2', tinyasr:'TinyASR · Rust', nawah:'ONNX Runtime', sherpa_omni:'sherpa-onnx', sirocco:'PyTorch · transformers', vosk:'Vosk · Kaldi', cactus:'Cactus'};
+const FAMCOL = {
+  'Cohere Transcribe 2':'#22d3ee', 'Cohere Transcribe':'#38bdf8', 'Qwen3-ASR':'#a78bfa', 'Nemotron 3.5 ASR':'#4ade80',
+  'Whisper':'#f59e0b', 'Whisper fine-tune':'#fbbf24', 'TinyASR':'#fb7185', 'Moonshine':'#e879f9', 'Parakeet':'#2dd4bf',
+  'SenseVoice':'#f472b6', 'Nawah':'#facc15', 'Sirocco':'#fb923c', 'Omnilingual ASR':'#60a5fa', 'Vosk':'#94a3b8', 'Whistle':'#5eead4'
+};
+const M = DATA.models;
+const has = (m, l) => !!(m[l] && m[l].wer_eval != null);
+const val = (m, l, k) => has(m,l) ? m[l][k] : null;
+const isOSS = m => /Apache|MIT|CC-BY-4|OpenMDW/i.test(m.license||'') && !/NC/i.test(m.license||'');
+
+const allCells = (lang, k) => M.filter(m=>has(m,lang) && m[lang][k]!=null);
+
+/* ---------------- hero stats ---------------- */
+const totalAudioMin = DATA.testset.ar.audio_s + DATA.testset.en.audio_s;
+$('#stat-models').textContent = M.length;
+const stats = [
+  [M.length, 'نموذج / تكوين مُختبر'],
+  [M.filter(m=>has(m,'ar')).length, 'نموذج يدعم العربية'],
+  [Math.round(totalAudioMin)+' ث', 'صوت مُفرَّغ لكل نموذج'],
+  ['4 خيوط', 'CPU فقط · i5-12450H'],
+  [ (()=>{const a=M.flatMap(m=>['ar','en'].filter(l=>has(m,l)).map(l=>m[l])); return Math.max(...a.map(x=>x.rtfx)).toFixed(0)+'×';})(), 'أسرع نموذج (×الزمن الحقيقي)'],
+  [M.filter(m=>m.size_mb<=120).length, 'نموذج ≤ 120MB'],
+];
+$('#hero-stats').innerHTML = stats.map(([b,s])=>`<div class="stat reveal"><b>${b}</b><span>${s}</span></div>`).join('');
+
+/* ---------------- selection helpers ---------------- */
+function best(lang, {maxSize=1e9, minSize=0, wermax=1, pool=null}={}){
+  let arr = (pool || M).filter(m=>has(m,lang) && m.size_mb<=maxSize && m.size_mb>=minSize && m[lang].wer_eval<=wermax);
+  if(!arr.length) return null;
+  arr.sort((a,b)=> a[lang].wer_eval - b[lang].wer_eval || a.size_mb - b.size_mb);
+  return arr[0];
+}
+function fastest(lang, {maxSize=1e9, wermax=0.15}={}){
+  let arr = M.filter(m=>has(m,lang) && m.size_mb<=maxSize && m[lang].wer_eval<=wermax);
+  if(!arr.length) return null;
+  arr.sort((a,b)=> b[lang].rtfx - a[lang].rtfx);
+  return arr[0];
+}
+function find(id){ return M.find(m=>m.id===id); }
+
+/* ---------------- winners ---------------- */
+const wAr = best('ar'), wArLight = best('ar',{maxSize:500}), wArUltra = best('ar',{maxSize:120});
+const wEn = best('en'), wEnLight = best('en',{maxSize:500}), wEnUltra = best('en',{maxSize:120});
+const wArFast = fastest('ar',{wermax:0.10}), wEnFast = fastest('en',{wermax:0.10});
+const picks = {wAr, wArLight, wArUltra, wEn, wEnLight, wEnUltra, wArFast, wEnFast};
+window.PICKS = picks;
+
+function winCard(medal, cap, m, lang, why){
+  if(!m) return '';
+  const mm = m[lang];
+  return `<div class="win reveal">
+    <div class="medal">${medal}</div>
+    <div class="cap">${cap}</div>
+    <h3>${esc(m.short)}</h3>
+    <div class="why">${why}</div>
+    <div class="big">
+      <div>WER<b>${pct(mm.wer_eval)}</b></div>
+      <div>السرعة<b>${xrt(mm.rtfx)}</b></div>
+      <div>الحجم<b>${sz(m.size_mb)}</b></div>
+    </div>
+  </div>`;
+}
+$('#hero-winners').innerHTML = [
+  winCard('🥇','أفضل دقة عربية', wAr, 'ar', 'الأقل أخطاءً على مقاطع العربية في اختبارنا الموحّد.'),
+  winCard('🪶','أفضل عربية خفيفة (≤500MB)', wArLight, 'ar', 'أفضل توازن دقة/حجم ضمن النماذج الخفيفة القابلة للتشغيل على CPU.'),
+  winCard('🏆','أفضل دقة إنجليزية', wEn, 'en', 'الأقل أخطاءً على مقاطع الإنجليزية في اختبارنا.'),
+  winCard('⚡','أفضل إنجليزية خفيفة (≤500MB)', wEnLight, 'en', 'أفضل دقة ضمن النماذج الخفيفة للإنجليزية.'),
+].join('');
+
+/* ---------------- tldr ---------------- */
+const tldr = [];
+if(wAr) tldr.push(['🥇','أفضل دقة عربية', `<span class="hl">${esc(wAr.name)}</span> — WER <span class="hl">${pct(wAr.ar.wer_eval)}</span> وسرعة ${xrt(wAr.ar.rtfx)} بحجم ${sz(wAr.size_mb)}.`]);
+if(wArLight) tldr.push(['🪶','أفضل عربية خفيفة', `<span class="hl">${esc(wArLight.name)}</span> — WER <span class="hl">${pct(wArLight.ar.wer_eval)}</span> بحجم ${sz(wArLight.size_mb)} وسرعة ${xrt(wArLight.ar.rtfx)}.`]);
+if(wArUltra && wArUltra.id!==(wArLight&&wArLight.id)) tldr.push(['📱','أقل من 120MB للعربية', `<span class="hl">${esc(wArUltra.name)}</span> — WER <span class="hl">${pct(wArUltra.ar.wer_eval)}</span> بحجم ${sz(wArUltra.size_mb)} فقط (${xrt(wArUltra.ar.rtfx)}).`]);
+if(wEn) tldr.push(['🏆','أفضل دقة إنجليزية', `<span class="hl">${esc(wEn.name)}</span> — WER <span class="hl">${pct(wEn.en.wer_eval)}</span> وسرعة ${xrt(wEn.en.rtfx)} بحجم ${sz(wEn.size_mb)}.`]);
+if(wEnLight) tldr.push(['⚡','أفضل إنجليزية خفيفة', `<span class="hl">${esc(wEnLight.name)}</span> — WER <span class="hl">${pct(wEnLight.en.wer_eval)}</span> بحجم ${sz(wEnLight.size_mb)} وسرعة ${xrt(wEnLight.en.rtfx)}.`]);
+if(wEnUltra) tldr.push(['🔬','أقل من 120MB للإنجليزية', `<span class="hl">${esc(wEnUltra.name)}</span> — WER <span class="hl">${pct(wEnUltra.en.wer_eval)}</span> بحجم ${sz(wEnUltra.size_mb)} فقط (${xrt(wEnUltra.en.rtfx)}).`]);
+tldr.push(['🧭','القاعدة الذهبية', 'لا يوجد نموذج واحد لكل شيء: <span class="hl">TinyASR</span> يكتسح الأجهزة المحدودة بحجم ~30MB، و<span class="hl">Cohere 2.0 / Nano</span> يتصدران الدقة العامة، و<span class="hl">Cohere Arabic / Sirocco</span> للعربية الصعبة واللهجات، و<span class="hl">Whisper Turbo</span> خيار متوازن مألوف.']);
+$('#tldr-cards').innerHTML = tldr.slice(0,8).map(([ic,h,p])=>`<div class="card reveal"><h4><span class="ic">${ic}</span>${h}</h4><p>${p}</p></div>`).join('');
+
+/* ---------------- leaderboard ---------------- */
+const lbState = {lang:'ar', size:'all', q:'', sort:'wer_eval', dir:1};
+const COLS = [
+  {k:'name', label:'النموذج', nosort:true},
+  {k:'size_mb', label:'الحجم'},
+  {k:'wer_eval', label:'WER'},
+  {k:'cer_eval', label:'CER'},
+  {k:'rtfx', label:'×الزمن الحقيقي'},
+  {k:'p50_ms', label:'p50'},
+  {k:'mem', label:'الذاكرة'},
+  {k:'license', label:'الترخيص', nosort:true},
+];
+const maxWer = lang => Math.max(0.25, ...allCells(lang,'wer_eval').map(m=>m[lang].wer_eval));
+const maxRtf = lang => Math.max(...allCells(lang,'rtfx').map(m=>m[lang].rtfx));
+
+function lbRows(){
+  let arr = M.filter(m=>has(m, lbState.lang));
+  if(lbState.size!=='all') arr = arr.filter(m=>tier(m.size_mb)===lbState.size);
+  if(lbState.q){ const q=lbState.q.toLowerCase(); arr = arr.filter(m=>(m.name+' '+m.family+' '+m.short+' '+m.engine+' '+m.tags.join(' ')).toLowerCase().includes(q)); }
+  const {sort, dir} = lbState;
+  arr.sort((a,b)=>{
+    let va, vb;
+    if(sort==='name'){ va=a.short; vb=b.short; return va.localeCompare(vb,'ar')*dir; }
+    if(sort==='mem'){ va=a.mem_peak_mb||1e9; vb=b.mem_peak_mb||1e9; }
+    else if(sort==='license'){ va=a.license; vb=b.license; }
+    else { va = a[lbState.lang][sort]; vb = b[lbState.lang][sort]; }
+    return (va>vb?1:va<vb?-1:0)*dir || a[lbState.lang].wer_eval - b[lbState.lang].wer_eval;
+  });
+  return arr;
+}
+function renderLB(){
+  const lang = lbState.lang;
+  $('#lb-head').innerHTML = COLS.map(c=>{
+    const sorted = lbState.sort===c.k;
+    return `<th data-k="${c.k}" class="${c.nosort?'nosort':''} ${sorted?'sorted':''}">${c.label}<span class="arr">${sorted ? (lbState.dir>0?'▲':'▼') : '↕'}</span></th>`;
+  }).join('');
+  const rows = lbRows(); const mw = maxWer(lang), mr = maxRtf(lang);
+  $('#lb-body').innerHTML = rows.map((m,i)=>{
+    const d = m[lang];
+    const medal = i===0?'🥇':i===1?'🥈':i===2?'🥉':'';
+    const cls = tier(m.size_mb);
+    return `<tr id="row-${m.id}">
+      <td><div class="mname"><b>${medal?`<span class="medal-s">${medal}</span>`:''}${esc(m.short)}</b><span>${esc(m.family)} · ${ENGINE[m.engine]||m.engine}${m.quant?' · '+m.quant:''}</span></div></td>
+      <td><span class="badge ${cls}">${sz(m.size_mb)}</span></td>
+      <td><span class="num">${pct(d.wer_eval)}</span><div class="wbar"><i style="width:${Math.min(100, d.wer_eval/mw*100)}%"></i></div><span class="sub">خفيف ${pct1(d.wer_light)} · خام ${pct1(d.wer_raw)}${d.n!==30?` · ${d.n} مقاطع`:''}</span></td>
+      <td><span class="num">${pct(d.cer_eval)}</span></td>
+      <td><span class="num">${xrt(d.rtfx)}</span><div class="wbar"><i style="width:${Math.min(100, d.rtfx/mr*100)}%;background:linear-gradient(90deg,#22d3ee,#a78bfa)"></i></div><span class="sub">RTF ${d.rtf.toFixed(3)}${m.threads&&m.threads!==4?` · ${m.threads} خيطًا`:''}</span></td>
+      <td><span class="num">${d.p50_ms>=1000 ? (d.p50_ms/1000).toFixed(2)+' ث' : Math.round(d.p50_ms)+' ms'}</span><span class="sub">p95 ${(d.p95_ms/1000).toFixed(1)} ث</span></td>
+      <td><span class="num">${m.mem_peak_mb?Math.round(m.mem_peak_mb)+' MB':'—'}</span><span class="sub">ذروة RSS</span></td>
+      <td><span style="font-size:11.5px" class="ltr">${esc(m.license||'—')}</span></td>
+    </tr>`;
+  }).join('');
+  const hasCustomThreads = rows.some(m=>m.threads && m.threads!==4);
+  const partial = rows.filter(m=>m[lang].n!==30).map(m=>`${m.short} (${m[lang].n} مقاطع)`);
+  $('#lb-note').textContent = `عرض ${rows.length} من ${M.filter(m=>has(m,lang)).length} نموذجًا يدعم ${lang==='ar'?'العربية':'الإنجليزية'} · القياس على 4 خيوط CPU · بدون GPU · ${lang==='ar'?'30 مقطعًا (328 ثانية)':'30 مقطعًا (276 ثانية)'} · WER بعد التطبيع القياسي (مع توسيع الأرقام).` + (hasCustomThreads ? ' · Sirocco استثناء: 16 خيطًا وذاكرة ~9GB لأنه لا يعمل عمليًا على أجهزة محدودة.' : '') + (partial.length ? ` · ملاحظة: ${partial.join('، ')} استُخدمت عينة أصغر (موزّعة على كامل المجموعة) بسبب بطء النموذج.` : '');
+  $$('#lb-head th').forEach(th=>{
+    th.onclick = ()=>{ const k=th.dataset.k; if(COLS.find(c=>c.k===k).nosort) return;
+      if(lbState.sort===k) lbState.dir*=-1; else { lbState.sort=k; lbState.dir = (k==='wer_eval'||k==='cer_eval'||k==='p50_ms'||k==='mem')?1:-1; }
+      renderLB(); };
+  });
+}
+$('#lb-lang').onclick = e=>{ const b=e.target.closest('button'); if(!b) return; $$('#lb-lang button').forEach(x=>x.classList.toggle('on',x===b)); lbState.lang=b.dataset.lang; renderLB(); };
+$('#lb-size').onclick = e=>{ const b=e.target.closest('button'); if(!b) return; $$('#lb-size button').forEach(x=>x.classList.toggle('on',x===b)); lbState.size=b.dataset.size; renderLB(); };
+$('#lb-search').oninput = e=>{ lbState.q=e.target.value; renderLB(); };
+renderLB();
+
+/* ---------------- charts ---------------- */
+function famColor(m){ return FAMCOL[m.family] || '#94a3b8'; }
+function legendHTML(){
+  const fams = [...new Set(M.map(m=>m.family))].filter(f=>FAMCOL[f]);
+  return fams.map(f=>`<span><i style="background:${FAMCOL[f]}"></i>${esc(f)}</span>`).join('');
+}
+$('#legend-speed').innerHTML = legendHTML();
+$('#legend-size').innerHTML = legendHTML();
+
+function scatter(el, lang, xKind){
+  const W=620, H=400, pl=54, pr=18, pt=16, pb=44;
+  const pts = M.filter(m=>has(m,lang) && m[lang].wer_eval!=null).map(m=>({
+    m, x: xKind==='size' ? m.size_mb : Math.max(0.8, m[lang].rtfx), y: m[lang].wer_eval*100
+  }));
+  const xmin = xKind==='size' ? 14 : 0.8;
+  const maxX = Math.max(...pts.map(p=>p.x));
+  const xmax = xKind==='size' ? Math.max(6000, maxX*1.2) : Math.max(50, maxX*1.25);
+  const lmin=Math.log10(xmin), lmax=Math.log10(xmax);
+  const X = v => pl + (Math.log10(Math.max(v,xmin))-lmin)/(lmax-lmin)*(W-pl-pr);
+  // cap the WER axis at 30% so the good models stay readable; higher values sit on the top edge
+  const YCAP = 30;
+  const ymax = Math.min(YCAP, Math.max(10, Math.ceil(Math.max(...pts.map(p=>p.y))*1.12/5)*5));
+  const Y = v => pt + (1 - Math.min(v, ymax)/ymax)*(H-pt-pb);
+  pts.forEach(p=>{ p.clipped = p.y > ymax + 0.01; });
+  const xticks = xKind==='size' ? [20,50,100,300,1000,3000] : [1,2,5,10,20,50,100,200,500].filter(t=>t>=xmin && t<=xmax);
+  const xfmt = v => xKind==='size' ? (v>=1000 ? (v/1000)+'GB' : v+'MB') : v+'×';
+  let s = `<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="scatter">`;
+  s += `<defs><linearGradient id="gl${xKind}" x1="0" y1="1" x2="1" y2="0"><stop offset="0" stop-color="#22d3ee"/><stop offset="1" stop-color="#34d399"/></linearGradient></defs>`;
+  // grid y
+  const ystep = ymax<=15?2:ymax<=30?5:10;
+  for(let y=0;y<=ymax;y+=ystep){
+    s += `<line x1="${pl}" x2="${W-pr}" y1="${Y(y)}" y2="${Y(y)}" stroke="rgba(148,163,184,.13)" stroke-width="1"/>`;
+    s += `<text x="${pl-8}" y="${Y(y)+4}" text-anchor="end" fill="#7c8aa5" font-size="11" font-family="JetBrains Mono,monospace">${y}%</text>`;
+  }
+  xticks.forEach(t=>{ if(t<xmin||t>xmax) return;
+    s += `<line x1="${X(t)}" x2="${X(t)}" y1="${pt}" y2="${H-pb}" stroke="rgba(148,163,184,.07)" stroke-width="1"/>`;
+    s += `<text x="${X(t)}" y="${H-pb+18}" text-anchor="middle" fill="#7c8aa5" font-size="10.5" font-family="JetBrains Mono,monospace">${xfmt(t)}</text>`;
+  });
+  s += `<text x="${(W+pl)/2}" y="${H-6}" text-anchor="middle" fill="#94a3b8" font-size="11.5">${xKind==='size'?'حجم النموذج (لوغاريتمي)':'السرعة ×الزمن الحقيقي (لوغاريتمي)'}</text>`;
+  s += `<text x="14" y="${pt+8}" fill="#94a3b8" font-size="11.5" transform="rotate(-90 14 ${pt+8})" text-anchor="end">WER %</text>`;
+  // ideal corner glow
+  if(xKind==='size'){
+    s += `<rect x="${pl}" y="${H-pb-72}" width="118" height="72" fill="url(#gl${xKind})" opacity=".13"/><text x="${pl+7}" y="${H-pb-7}" fill="#6ee7b7" font-size="10.5">الأفضل ↙</text>`;
+  } else {
+    s += `<rect x="${W-pr-118}" y="${H-pb-72}" width="118" height="72" fill="url(#gl${xKind})" opacity=".13"/><text x="${W-pr-7}" y="${H-pb-7}" text-anchor="end" fill="#6ee7b7" font-size="10.5">الأفضل ↘</text>`;
+  }
+  // points
+  pts.sort((a,b)=> b.y - a.y);
+  pts.forEach(p=>{
+    const cx=X(p.x), cy=Y(p.clipped ? ymax : Math.max(p.y, ymax*0.012));
+    const r = 4.5 + Math.min(3.5, Math.log10(Math.max(2,p.m.size_mb))/2);
+    const col = famColor(p.m);
+    const tip = `${esc(p.m.short)}\nWER ${pct(p.m[lang].wer_eval)} · ${xrt(p.m[lang].rtfx)} · ${sz(p.m.size_mb)}${p.m.threads&&p.m.threads!==4?' · '+p.m.threads+' threads':''}`;
+    if(p.clipped){
+      s += `<path d="M${cx.toFixed(1)} ${(cy+5).toFixed(1)} l6 9 h-12 z" fill="${col}" fill-opacity=".9" stroke="rgba(6,9,19,.9)" stroke-width="1"><title>${tip}</title></path>`;
+    } else {
+      s += `<circle cx="${cx.toFixed(1)}" cy="${cy.toFixed(1)}" r="${r}" fill="${col}" fill-opacity=".85" stroke="rgba(6,9,19,.9)" stroke-width="1.2"><title>${tip}</title></circle>`;
+    }
+  });
+  // labels: best accuracy + fastest + ultra-light/small, with greedy collision avoidance
+  const labeled = new Set();
+  const byAcc = [...pts].sort((a,b)=>a.y-b.y);
+  byAcc.slice(0,3).forEach(p=>labeled.add(p.m.id));
+  [...pts].sort((a,b)=> b.x - a.x).slice(0,2).forEach(p=>labeled.add(p.m.id));
+  [...pts].sort((a,b)=> a.m.size_mb - b.m.size_mb).filter(p=>p.y<=12).slice(0,2).forEach(p=>labeled.add(p.m.id));
+  pts.filter(p=>p.clipped).forEach(p=>labeled.add(p.m.id));
+  const boxes = [];
+  const overlaps = b => boxes.some(o => !(b.x2 < o.x1 || b.x1 > o.x2 || b.y2 < o.y1 || b.y1 > o.y2));
+  const candidates = (cx,cy,w,h) => ([
+    [cx+9, cy+4, 'start'], [cx-9, cy+4, 'end'],
+    [cx+9, cy-8, 'start'], [cx-9, cy-8, 'end'],
+    [cx+9, cy+19, 'start'], [cx-9, cy+19, 'end'],
+    [cx+9, cy-21, 'start'], [cx-9, cy-21, 'end'],
+    [cx, cy+18, 'middle'], [cx, cy-14, 'middle'],
+    [cx+22, cy-30, 'start'], [cx-22, cy-30, 'end'],
+  ]).map(([x,y,a])=>{ const x1 = a==='start'? x : a==='end'? x-w : x-w/2; return {x,y,a,x1,x2:x1+w,y1:y-h+2,y2:y+2}; });
+  [...labeled].map(id=>pts.find(p=>p.m.id===id)).filter(Boolean)
+    .sort((a,b)=>a.y-b.y).forEach(p=>{
+      const cx=X(p.x), cy=Y(p.clipped ? ymax : Math.max(p.y, ymax*0.012));
+      let txt = p.m.short;
+      if(p.clipped) txt += ` (${p.y.toFixed(0)}%)`;
+      const w = txt.length*5.9+4, h=11;
+      const cand = candidates(cx,cy,w,h);
+      const fit = cand.find(c => c.x1>pl+2 && c.x2<W-pr-2 && c.y1>pt+2 && c.y2<H-pb-2 && !overlaps(c));
+      const c = fit || cand[0];
+      boxes.push(c);
+      s += `<text x="${c.x.toFixed(1)}" y="${c.y.toFixed(1)}" text-anchor="${c.a}" fill="#dbe4f5" font-size="10.5" font-weight="500" paint-order="stroke" stroke="#060913" stroke-width="3.2" stroke-linejoin="round">${esc(txt)}</text>`;
+    });
+  s += `</svg>`;
+  el.innerHTML = s;
+}
+let chLang='ar';
+function renderCharts(){
+  scatter($('#chart-speed'), chLang, 'speed');
+  scatter($('#chart-size'), chLang, 'size');
+  // bars
+  const arr = M.filter(m=>has(m,chLang)).sort((a,b)=>b[chLang].rtfx-a[chLang].rtfx);
+  const W=1100, rowH=27, pl=210, pr=80, pt=10, pb=26;
+  const H = pt + arr.length*rowH + pb;
+  const maxR = Math.max(...arr.map(m=>m[chLang].rtfx));
+  const lmax = Math.log10(Math.max(10,maxR)*1.15), lmin=Math.log10(0.8);
+  const X = v => pl + (Math.log10(Math.max(v,0.8))-lmin)/(lmax-lmin)*(W-pl-pr);
+  let s = `<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="speed bars">`;
+  [1,2,5,10,20,50,100,200].forEach(t=>{ if(t>maxR*1.2) return;
+    const x=X(t);
+    s += `<line x1="${x}" x2="${x}" y1="${pt}" y2="${H-pb}" stroke="${t===1?'rgba(251,113,133,.5)':'rgba(148,163,184,.09)'}" stroke-width="1" ${t===1?'stroke-dasharray="4 4"':''}/>`;
+    s += `<text x="${x}" y="${H-8}" text-anchor="middle" fill="#7c8aa5" font-size="10.5" font-family="JetBrains Mono,monospace">${t}×</text>`;
+  });
+  arr.forEach((m,i)=>{
+    const y = pt + i*rowH;
+    const v = m[chLang].rtfx, x=X(v), col=famColor(m);
+    const th = (m.threads && m.threads!==4) ? '*' : '';
+    s += `<text x="${pl-10}" y="${y+17}" text-anchor="end" fill="#dbe4f5" font-size="12">${esc(m.short)}${th}</text>`;
+    s += `<rect x="${pl}" y="${y+5}" width="${Math.max(2,x-pl)}" height="${rowH-11}" rx="4" fill="${col}" fill-opacity=".78"><title>${esc(m.short)}: ${xrt(v)} — WER ${pct(m[chLang].wer_eval)}${th?' — '+m.threads+' threads':''}</title></rect>`;
+    s += `<text x="${x+7}" y="${y+17}" fill="#e2e8f0" font-size="11.5" font-family="JetBrains Mono,monospace">${xrt(v).replace(/\u2066|\u2069/g,'')}${th}</text>`;
+  });
+  s += `</svg>`;
+  $('#chart-bars').innerHTML = s;
+}
+$('#ch-lang').onclick = e=>{ const b=e.target.closest('button'); if(!b) return; $$('#ch-lang button').forEach(x=>x.classList.toggle('on',x===b)); chLang=b.dataset.lang; renderCharts(); };
+renderCharts();
+
+/* ---------------- picks section ---------------- */
+function pickCard(icon, title, m, lang, bullets){
+  if(!m) return '';
+  const d = m[lang];
+  return `<div class="card reveal" style="border-color:rgba(148,163,184,.22)">
+    <div style="display:flex;align-items:center;gap:10px;margin-bottom:6px">
+      <span style="font-size:22px">${icon}</span>
+      <div><div style="font-family:var(--mono);font-size:11px;color:var(--cyan)">${title}</div>
+      <div style="font-family:var(--display);font-size:18px;font-weight:600">${esc(m.name)}</div></div>
+    </div>
+    <div class="mstats" style="grid-template-columns:repeat(4,1fr);margin:8px 0 8px">
+      <div><b>${pct(d.wer_eval)}</b><span>WER ${lang==='ar'?'عربي':'إنجليزي'}</span></div>
+      <div><b>${xrt(d.rtfx)}</b><span>×الزمن الحقيقي</span></div>
+      <div><b>${sz(m.size_mb)}</b><span>حجم الملف</span></div>
+      <div><b>${m.mem_peak_mb?Math.round(m.mem_peak_mb)+'MB':'—'}</b><span>ذروة الذاكرة</span></div>
+    </div>
+    <ul style="margin:0;padding-inline-start:18px;font-size:13px;color:#b6c2d9">${bullets.map(b=>`<li>${b}</li>`).join('')}</ul>
+    <div class="mlinks" style="margin-top:10px">${m.hf_url?`<a href="${m.hf_url}" target="_blank" rel="noopener">Hugging Face ↗</a>`:''}${m.github?`<a href="${m.github}" target="_blank" rel="noopener">GitHub ↗</a>`:''}<span class="sp"></span><a href="#row-${m.id}" class="jump" data-id="${m.id}">في لوحة الصدارة ↓</a></div>
+  </div>`;
+}
+const pickHTML = [];
+if(wAr) pickHTML.push(pickCard('🥇','الأفضل للدقة العربية', wAr, 'ar', [
+  `أقل WER عربي في الاختبار: <b>${pct(wAr.ar.wer_eval)}</b> (CER ${pct(wAr.ar.cer_eval)}).`,
+  `يحتاج ${sz(wAr.size_mb)} مساحة و${wAr.mem_peak_mb?Math.round(wAr.mem_peak_mb)+'MB':'—'} ذاكرة، بسرعة ${xrt(wAr.ar.rtfx)} فقط على 4 خيوط.`,
+  wAr.size_mb<=700 ? 'خفيف بما يكفي للتشغيل على الحواسيب المكتبية والهواتف الرائدة (وليس الهواتف الضعيفة).' : 'الأفضل لخوادم/حواسيب قوية أو تفريغ دفعي، وليس لهواتف ضعيفة.',
+]));
+if(wArLight) pickHTML.push(pickCard('🪶','الأفضل للعربية على أجهزة محدودة', wArLight, 'ar', [
+  `WER عربي <b>${pct(wArLight.ar.wer_eval)}</b> بحجم <b>${sz(wArLight.size_mb)}</b> فقط وسرعة ${xrt(wArLight.ar.rtfx)}.`,
+  `الذاكرة المقاسة ${wArLight.mem_peak_mb?Math.round(wArLight.mem_peak_mb)+'MB':'—'} — يعمل على هواتف متوسطة/أندرويد أو حتى داخل المتصفح.`,
+  wArUltra ? (wArUltra.id===wArLight.id ? 'وهو أيضًا الأفضل ضمن فئة ≤120MB.' : `ضمن فئة ≤120MB الأفضل هو <b>${esc(wArUltra.short)}</b> (WER ${pct(wArUltra.ar.wer_eval)}).`) : '—',
+]));
+if(wArFast) pickHTML.push(pickCard('⚡','الأسرع بدقة مقبولة للعربية', wArFast, 'ar', [
+  `أسرع نموذج عربي بـ WER ≤ 10%: <b>${xrt(wArFast.ar.rtfx)}</b> على 4 خيوط CPU.`,
+  `WER ${pct(wArFast.ar.wer_eval)} — مثالي للتفريغ اللحظي والبث المباشر.`,
+  `حجمه ${sz(wArFast.size_mb)} والذاكرة ${wArFast.mem_peak_mb?Math.round(wArFast.mem_peak_mb)+'MB':'—'}.`,
+]));
+if(wEn) pickHTML.push(pickCard('🏆','الأفضل للإنجليزية', wEn, 'en', [
+  `أقل WER إنجليزي: <b>${pct(wEn.en.wer_eval)}</b> (CER ${pct(wEn.en.cer_eval)}) بسرعة ${xrt(wEn.en.rtfx)}.`,
+  `الحجم ${sz(wEn.size_mb)} والذاكرة ${wEn.mem_peak_mb?Math.round(wEn.mem_peak_mb)+'MB':'—'} على 4 خيوط.`,
+]));
+if(wEnLight) pickHTML.push(pickCard('🔋','الأفضل للإنجليزية على أجهزة محدودة', wEnLight, 'en', [
+  `WER إنجليزي <b>${pct(wEnLight.en.wer_eval)}</b> بحجم ${sz(wEnLight.size_mb)} فقط وسرعة ${xrt(wEnLight.en.rtfx)}.`,
+  `ذاكرة ${wEnLight.mem_peak_mb?Math.round(wEnLight.mem_peak_mb)+'MB':'—'} — مناسب للتطبيقات المحلية.`,
+]));
+if(wEnUltra) pickHTML.push(pickCard('🪶','الأفضل للإنجليزية فائقة الخفة (≤120MB)', wEnUltra, 'en', [
+  `WER إنجليزي <b>${pct(wEnUltra.en.wer_eval)}</b> بحجم ${sz(wEnUltra.size_mb)} فقط وسرعة ${xrt(wEnUltra.en.rtfx)}.`,
+  `ذاكرة ${wEnUltra.mem_peak_mb?Math.round(wEnUltra.mem_peak_mb)+'MB':'—'} — للأجهزة الضعيفة جدًا أو المتصفح.`,
+]));
+if(wArFast && wArFast.ar.wer_eval<=0.05 && wArFast.size_mb<=100){} // reserved
+$('#pick-cards').innerHTML = pickHTML.join('');
+
+/* use-case table (computed) */
+const na = m => m?esc(m.short):'—';
+const opt = (m, parts) => m ? `<b class="ltr" style="font-size:12.5px;display:inline-block">${esc(m.short)}</b><br><span style="color:#a9b7cf;font-size:12px">${parts}</span>` : '—';
+const uc = [];
+const altUltra = wArUltra ? best('ar',{maxSize:120, pool:M.filter(m=>m.id!==wArUltra.id)}) : null;
+if(wArUltra) uc.push(['📱 تطبيق أندرويد/iOS بدون إنترنت (عربي)', opt(wArUltra, `WER ${pct(wArUltra.ar.wer_eval)} · ${sz(wArUltra.size_mb)} · ${xrt(wArUltra.ar.rtfx)}`), altUltra ? opt(altUltra, `WER ${pct(altUltra.ar.wer_eval)} · ${sz(altUltra.size_mb)} · ${xrt(altUltra.ar.rtfx)}`) : '—', `الأول بحجم ${sz(wArUltra.size_mb)} وسرعة ${xrt(wArUltra.ar.rtfx)}؛ البديل ضمن ≤120MB بدقة مختلفة (${pct(altUltra?altUltra.ar.wer_eval:0)}) وسرعة ${xrt(altUltra?altUltra.ar.rtfx:0)}.`]);
+if(wArLight) uc.push(['🖥️ سطح مكتب/لابتوب بدون GPU (عربي، دقة عالية)', opt(wArLight, `WER ${pct(wArLight.ar.wer_eval)} · ${sz(wArLight.size_mb)} · ${xrt(wArLight.ar.rtfx)}`), wAr && wAr.id!==wArLight.id ? opt(wAr, `WER ${pct(wAr.ar.wer_eval)} · ${sz(wAr.size_mb)} · ${xrt(wAr.ar.rtfx)}`) : '—', `أفضل دقة ضمن ≤500MB؛ إن كانت الدقة القصوى تهمك فاختر ${wAr?esc(wAr.short):'—'}.`]);
+if(find('cohere-nano-q8')){ const c=find('cohere-nano-q8'), c4=find('cohere-nano-q4'); uc.push(['🧠 أفضل توازن عربي + إنجليزي بنموذج واحد', opt(c, `عربي ${pct(c.ar.wer_eval)} · إنجليزي ${pct(c.en.wer_eval)} · ${xrt(c.ar.rtfx)} · ${sz(c.size_mb)}`), c4?opt(c4, `نسخة Q4: ${sz(c4.size_mb)} · ${xrt(c4.ar.rtfx)} · WER ${pct(c4.ar.wer_eval)}`):'—', `نموذج واحد يدعم 14 لغة مع طوابع زمنية وكشف لغة وتوليد علامات ترقيم؛ الفارق بين Q8 وQ4 صغير في الدقة ومهم في الحجم والسرعة.`]); }
+if(wEnUltra) uc.push(['📱 تطبيق إنجليزي فائق الخفة', opt(wEnUltra, `WER ${pct(wEnUltra.en.wer_eval)} · ${sz(wEnUltra.size_mb)} · ${xrt(wEnUltra.en.rtfx)}`), wEnLight?opt(wEnLight, `WER ${pct(wEnLight.en.wer_eval)} · ${sz(wEnLight.size_mb)} · ${xrt(wEnLight.en.rtfx)}`):'—', `الأول بحجم ${sz(wEnUltra.size_mb)} فقط وسرعة ${xrt(wEnUltra.en.rtfx)}؛ الثاني دقة أعلى عند ${sz(wEnLight.size_mb)}.`]);
+if(wEn) uc.push(['🎯 تفريغ إنجليزي بأعلى دقة', opt(wEn, `WER ${pct(wEn.en.wer_eval)} · ${sz(wEn.size_mb)} · ${xrt(wEn.en.rtfx)}`), wEnLight && wEnLight.id!==wEn.id?opt(wEnLight, `WER ${pct(wEnLight.en.wer_eval)} · ${sz(wEnLight.size_mb)} · ${xrt(wEnLight.en.rtfx)}`):'—', `أقل WER إنجليزي في الاختبار؛ مناسب للتفريغ الدفعي والاجتماعات على جهاز قوي.`]);
+if(wAr) uc.push(['🌍 محتوى عربي بمختلف اللهجات', opt(wAr, `WER فصحى ${pct(wAr.ar.wer_eval)} · ${sz(wAr.size_mb)}`), opt(find('cohere-ar-q4')||find('sirocco'), `نموذج عربي متخصص · ${find('cohere-ar-q4')?sz(find('cohere-ar-q4').size_mb):(find('sirocco')?sz(find('sirocco').size_mb):'')}`), `اختبارنا فصحى/مصرية خفيفة؛ لللهجات راجع أرقام OAAL في بطاقات النماذج (Sirocco وCohere Arabic وNawah).`]);
+$('#usecase-body').innerHTML = uc.map(r=>`<tr><td><b style="font-size:13px">${r[0]}</b></td><td>${r[1]}</td><td>${r[2]}</td><td style="font-size:12.5px;color:#a9b7cf">${r[3]}</td></tr>`).join('');
+
+/* ---------------- model cards ---------------- */
+let mf = 'all';
+function renderModels(){
+  let arr = [...M].sort((a,b)=>{ const av=a.ar?a.ar.wer_eval:9, bv=b.ar?b.ar.wer_eval:9; return av-bv || (a.en&&b.en?a.en.wer_eval-b.en.wer_eval:0); });
+  if(mf==='ar') arr = arr.filter(m=>has(m,'ar'));
+  if(mf==='ultra') arr = arr.filter(m=>m.size_mb<=120);
+  if(mf==='oss') arr = arr.filter(isOSS);
+  $('#models-grid').innerHTML = arr.map(m=>{
+    const a=m.ar, e=m.en; const cls=tier(m.size_mb);
+    const arTag = has(m,'ar') ? `<span class="badge ok">عربي</span>` : `<span class="badge no">لا عربي</span>`;
+    const enTag = has(m,'en') ? `<span class="badge ok">EN</span>` : '';
+    return `<div class="mcard reveal" id="mc-${m.id}">
+      <div class="top"><div><h4>${esc(m.name)}</h4><div class="fam">${esc(m.family)} · ${esc(ENGINE[m.engine]||m.engine)}</div></div>
+        <span class="badge ${cls}">${sz(m.size_mb)}</span></div>
+      <div style="display:flex;gap:5px;flex-wrap:wrap">${arTag}${enTag}<span class="badge">${esc(m.quant||'')}</span>${m.params_m?`<span class="badge">${m.params_m>=1000?(m.params_m/1000).toFixed(2)+'B':m.params_m+'M'} معامل</span>`:''}${m.mem_peak_mb?`<span class="badge">${Math.round(m.mem_peak_mb)}MB RAM</span>`:''}${m.threads&&m.threads!==4?`<span class="badge mid">${m.threads} خيطًا</span>`:''}</div>
+      <div class="mstats">
+        <div class="${a?'':'na'}"><b>${a?pct(a.wer_eval):'—'}</b><span>WER عربي</span></div>
+        <div class="${e?'':'na'}"><b>${e?pct(e.wer_eval):'—'}</b><span>WER إنجليزي</span></div>
+        <div class="${a?'':'na'}"><b>${a?xrt(a.rtfx):(e?xrt(e.rtfx):'—')}</b><span>×الزمن الحقيقي</span></div>
+        <div class="${(a||e)?'':'na'}"><b>${a?pct(a.cer_eval):(e?pct(e.cer_eval):'—')}</b><span>CER ${a?'عربي':'إنجليزي'}</span></div>
+      </div>
+      <p class="notes">${esc(m.notes)}</p>
+      ${a?`<div style="font-size:11.5px;color:var(--dim)">عربي: WER خفيف ${pct1(a.wer_light)} · خام ${pct1(a.wer_raw)} · p50 ${a.p50_ms>=1000?(a.p50_ms/1000).toFixed(2)+'ث':Math.round(a.p50_ms)+'ms'} · ${a.n} مقاطع</div>`:''}
+      ${e?`<div style="font-size:11.5px;color:var(--dim)">إنجليزي: WER خفيف ${pct1(e.wer_light)} · خام ${pct1(e.wer_raw)} · p50 ${e.p50_ms>=1000?(e.p50_ms/1000).toFixed(2)+'ث':Math.round(e.p50_ms)+'ms'} · ${e.n} مقاطع</div>`:''}
+      <div class="mlinks">
+        ${m.hf_url?`<a href="${m.hf_url}" target="_blank" rel="noopener">Hugging Face ↗</a>`:''}
+        ${m.github?`<a href="${m.github}" target="_blank" rel="noopener">GitHub ↗</a>`:''}
+        ${m.repo && !m.hf_url ? `<a href="https://huggingface.co/${m.repo}" target="_blank" rel="noopener">Hugging Face ↗</a>`:''}
+        <span class="sp"></span><span class="ltr" style="font-size:10.5px;color:var(--dim)">${esc(m.license||'')}</span>
+      </div>
+    </div>`;
+  }).join('');
+  observeReveal();
+}
+$('#models-filter').onclick = e=>{ const b=e.target.closest('button'); if(!b) return; $$('#models-filter button').forEach(x=>x.classList.toggle('on',x===b)); mf=b.dataset.f; renderModels(); };
+renderModels();
+
+/* ---------------- examples with diff ---------------- */
+const exState = {model:null, lang:'ar', clip:0};
+function normTok(t, lang){
+  // light client-side normalization for comparison
+  let s = t.toLowerCase();
+  if(lang==='ar'){
+    s = s.replace(/[\u0610-\u061A\u064B-\u065F\u0670\u06D6-\u06ED\u0640]/g,'');
+    s = s.replace(/[أإآٱ]/g,'ا').replace(/ى/g,'ي').replace(/ة/g,'ه').replace(/ؤ/g,'و').replace(/ئ/g,'ي');
+  }
+  s = s.replace(/[^\p{L}\p{N}\s]/gu,' ').replace(/\s+/g,' ').trim();
+  return s;
+}
+function tokList(text, lang){
+  const raw = (text||'').replace(/\s+/g,' ').trim();
+  if(!raw) return {words:[], keys:[]};
+  const words = raw.split(' ');
+  return {words, keys: words.map(w=>normTok(w, lang))};
+}
+function alignDiff(ref, hyp, lang){
+  const R = tokList(ref, lang), H = tokList(hyp, lang);
+  const n=R.words.length, m=H.words.length;
+  const dp = Array.from({length:n+1},()=>new Uint16Array(m+1));
+  for(let i=n-1;i>=0;i--) for(let j=m-1;j>=0;j--){
+    dp[i][j] = (R.keys[i] && R.keys[i]===H.keys[j]) ? dp[i+1][j+1]+1 : Math.max(dp[i+1][j], dp[i][j+1]);
+  }
+  const refOut=[], hypOut=[]; let i=0,j=0;
+  while(i<n && j<m){
+    if(R.keys[i] && R.keys[i]===H.keys[j]){ refOut.push([R.words[i],'ok']); hypOut.push([H.words[j],'ok']); i++; j++; }
+    else if(dp[i+1][j] >= dp[i][j+1]){ refOut.push([R.words[i],'miss']); i++; }
+    else { hypOut.push([H.words[j],'bad']); j++; }
+  }
+  while(i<n){ refOut.push([R.words[i],'miss']); i++; }
+  while(j<m){ hypOut.push([H.words[j],'bad']); j++; }
+  return {refOut, hypOut};
+}
+const exModels = M.filter(m=>has(m,'ar')||has(m,'en'));
+$('#ex-model').innerHTML = exModels.map(m=>`<option value="${m.id}">${esc(m.short)}</option>`).join('');
+function demoClip(clips){
+  let best = 0, bw = 0.0001;
+  clips.forEach((c,i)=>{ if(c.wer_eval > bw && c.hyp && c.hyp.length > 15){ bw = c.wer_eval; best = i; } });
+  return best;
+}
+function exRender(){
+  const m = find(exState.model); const lang = exState.lang;
+  const clips = (m && m[lang] && m[lang].clips) || [];
+  $('#ex-clip').innerHTML = clips.map((c,i)=>`<option value="${i}">مقطع ${i+1} · WER ${(c.wer_eval*100).toFixed(0)}% · ${c.dur.toFixed(1)} ث${c.wer_eval===0?' ✓':''}</option>`).join('');
+  if(!clips.length){ $('#ex-view').innerHTML = `<div class="ex-empty">لا توجد نتائج لهذا النموذج في ${lang==='ar'?'العربية':'الإنجليزية'}.</div>`; return; }
+  if(exState.clip < 0) exState.clip = demoClip(clips);
+  const idx = Math.min(exState.clip, clips.length-1);
+  $('#ex-clip').value = idx;
+  const c = clips[idx]; const d = alignDiff(c.ref, c.hyp, lang);
+  const render = arr => arr.map(([w,s])=> s==='ok'?`<span class="tok-ok">${esc(w)}</span>` : s==='bad'?`<span class="tok-bad">${esc(w)}</span>` : `<span class="tok-miss">${esc(w)}</span>`).join(' ');
+  $('#ex-view').innerHTML = `
+    <div class="meta"><span class="badge light">${esc(m.short)}</span><span class="badge">مقطع ${idx+1} / ${clips.length}</span><span class="badge">المدة ${c.dur.toFixed(2)} ث</span><span class="badge">زمن الاستدلال ${(c.ms/1000).toFixed(2)} ث</span><span class="badge ${c.wer_eval===0?'ok':''}">WER هذا المقطع ${pct(c.wer_eval)}</span></div>
+    <div class="ex-line" dir="${lang==='ar'?'rtl':'ltr'}" style="text-align:${lang==='ar'?'right':'left'}"><span class="lbl ref">المرجع</span>${render(d.refOut)}</div>
+    <div class="ex-line" dir="${lang==='ar'?'rtl':'ltr'}" style="text-align:${lang==='ar'?'right':'left'}"><span class="lbl hyp">${esc(m.short)}</span>${render(d.hypOut) || '<span style="color:var(--dim)">(مخرج فارغ)</span>'}</div>
+    <p class="note">الأخضر = تطابق بعد التطبيع · الأحمر = كلمة خاطئة أو زائدة في مخرج النموذج · الذهبي المشطوب = كلمة في المرجع لم يلتقطها النموذج.</p>`;
+}
+$('#ex-model').onchange = e=>{ exState.model = e.target.value; exState.clip = -1; exRender(); };
+$('#ex-clip').onchange = e=>{ exState.clip = +e.target.value; exRender(); };
+$('#ex-lang').onclick = e=>{ const b=e.target.closest('button'); if(!b) return; const l=b.dataset.lang; if(!has(find(exState.model)||{},l)){ const f = exModels.find(m=>has(m,l)); if(f){ exState.model=f.id; $('#ex-model').value=f.id; } } $$('#ex-lang button').forEach(x=>x.classList.toggle('on',x===b)); exState.lang=l; exState.clip=-1; exRender(); };
+(function initEx(){
+  const pref = window.PICKS.wArLight || window.PICKS.wAr || exModels[0]; exState.model = pref.id; exState.lang = has(pref,'ar')?'ar':'en';
+  exState.clip = -1;
+  $$('#ex-lang button').forEach(x=>x.classList.toggle('on', x.dataset.lang===exState.lang));
+  $('#ex-model').value = exState.model; exRender();
+})();
+
+/* ---------------- timeline + published ---------------- */
+const TL = [
+  ['2022','OpenAI Whisper', 'أول نموذج ASR مفتوح قوي متعدد اللغات (99 لغة) — الأساس الذي بُني عليه معظم المشهد.', '★ 117k', 'https://github.com/openai/whisper'],
+  ['2023','faster-whisper (CTranslate2)', 'أعاد Whisper سريعًا 4× على CPU بنفس الدقة تقريبًا؛ أصبح الخيار الافتراضي لتشغيل Whisper محليًا.', '★ 28k', 'https://github.com/SYSTRAN/faster-whisper'],
+  ['2024','Moonshine (Useful Sensors)', 'نماذج إنجليزية صغيرة (27M/62M) بزمن استجابة أقل من Whisper-tiny؛ ثم نسخ لغات منها العربية.', '★ 11.8k', 'https://github.com/moonshine-ai/moonshine'],
+  ['نوفمبر 2025','Omnilingual ASR (Meta)', 'عائلة تغطي 1600+ لغة، نسخة CTC 300M تعمل على CPU عبر ONNX/sherpa-onnx.', '★ 3.0k', 'https://github.com/facebookresearch/omnilingual-asr'],
+  ['يناير 2026','Qwen3-ASR 0.6B / 1.7B', 'Alibaba: نماذج audio-LLM بـ 52 لغة/لهجة مع كشف لغة مدمج واحتلال صدارة النماذج المفتوحة عند الإصدار.', '★ 4.1k', 'https://github.com/QwenLM/Qwen3-ASR'],
+  ['أبريل 2026','transcribe.cpp (GGUF)', 'محرك ggml موحّد لـ 16+ عائلة ASR (Whisper, Cohere, Qwen3-ASR, Nemotron, Parakeet, Moonshine…) مع كميات GGUF جاهزة — «llama.cpp لعالم ASR».', '★ 2.4k', 'https://github.com/handy-computer/transcribe.cpp'],
+  ['مايو 2026','NVIDIA Nemotron 3.5 ASR Streaming 0.6B', 'FastConformer-Transducer بذاكرة متدفقة، 32 لغة/لهجة منها العربية، بث منخفض الكمون + وضع كامل.', '', 'https://huggingface.co/nvidia/nemotron-3.5-asr-streaming-0.6b'],
+  ['سبتمبر 2026','Cactus Whistle', 'نموذج 16.9MB لسبع لغات (بدون عربية) للهواتف والمتصفح مع كلمات مفاتيح وطوابع زمنية.', '★ 15.7k (Cactus)', 'https://huggingface.co/Cactus-Compute/whistle'],
+  ['أكتوبر 2026','Nawah 60M Arabic + Audar V1-Flash', 'نماذج عربية متخصصة خفيفة: Nawah 62.7M يتفوق على نماذج 7B في بعض مجموعات OAAL، وAudar Flash/Edge للتشغيل المحلي.', '', 'https://huggingface.co/oddadmix/Nawah-ASR-60M-Max-Arabic-ONNX'],
+  ['نوفمبر 2026','Sirocco-ASR-v1 (AI71)', 'نموذج عربي 2.1B يتصدر لوحة OAAL (19.35% WER) بترخيص CC-BY-NC.', '', 'https://huggingface.co/AI71ai/Sirocco-ASR-v1'],
+  ['4 ديسمبر 2026','Cohere Transcribe 2.0 + Nano', '2B و450M: 14 لغة منها العربية، طوابع زمنية للكلمات ومحاذاة قسرية؛ تصدّر Open ASR Leaderboard للنماذج المفتوحة.', '★ 1.5k HF', 'https://huggingface.co/CohereLabs/cohere-transcribe-2.0'],
+  ['17 ديسمبر 2026','TinyASR (Telegram)', '38 حزمة INT4 بحجم 30–38MB تغطي 75 لغة، بث + تمريرة ثانية، WASM/هاتف/سطح مكتب — 10.2k نجمة في 7 أسابيع.', '★ 10.2k', 'https://github.com/dkaraush/tinyasr'],
+];
+$('#timeline').innerHTML = TL.map(([w,t,d,st,url])=>`<div class="tl"><div class="when">${w}</div><h4>${t}${st?`<span class="stars">${st}</span>`:''}</h4><p>${d}</p><div class="links"><a href="${url}" target="_blank" rel="noopener">${url.replace('https://','')} ↗</a></div></div>`).join('');
+
+const PUB = [
+  ['Cohere Transcribe 2.0 (2B)','3.23','2.98','Cohere · FLEURS 14 لغة'],
+  ['Cohere Transcribe 2.0 Nano (450M)','4.35','3.95','Cohere · FLEURS 14 لغة'],
+  ['Sirocco-ASR-v1 (2.1B, عربي)','5.81 (4.72 أرقام)','—','AI71 · FLEURS ar_eg (428 مقطعًا)'],
+  ['Whisper large-v3-turbo','5.71','4.05','Cohere eval / OpenAI'],
+  ['Whisper large-v3','9.50','3.95','Cohere eval'],
+  ['Qwen3-ASR 1.7B','9.02','3.06','Cohere eval'],
+  ['Qwen3-ASR 0.6B','17.99','4.11','Cohere eval'],
+  ['Nemotron 3.5 ASR 0.6B Streaming','12.03 – 13.17','7.91 – 9.43','NVIDIA · حسب حجم الـ chunk'],
+  ['Parakeet TDT 0.6B v3','—','4.84','Cohere eval'],
+  ['TinyASR (30MB)','5.0','7.8','Telegram · تطبيع خاص (WER/CER)'],
+  ['Moonshine base Arabic (62M)','24.62','—','transcribe.cpp eval'],
+  ['Nawah 60M (عربي)','29.86 متوسط OAAL*','—','6 مجموعات اختبار عربية'],
+];
+$('#pub-body').innerHTML = PUB.map(r=>`<tr><td style="font-size:12.5px">${r[0]}</td><td class="num">${r[1]}</td><td class="num">${r[2]}</td><td style="font-size:11.5px;color:var(--dim)">${r[3]}</td></tr>`).join('');
+
+/* ---------------- tinyasr/cohere lines in landscape ---------------- */
+(function(){
+  for(const [sel,id,lang] of [['#tiny-ar-line','tinyasr-ar','ar'],['#tiny-en-line','tinyasr-en','en'],['#cohere-line','cohere-nano-q8','ar']]){
+    const el=$(sel); if(!el) continue; const m=find(id);
+    if(m && m[lang]) el.textContent = `${pct(m[lang].wer_eval)} WER · ${xrt(m[lang].rtfx)} · ${sz(m.size_mb)}`;
+    else el.textContent='—';
+  }
+  // cohere line: append english of same model
+  const el=$('#cohere-line'); const m=find('cohere-nano-q8');
+  if(el && m && m.ar && m.en) el.textContent = `Nano Q8: ${pct(m.ar.wer_eval)} عربي / ${pct(m.en.wer_eval)} إنجليزي · ${xrt(m.ar.rtfx)} · ${sz(m.size_mb)}`;
+})();
+
+/* jump links */
+document.addEventListener('click', e=>{
+  const a=e.target.closest('a.jump'); if(!a) return; const id=a.dataset.id;
+  const row=document.getElementById('row-'+id);
+  if(row){ e.preventDefault(); row.scrollIntoView({behavior:'smooth',block:'center'}); row.style.transition='background .4s'; row.style.background='rgba(34,211,238,.18)'; setTimeout(()=>row.style.background='',1400); }
+});
+
+/* reveal on scroll */
+var io;
+function observeReveal(){
+  if(!('IntersectionObserver' in window)){ $$('.reveal').forEach(x=>x.classList.add('in')); return; }
+  if(!io) io = new IntersectionObserver(es=>es.forEach(en=>{ if(en.isIntersecting){ en.target.classList.add('in'); io.unobserve(en.target); } }), {threshold:.06});
+  $$('.reveal:not(.in)').forEach(x=>io.observe(x));
+}
+observeReveal();
+})();
+</script>
+</body>
+</html>

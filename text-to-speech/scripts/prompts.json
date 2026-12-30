@@ -1,0 +1,135 @@
+{
+  "suite_version": "1.0",
+  "tasks": [
+    {
+      "id": "ar_msa",
+      "lang": "ar",
+      "group": "arabic",
+      "kind": "standard",
+      "title_ar": "فصحى عادية بدون تشكيل",
+      "title_en": "Modern Standard Arabic — plain text",
+      "focus_ar": "اختبار النطق الطبيعي والإعراب التلقائي دون علامات تشكيل.",
+      "text": "الذكاء الاصطناعي يغيّر طريقة عمل الشركات، لكن النجاح الحقيقي يبدأ من فهم الإنسان واحتياجاته قبل كتابة أي سطر برمجي.",
+      "ref_variants": [
+        "الذكاء الاصطناعي يغيّر طريقة عمل الشركات، لكن النجاح الحقيقي يبدأ من فهم الإنسان واحتياجاته قبل كتابة أي سطر برمجي."
+      ],
+      "asr_lang": "ar"
+    },
+    {
+      "id": "ar_tashkeel",
+      "lang": "ar",
+      "group": "arabic",
+      "kind": "tashkeel",
+      "title_ar": "فصحى مع تشكيل كامل",
+      "title_en": "Arabic with full diacritics",
+      "focus_ar": "اختبار التعامل مع الحركات والتشكيل والنطق الدقيق للحروف المشددة.",
+      "text": "الْعِلْمُ نُورٌ وَالْجَهْلُ ظَلَامٌ، وَمَنْ جَدَّ وَجَدَ، وَمَنْ زَرَعَ حَصَدَ.",
+      "ref_variants": [
+        "الْعِلْمُ نُورٌ وَالْجَهْلُ ظَلَامٌ، وَمَنْ جَدَّ وَجَدَ، وَمَنْ زَرَعَ حَصَدَ."
+      ],
+      "asr_lang": "ar"
+    },
+    {
+      "id": "ar_numbers",
+      "lang": "ar",
+      "group": "arabic",
+      "kind": "numbers",
+      "title_ar": "أرقام وتواريخ وعملة",
+      "title_en": "Arabic numbers, dates & currency",
+      "focus_ar": "اختبار قراءة الأرقام والتواريخ والمبالغ بالعربية، وهي من أشهر نقاط فشل النماذج الصغيرة.",
+      "text": "حَضَرَ 3,500 زائر يوم 15 مارس 2026، وبلغت الإيرادات 125,750 ريالًا.",
+      "ref_variants": [
+        "حَضَرَ 3,500 زائر يوم 15 مارس 2026، وبلغت الإيرادات 125,750 ريالًا.",
+        "حَضَرَ ثلاثة آلاف وخمسمائة زائر يوم الخامس عشر من مارس عام ألفين وستة وعشرين، وبلغت الإيرادات مائة وخمسة وعشرين ألفًا وسبعمائة وخمسين ريالًا."
+      ],
+      "asr_lang": "ar"
+    },
+    {
+      "id": "ar_code_switch",
+      "lang": "ar",
+      "group": "arabic",
+      "kind": "code-switch",
+      "title_ar": "عربي مع إنجليزي داخل الجملة",
+      "title_en": "Arabic–English code-switching",
+      "focus_ar": "اختبار خلط العربية والإنجليزية في جملة واحدة؛ كثير من النماذج الصغيرة تعجز عنه أو تنطق الكلمات الإنجليزية بتمثيل صوتي عربي.",
+      "text": "عندي meeting الساعة 3:30 مع الـ team بخصوص الـ presentation الجديد، خلينا نأجل الـ deadline ليوم الخميس.",
+      "ref_variants": [
+        "عندي meeting الساعة 3:30 مع الـ team بخصوص الـ presentation الجديد، خلينا نأجل الـ deadline ليوم الخميس.",
+        "عندي ميتينغ الساعة ثلاثة وثلاثين مع الفريق بخصوص العرض الجديد، خلينا نأجل الموعد النهائي ليوم الخميس."
+      ],
+      "asr_lang": null
+    },
+    {
+      "id": "ar_long",
+      "lang": "ar",
+      "group": "arabic",
+      "kind": "long",
+      "title_ar": "نص طويل — ثبات وإيقاع",
+      "title_en": "Long-form Arabic — stability & pacing",
+      "focus_ar": "اختبار الثبات في الجمل الطويلة، وعدم التقطيع أو التكرار أو فقدان نهاية النص.",
+      "text": "في صباحٍ هادئ، خرجَ الباحثُ من مختبره الصغير حاملًا دفترًا مليئًا بالملاحظات. كان يعلم أن الطريق إلى حلِّ المشكلة طويل، لكنه كان واثقًا أن الصبر والتجربة سيقودانه إلى الإجابة الصحيحة، فبدأ يومه بابتسامةٍ وأملٍ جديد.",
+      "ref_variants": [
+        "في صباحٍ هادئ، خرجَ الباحثُ من مختبره الصغير حاملًا دفترًا مليئًا بالملاحظات. كان يعلم أن الطريق إلى حلِّ المشكلة طويل، لكنه كان واثقًا أن الصبر والتجربة سيقودانه إلى الإجابة الصحيحة، فبدأ يومه بابتسامةٍ وأملٍ جديد."
+      ],
+      "asr_lang": "ar"
+    },
+    {
+      "id": "en_core",
+      "lang": "en",
+      "group": "english",
+      "kind": "standard",
+      "title_ar": "إنجليزي — جملة أساسية",
+      "title_en": "English — core sentence",
+      "focus_ar": "اختبار النطق الإنجليزي الطبيعي والطلاقة في جملة يومية.",
+      "text": "Artificial intelligence is changing how companies work, but real success starts with understanding people and their needs.",
+      "ref_variants": [
+        "Artificial intelligence is changing how companies work, but real success starts with understanding people and their needs."
+      ],
+      "asr_lang": "en"
+    },
+    {
+      "id": "en_numbers",
+      "lang": "en",
+      "group": "english",
+      "kind": "numbers",
+      "title_ar": "إنجليزي — أرقام وتواريخ واختصارات",
+      "title_en": "English — numbers, dates & abbreviations",
+      "focus_ar": "اختبار قراءة الأرقام الكبيرة والعملة والتواريخ والاختصار Q1 بشكل صحيح.",
+      "text": "The launch is scheduled for March 15, 2026, and we expect 25,000 users in Q1, with revenue reaching $3.5 million.",
+      "ref_variants": [
+        "The launch is scheduled for March 15, 2026, and we expect 25,000 users in Q1, with revenue reaching $3.5 million.",
+        "The launch is scheduled for March 15, 2026, and we expect 25,000 users in Q1, with revenue reaching 3.5 million dollars.",
+        "The launch is scheduled for March fifteenth, twenty twenty-six, and we expect twenty-five thousand users in the first quarter, with revenue reaching three point five million dollars."
+      ],
+      "asr_lang": "en"
+    },
+    {
+      "id": "en_long",
+      "lang": "en",
+      "group": "english",
+      "kind": "long",
+      "title_ar": "إنجليزي — نص طويل",
+      "title_en": "English — long-form",
+      "focus_ar": "اختبار الثبات والإيقاع في فقرة طويلة متعددة الجمل.",
+      "text": "In the quiet hours before sunrise, the city breathes differently. Delivery trucks hum along empty avenues, bakers slide warm trays into bright windows, and early commuters watch the sky turn from ink to copper. Every street feels like a promise waiting to be kept.",
+      "ref_variants": [
+        "In the quiet hours before sunrise, the city breathes differently. Delivery trucks hum along empty avenues, bakers slide warm trays into bright windows, and early commuters watch the sky turn from ink to copper. Every street feels like a promise waiting to be kept."
+      ],
+      "asr_lang": "en"
+    },
+    {
+      "id": "en_expressive",
+      "lang": "en",
+      "group": "english",
+      "kind": "expressive",
+      "title_ar": "إنجليزي — تعبير واستفهام",
+      "title_en": "English — expressive & interrogative",
+      "focus_ar": "اختبار التنغيم في السؤال والتعجب والجملة الاعتراضية؛ هنا يظهر الفرق بين الصوت الآلي والطبيعي.",
+      "text": "Wait — you built the entire prototype yourself in one weekend? That's incredible! Tell me everything, right now.",
+      "ref_variants": [
+        "Wait — you built the entire prototype yourself in one weekend? That's incredible! Tell me everything, right now."
+      ],
+      "asr_lang": "en"
+    }
+  ]
+}

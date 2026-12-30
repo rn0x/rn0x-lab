@@ -1,0 +1,32 @@
+family=gradium_phonon
+task=tts
+mode=offline
+request_index=0
+request_id=phonon_en_sterling
+[TIMING] request.phonon_en_sterling.wall_ms 2061.21
+audio_out=C:\Users\rn0x\Documents\Default Project\Text-to-Speech\results\raw\lab\phonon_en_sterling.wav
+metrics[phonon_en_sterling].wall_ms=2061.21
+metrics[phonon_en_sterling].memory.peak_rss_mb=324
+metrics[phonon_en_sterling].memory.peak_footprint_mb=2493
+metrics[phonon_en_sterling].memory.peak_footprint_source=windows_commit
+metrics[phonon_en_sterling].audio_duration_ms=6960
+metrics[phonon_en_sterling].rtf=0.29615
+metrics[phonon_en_sterling].x_realtime=3.37666
+metrics[phonon_en_sterling].audio_duration_source=output
+metrics[phonon_en_sterling].sample_rate=24000
+metrics[phonon_en_sterling].channels=1
+request_index=1
+request_id=phonon_en_trevor
+[TIMING] request.phonon_en_trevor.wall_ms 1847.17
+audio_out=C:\Users\rn0x\Documents\Default Project\Text-to-Speech\results\raw\lab\phonon_en_trevor.wav
+metrics[phonon_en_trevor].wall_ms=1847.17
+metrics[phonon_en_trevor].memory.peak_rss_mb=325
+metrics[phonon_en_trevor].memory.peak_footprint_mb=2494
+metrics[phonon_en_trevor].memory.peak_footprint_source=windows_commit
+metrics[phonon_en_trevor].audio_duration_ms=6960
+metrics[phonon_en_trevor].rtf=0.265398
+metrics[phonon_en_trevor].x_realtime=3.76792
+metrics[phonon_en_trevor].audio_duration_source=output
+metrics[phonon_en_trevor].sample_rate=24000
+metrics[phonon_en_trevor].channels=1
+load_backend: loaded CPU backend from C:\Users\rn0x\Documents\Default Project\Text-to-Speech\tools\audio.cpp\ggml-cpu-alderlake.dll

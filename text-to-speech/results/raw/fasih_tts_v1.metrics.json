@@ -1,0 +1,48 @@
+{
+  "model_id": "fasih_tts_v1",
+  "load_ms": 22001.52,
+  "warmup_ms": 35431.09,
+  "voice": "single built-in MSA male voice (news-anchor style)",
+  "tasks": {
+    "ar_msa": {
+      "wav": "results\\raw\\fasih_tts_v1\\ar_msa.wav",
+      "wall_ms": 148400.294,
+      "audio_duration_s": 11.7013,
+      "sample_rate": 24000,
+      "rtf": 12.6823,
+      "seed": null
+    },
+    "ar_tashkeel": {
+      "wav": "results\\raw\\fasih_tts_v1\\ar_tashkeel.wav",
+      "wall_ms": 36437.765,
+      "audio_duration_s": 5.7493,
+      "sample_rate": 24000,
+      "rtf": 6.3377,
+      "seed": null
+    },
+    "ar_numbers": {
+      "wav": "results\\raw\\fasih_tts_v1\\ar_numbers.wav",
+      "wall_ms": 287223.744,
+      "audio_duration_s": 11.8827,
+      "sample_rate": 24000,
+      "rtf": 24.1717,
+      "seed": null
+    },
+    "ar_code_switch": {
+      "wav": "results\\raw\\fasih_tts_v1\\ar_code_switch.wav",
+      "wall_ms": 64988.511,
+      "audio_duration_s": 10.2613,
+      "sample_rate": 24000,
+      "rtf": 6.3333,
+      "seed": null
+    },
+    "ar_long": {
+      "wav": "results\\raw\\fasih_tts_v1\\ar_long.wav",
+      "wall_ms": 91202.372,
+      "audio_duration_s": 17.9627,
+      "sample_rate": 24000,
+      "rtf": 5.0773,
+      "seed": null
+    }
+  }
+}

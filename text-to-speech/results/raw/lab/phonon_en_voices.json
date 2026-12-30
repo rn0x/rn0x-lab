@@ -1,0 +1,20 @@
+{
+  "requests": [
+    {
+      "id": "phonon_en_sterling",
+      "text": "Artificial intelligence is changing how companies work, but real success starts with understanding people and their needs.",
+      "seed": 42,
+      "options": {
+        "voice_embedding_file": "models/phonon-31m-en/embeddings/sterling.safetensors"
+      }
+    },
+    {
+      "id": "phonon_en_trevor",
+      "text": "Artificial intelligence is changing how companies work, but real success starts with understanding people and their needs.",
+      "seed": 42,
+      "options": {
+        "voice_embedding_file": "models/phonon-31m-en/embeddings/trevor.safetensors"
+      }
+    }
+  ]
+}

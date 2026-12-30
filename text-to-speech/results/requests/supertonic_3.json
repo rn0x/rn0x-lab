@@ -1,0 +1,81 @@
+{
+  "requests": [
+    {
+      "id": "_warmup_ar",
+      "text": "مرحباً بكم في هذا الاختبار الصوتي القصير.",
+      "seed": 42,
+      "language": "ar",
+      "voice_id": "M2"
+    },
+    {
+      "id": "_warmup_en",
+      "text": "This is a short warm-up sentence for the speech engine.",
+      "seed": 42,
+      "language": "en",
+      "voice_id": "M2"
+    },
+    {
+      "id": "ar_msa",
+      "text": "الذكاء الاصطناعي يغيّر طريقة عمل الشركات، لكن النجاح الحقيقي يبدأ من فهم الإنسان واحتياجاته قبل كتابة أي سطر برمجي.",
+      "seed": 42,
+      "language": "ar",
+      "voice_id": "M2"
+    },
+    {
+      "id": "ar_tashkeel",
+      "text": "الْعِلْمُ نُورٌ وَالْجَهْلُ ظَلَامٌ، وَمَنْ جَدَّ وَجَدَ، وَمَنْ زَرَعَ حَصَدَ.",
+      "seed": 42,
+      "language": "ar",
+      "voice_id": "M2"
+    },
+    {
+      "id": "ar_numbers",
+      "text": "حَضَرَ 3,500 زائر يوم 15 مارس 2026، وبلغت الإيرادات 125,750 ريالًا.",
+      "seed": 42,
+      "language": "ar",
+      "voice_id": "M2"
+    },
+    {
+      "id": "ar_code_switch",
+      "text": "عندي meeting الساعة 3:30 مع الـ team بخصوص الـ presentation الجديد، خلينا نأجل الـ deadline ليوم الخميس.",
+      "seed": 42,
+      "language": "ar",
+      "voice_id": "M2"
+    },
+    {
+      "id": "ar_long",
+      "text": "في صباحٍ هادئ، خرجَ الباحثُ من مختبره الصغير حاملًا دفترًا مليئًا بالملاحظات. كان يعلم أن الطريق إلى حلِّ المشكلة طويل، لكنه كان واثقًا أن الصبر والتجربة سيقودانه إلى الإجابة الصحيحة، فبدأ يومه بابتسامةٍ وأملٍ جديد.",
+      "seed": 42,
+      "language": "ar",
+      "voice_id": "M2"
+    },
+    {
+      "id": "en_core",
+      "text": "Artificial intelligence is changing how companies work, but real success starts with understanding people and their needs.",
+      "seed": 42,
+      "language": "en",
+      "voice_id": "M2"
+    },
+    {
+      "id": "en_numbers",
+      "text": "The launch is scheduled for March 15, 2026, and we expect 25,000 users in Q1, with revenue reaching $3.5 million.",
+      "seed": 42,
+      "language": "en",
+      "voice_id": "M2"
+    },
+    {
+      "id": "en_long",
+      "text": "In the quiet hours before sunrise, the city breathes differently. Delivery trucks hum along empty avenues, bakers slide warm trays into bright windows, and early commuters watch the sky turn from ink to copper. Every street feels like a promise waiting to be kept.",
+      "seed": 42,
+      "language": "en",
+      "voice_id": "M2"
+    },
+    {
+      "id": "en_expressive",
+      "text": "Wait — you built the entire prototype yourself in one weekend? That's incredible! Tell me everything, right now.",
+      "seed": 42,
+      "language": "en",
+      "voice_id": "M2"
+    }
+  ]
+}

@@ -1,0 +1,135 @@
+ggml_vulkan: Found 2 Vulkan devices:
+ggml_vulkan: 0 = Intel(R) UHD Graphics (Intel Corporation) | uma: 1 | rebar: 1 | fp16: 1 | bf16: 0 | fp4: 0 | warp size: 32 | shared memory: 32768 | int dot: 1 | matrix cores: none
+ggml_vulkan: 1 = NVIDIA GeForce RTX 2050 (NVIDIA) | uma: 0 | rebar: 1 | fp16: 1 | bf16: 1 | fp4: 0 | warp size: 32 | shared memory: 49152 | int dot: 1 | matrix cores: NV_coopmat2
+load_backend: loaded Vulkan backend from C:\Users\rn0x\AppData\Roaming\Python\Python314\site-packages\transcribe_cpp_native\_native\ggml-vulkan.dll
+load_backend: loaded CPU backend from C:\Users\rn0x\AppData\Roaming\Python\Python314\site-packages\transcribe_cpp_native\_native\ggml-cpu-alderlake.dll
+cohere_v2: using cpu backend (strict)
+cohere_v2: weights memory-mapped: 318.0 MiB in CPU_Mapped
+cohere_v2: quantized weights: pre-encode depthwise convs use the direct op on the CPU
+cohere_v2: packed (aliased, no copy): encoder qkv 24/24, gate+up 48/48; decoder qkv 4/4, gate+up 4/4
+[cohere-nano-q4] loaded in 0.5s arch=cohere_v2 rss=130MB threads=4
+cohere_v2@629: sched buffer CPU -> 126.3 MB
+cohere_v2@629: sched buffer CPU -> 126.3 MB
+  ar 80630185  18.6s  1.93s  ومن بين أكثر الطرق شيوعا التي تستخدم لتوضيح أهمية التنشئة الاجتماعية ا
+cohere_v2@629: sched buffer CPU -> 103.9 MB
+  ar 14207593  15.3s  1.46s  تشمل الموضوعات الأخرى المدرجة على جدول أعمال بالي الحفاظ على الغابات ا
+cohere_v2@629: sched buffer CPU -> 74.2 MB
+  ar 10366294  10.9s  1.18s  بصفته رياضيا شاملا يمكن للنمر التسلق، وإن لم يكن ذلك بشكل جيد، والسباح
+cohere_v2@629: sched buffer CPU -> 98.6 MB
+  ar 18227539  14.5s  1.42s  استقال هوهن وسيتم استبداله في مجلس الوزراء بعضو البرلمان إيد ديفي. من 
+cohere_v2@629: sched buffer CPU -> 106.1 MB
+  ar 18137127  15.6s  2.05s  تقع مدينة سنترا الرومانتيكية ذات الجمال الخلاب ناحية الشمال في مكان يس
+cohere_v2@629: sched buffer CPU -> 80.7 MB
+  ar 38511005  11.9s  1.15s  الطقس القاسي هو المصطلح العام لأي ظاهرة مناخية خطيرة قد تسبب ضررا أو ا
+cohere_v2@629: sched buffer CPU -> 78.3 MB
+  ar 45203785  11.5s  1.41s  تملأ الغابات الكثيفة منتزه بحيرات بليفيتش الوطني وتشكلها بالأساس أشجار
+cohere_v2@629: sched buffer CPU -> 84.9 MB
+  ar 11967256  12.5s  1.77s  لمدينة برشلونة لغتان رسميتان هما الكتالونية والإسبانية. يفضل حوالي نصف
+cohere_v2@629: sched buffer CPU -> 41.6 MB
+  ar 12896123   6.1s  0.87s  وبالرغم من ذلك، فإن منطقة شنغن تعمل إلى حد ما كدولة واحدة في هذا الشأن
+cohere_v2@629: sched buffer CPU -> 53.9 MB
+  ar 11777717   7.9s  0.86s  تصنع النباتات طعامها من الشمس من خلال التمثيل الضوئي كما يوفرون الظل.
+cohere_v2@629: sched buffer CPU -> 81.9 MB
+  ar 13556266  12.1s  1.30s  وأضاف أنه مع ذلك لا ينبغي أن يجبروا على تحمل التزامات تتجاوز مرحلة نمو
+cohere_v2@629: sched buffer CPU -> 107.8 MB
+  ar 93607078  15.9s  1.94s  كان يعمل أيضا في نقش الأوراق النقدية للعديد من البلدان، ومن الأمثلة ال
+cohere_v2@629: sched buffer CPU -> 64.6 MB
+  ar 88654394   9.5s  0.97s  إذا أردت أن تقترب من الأحداث فيجب عليك أن تدخل باكرا وذلك للحصول على م
+cohere_v2@629: sched buffer CPU -> 44.9 MB
+  ar 12983716   6.6s  0.79s  سرعان ما بادرت بريطانيا بمحاصرة ألمانيا بحريا بعد اندلاع المناوشات.
+cohere_v2@629: sched buffer CPU -> 76.7 MB
+  ar 89853736  11.3s  1.64s  النقد الليبرالي لمجهود إعادة الإعمار قد ركز على منح عقود إعادة الإعمار
+cohere_v2@629: sched buffer CPU -> 110.4 MB
+  ar 18057767  16.3s  3.01s  تتفاوت سياسات الإلغاء ولكن اعتبارا من أواخر آذار لم تعد معظم سياسات ال
+cohere_v2@629: sched buffer CPU -> 56.3 MB
+  ar 77487416   8.3s  1.17s  يشارك الجميع في المجتمع ويستخدمون أنظمة المواصلات، يشتكي الجميع من أنظ
+cohere_v2@629: sched buffer CPU -> 90.5 MB
+  ar 92671086  13.3s  2.76s  كان لدى الصين القديمة طريقة فريدة لعرض الفترات الزمنية المختلفة. كانت 
+cohere_v2@629: sched buffer CPU -> 67.7 MB
+  ar 15772381  10.0s  1.92s  تمكن العلماء من استنتاج أن المادة الداكنة تؤثر على المادة الداكنة الأخ
+cohere_v2@629: sched buffer CPU -> 75.9 MB
+  ar 14265345  11.2s  1.24s  بدأ كومو 53 عام حكمه في وقت مبكر هذا العام ووقع مشروع قانون الشهر الما
+cohere_v2@629: sched buffer CPU -> 74.6 MB
+  ar 29235487  11.0s  1.36s  إذا لم تكن معتادا على القيادة على الطرق الريفية، فكن حذرا، يوجد دائما 
+cohere_v2@629: sched buffer CPU -> 79.5 MB
+  ar 65586982  11.7s  1.34s  ولا شيء يمكن رؤيته غير السماء الصافية الجميلة فوق الجبال الكثيرة المحي
+cohere_v2@629: sched buffer CPU -> 36.0 MB
+  ar 78985186   5.3s  0.56s  انفجرت قنبلة واحدة خارج مكتب الحاكم العام.
+cohere_v2@629: sched buffer CPU -> 72.1 MB
+  ar 32878237  10.6s  1.32s  ونتيجة لذلك، يدخن الفنانون لفائف القنب على خشبة المسرح، ويشجع المسرح ن
+cohere_v2@629: sched buffer CPU -> 45.3 MB
+  ar 11364966   6.7s  0.92s  فكر في مسار التزلج على الجليد باعتباره مسارا مماثلا للمشي لمسافات طويل
+cohere_v2@629: sched buffer CPU -> 61.2 MB
+  ar 34551831   9.0s  1.52s  السباك هي بشكل أساسي خليط من اثنين أو أكثر من المعادن. لا تنس أن هناك 
+cohere_v2@629: sched buffer CPU -> 96.3 MB
+  ar 10035416  14.2s  2.41s  تغادر الحافلات المحطة الداخلية بين المناطق عبر النهر في خلال اليوم على
+cohere_v2@629: sched buffer CPU -> 52.3 MB
+  ar 16282306   7.7s  1.43s  خلق كل شيء في الكون من مادة، خلقت كل المواد من جزيئات صغيرة تسمى بالذر
+cohere_v2@629: sched buffer CPU -> 32.3 MB
+  ar 22355278   4.7s  0.61s  كما أثنى الزملاء المصارعون على لونا.
+cohere_v2@629: sched buffer CPU -> 56.3 MB
+  ar 18022802   8.3s  1.43s  كما أنه من بعد الثورة كانت المهن مفتوحة لجميع المتقدمين الذكور مما سمح
+[cohere-nano-q4/ar] WER=3.04% (light 3.57%, raw 14.53%) CER=0.65% RTF=0.133 RTFx=7.5 p50=1384ms
+cohere_v2@629: sched buffer CPU -> 86.0 MB
+cohere_v2@629: sched buffer CPU -> 86.0 MB
+  en 12741024  12.6s  1.30s  Unfortunately, studying traffic flow is difficult because driver behav
+cohere_v2@629: sched buffer CPU -> 58.0 MB
+  en 51063800   8.5s  1.63s  However, that is not true. Although there is something written on the 
+cohere_v2@629: sched buffer CPU -> 83.2 MB
+  en 11593450  12.2s  1.40s  The Sundarbans are the largest littoral mangrove belt in the world, st
+cohere_v2@629: sched buffer CPU -> 62.8 MB
+  en 82683563   9.2s  0.92s  Duvall, who was married to two adult children, did not leave a big imp
+cohere_v2@629: sched buffer CPU -> 85.2 MB
+  en 74893245  12.5s  1.78s  During the struggle for independence organized by the Mao movement, a 
+cohere_v2@629: sched buffer CPU -> 46.5 MB
+  en 10899527   6.8s  0.76s  He was subsequently relocated to Addenbrook's Hospital in Cambridge.
+cohere_v2@629: sched buffer CPU -> 40.4 MB
+  en 23726747   5.9s  0.72s  People may not anticipate that patience and understanding are also nec
+cohere_v2@629: sched buffer CPU -> 69.3 MB
+  en 10894616  10.2s  1.10s  A well-rounded athlete, the tiger can climb, though not well, swim, le
+cohere_v2@629: sched buffer CPU -> 61.6 MB
+  en 32084179   9.1s  1.16s  There are of course Christian theological explanations for this tradit
+cohere_v2@629: sched buffer CPU -> 46.9 MB
+  en 16336914   6.9s  0.80s  Goats seem to have been first domesticated roughly 10,000 years ago in
+cohere_v2@629: sched buffer CPU -> 140.8 MB
+  en 69236789  20.7s  2.35s  The word civilization comes from the Latin civilis, meaning civil, rel
+cohere_v2@629: sched buffer CPU -> 38.4 MB
+  en 68734478   5.6s  1.14s  The surface of the Moon is made of rocks and dust; the outer layer of 
+cohere_v2@629: sched buffer CPU -> 76.7 MB
+  en 10411016  11.3s  1.10s  The city is also the base to climb the Nairagongo volcano, along with 
+cohere_v2@629: sched buffer CPU -> 50.6 MB
+  en 13153302   7.4s  0.84s  Large areas further north are quite sparsely populated and some is nea
+cohere_v2@629: sched buffer CPU -> 49.0 MB
+  en 99995285   7.2s  0.93s  If you want to be close to the action, you're going to have to get in 
+cohere_v2@629: sched buffer CPU -> 71.5 MB
+  en 15510957  10.5s  1.24s  Most of the smaller islands are independent nations or associated with
+cohere_v2@629: sched buffer CPU -> 53.9 MB
+  en 30839291   7.9s  1.13s  Ottawa is Canada's charming bilingual capital and features an array of
+cohere_v2@629: sched buffer CPU -> 58.3 MB
+  en 66052724   8.6s  1.26s  Re-entry shock comes on sooner than culture shock, there's less of a h
+cohere_v2@629: sched buffer CPU -> 73.0 MB
+  en 39413516  10.7s  1.62s  Asus EPC, earlier launched worldwide for cost-saving functionality fac
+cohere_v2@629: sched buffer CPU -> 68.6 MB
+  en 13963903  10.1s  1.51s  NextGen is a system the FAA claims would allow aircraft to fly shorter
+cohere_v2@629: sched buffer CPU -> 49.8 MB
+  en 67019916   7.3s  0.91s  The correlation between brain pathology and behavior supports scientis
+cohere_v2@629: sched buffer CPU -> 33.1 MB
+  en 12820699   4.9s  0.67s  It has brought us the train, the car and many other transportation dev
+cohere_v2@629: sched buffer CPU -> 53.0 MB
+  en 60754168   7.8s  1.15s  Due to the underwater topology, the return flow is concentrated at a f
+cohere_v2@629: sched buffer CPU -> 58.3 MB
+  en 31119830   8.6s  1.11s  St. Petersburg cruises include time and Town. Cruise passengers are ex
+cohere_v2@629: sched buffer CPU -> 47.5 MB
+  en 63063223   7.0s  0.98s  One can only wonder what the keyboard will become when something newer
+cohere_v2@629: sched buffer CPU -> 45.3 MB
+  en 13458636   6.7s  1.22s  They have feet with scales and claws, they lay eggs and they walk on t
+cohere_v2@629: sched buffer CPU -> 53.9 MB
+  en 31604688   7.9s  1.14s  Last week, Meta announced that Apple had informed it of 34 additional 
+cohere_v2@629: sched buffer CPU -> 69.8 MB
+  en 13362021  10.3s  1.30s  Also after revolution occupants were open to all male applicants, allo
+cohere_v2@629: sched buffer CPU -> 46.1 MB
+  en 11531046   6.8s  1.32s  If you have watched the movie "National Treasure", you may think a tre
+cohere_v2@629: sched buffer CPU -> 100.8 MB
+  en 12728606  14.8s  1.63s  Similarly, by having a Shenzhen visa, you do not need to apply for vis
+[cohere-nano-q4/en] WER=4.73% (light 5.24%, raw 10.88%) CER=2.07% RTF=0.131 RTFx=7.7 p50=1146ms
+[cohere-nano-q4] wrote C:\Users\rn0x\Documents\Default Project\Speech-to-Text-ASR\results\cohere-nano-q4.json  peak_rss=580.9MB

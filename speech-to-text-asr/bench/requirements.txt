@@ -1,0 +1,24 @@
+# ASR Lab 2026 — Python dependencies (tested on Windows 11, Python 3.14, CPU only)
+# Install:  python -m pip install -r bench/requirements.txt
+
+numpy
+soundfile
+psutil
+soxr
+huggingface_hub
+num2words
+
+# Engines used by bench/run_one.py (see bench/specs.py "engine")
+transcribe-cpp
+faster-whisper
+tinyasr
+sherpa-onnx
+vosk
+kaldi-native-fbank
+onnxruntime
+cactus-compute
+julius
+
+# Used by the Sirocco adapter (transformers trust_remote_code)
+torch
+transformers

@@ -1,0 +1,134 @@
+ggml_vulkan: Found 2 Vulkan devices:
+ggml_vulkan: 0 = Intel(R) UHD Graphics (Intel Corporation) | uma: 1 | rebar: 1 | fp16: 1 | bf16: 0 | fp4: 0 | warp size: 32 | shared memory: 32768 | int dot: 1 | matrix cores: none
+ggml_vulkan: 1 = NVIDIA GeForce RTX 2050 (NVIDIA) | uma: 0 | rebar: 1 | fp16: 1 | bf16: 1 | fp4: 0 | warp size: 32 | shared memory: 49152 | int dot: 1 | matrix cores: NV_coopmat2
+load_backend: loaded Vulkan backend from C:\Users\rn0x\AppData\Roaming\Python\Python314\site-packages\transcribe_cpp_native\_native\ggml-vulkan.dll
+load_backend: loaded CPU backend from C:\Users\rn0x\AppData\Roaming\Python\Python314\site-packages\transcribe_cpp_native\_native\ggml-cpu-alderlake.dll
+qwen3_asr: using cpu backend (strict)
+qwen3_asr: weights memory-mapped: 1253.0 MiB in CPU_Mapped
+qwen3_asr: gate+up aliased for 28/28 blocks (378.0 MiB not duplicated)
+[qwen3-17-q4] loaded in 1.3s arch=qwen3_asr rss=409MB threads=4
+qwen3_asr@594: sched buffer CPU -> 309.1 MB
+qwen3_asr@594: sched buffer CPU -> 309.1 MB
+  ar 80630185  18.6s 13.94s  ومن بين أكثر الطرق شيوان التي تستخدم لتبين أهمية التنشئة الاجتماعية ال
+qwen3_asr@594: sched buffer CPU -> 308.9 MB
+  ar 14207593  15.3s 10.24s  تشمل الموضوعات الأخرى المدرجة على جدول الأعمال باي الحفاظ على الغابات 
+qwen3_asr@594: sched buffer CPU -> 212.4 MB
+  ar 10366294  10.9s  8.51s  بصفة رياضي شاملة يمكن لنا مر التصلق، وإن لم يكن ذلك بشكل جيد، والسباحة
+qwen3_asr@594: sched buffer CPU -> 289.6 MB
+  ar 18227539  14.5s 10.02s  استقاله هن وسيتم استبداله في مجلس الوزراء بعضو البرلمان إد ديفي. من ال
+qwen3_asr@594: sched buffer CPU -> 308.9 MB
+  ar 18137127  15.6s 10.37s  تقع مدينة سنترا الرومانسية ذات الجمال الخلاب ناحية الشمال في مكان يسهل
+qwen3_asr@594: sched buffer CPU -> 231.7 MB
+  ar 38511005  11.9s  7.32s  التقص القاسي هو المصطلح العام لأي ظاهرة مناخية خطيرة قد تسبب ضرراً أو 
+qwen3_asr@594: sched buffer CPU -> 231.7 MB
+  ar 45203785  11.5s  8.30s  تملأ الغابات الكثيفة منتجه بحيرات بلفتش الوطني، وتُشكلها بالأساس أشجار
+qwen3_asr@594: sched buffer CPU -> 251.0 MB
+  ar 11967256  12.5s  8.81s  لمدينة برشلونة لغتين رسميتين هما الكتالونية والأسبانية. يفضل حوالي نصف
+qwen3_asr@594: sched buffer CPU -> 135.2 MB
+  ar 12896123   6.1s  4.62s  وبالرغم من ذلك، فإن منطقة شينجين تعمل الحد ماك دولة واحدة في هذا الشأن
+qwen3_asr@594: sched buffer CPU -> 154.5 MB
+  ar 11777717   7.9s  5.06s  تصنع النباتات طعامها من الشمس من خلال التمثيل الضوئي، كما يوفرون الظل.
+qwen3_asr@594: sched buffer CPU -> 251.0 MB
+  ar 13556266  12.1s  7.30s  وأضاف أنه مع ذلك لا ينبغي أن يجبروا على تحمل التزامات تتجاوز مرحلة نمو
+qwen3_asr@594: sched buffer CPU -> 308.9 MB
+  ar 93607078  15.9s 10.19s  كان يعمل أيضاً في نقش الأوراق النقدية للعديد من البلدان. ومن الأمثلة ا
+qwen3_asr@594: sched buffer CPU -> 193.1 MB
+  ar 88654394   9.5s  7.30s  إذا أردت أن تقترب من الأحداث، فيجب عليك أن تدخل باكراً، وذلك للحصول عل
+qwen3_asr@594: sched buffer CPU -> 135.2 MB
+  ar 12983716   6.6s  4.64s  سرعان ما بدأت بريطانيا بمحاصرة الميني بحرياً بعد اندلع المناوشات.
+qwen3_asr@594: sched buffer CPU -> 231.7 MB
+  ar 89853736  11.3s  7.03s  النقض الليبرالي لمجهود إعادة الإعمار قد ركز على منح عقود إعادة الإعمار
+qwen3_asr@594: sched buffer CPU -> 309.0 MB
+  ar 18057767  16.3s 12.41s  تتفاوت سياسات الإلغاء، ولكن اعتباراً من أواخر أزور، لم تعود معظم سياسا
+qwen3_asr@594: sched buffer CPU -> 173.8 MB
+  ar 77487416   8.3s  4.32s  يشارك الجميع في المجتمع ويستخدمون أنظمة المواصلات. يشتكي الجميع من أنظ
+qwen3_asr@594: sched buffer CPU -> 270.3 MB
+  ar 92671086  13.3s  7.03s  كان لدى الصين القديمة طريقة فريدة لعرض الفترات الزمنية المختلفة. كانت 
+qwen3_asr@594: sched buffer CPU -> 193.1 MB
+  ar 15772381  10.0s  5.33s  تمكن العلماء من استنتاج أن المادة الداكنة تؤثر على المادة الداكنة الأخ
+qwen3_asr@594: sched buffer CPU -> 231.7 MB
+  ar 14265345  11.2s  6.40s  بدأ كومو ٥٥ عام حكمه في وقت مبكر هذا العام ووقع مشروع قانون الشهر الما
+qwen3_asr@594: sched buffer CPU -> 212.4 MB
+  ar 29235487  11.0s  5.88s  إذا لم تكن معتاداً على القيادة على الطرق الريفية، فكن حذراً. يوجد دائم
+qwen3_asr@594: sched buffer CPU -> 231.7 MB
+  ar 65586982  11.7s  6.16s  ولا شيء يمكن رؤيته غير السماء الصافية الجميلة فوق الجبال الكثيرة المحي
+qwen3_asr@594: sched buffer CPU -> 115.9 MB
+  ar 78985186   5.3s  3.03s  انفجرت قنبلة واحدة خارج مكتب الحاكم العام.
+qwen3_asr@594: sched buffer CPU -> 212.4 MB
+  ar 32878237  10.6s  7.36s  ونتيجة لذلك، يدخن الفنانون لفائف القمب على خشبة المسرح، ويشجع المسرح ن
+qwen3_asr@594: sched buffer CPU -> 135.2 MB
+  ar 11364966   6.7s  3.80s  فكر في مسار التزلج على الجليد باعتباره مسارا مماثل للمشي لمسافات طويلة
+qwen3_asr@594: sched buffer CPU -> 173.8 MB
+  ar 34551831   9.0s  5.90s  السبائك هي بشكل أساسي خليط من اثنين أو أكثر من المعادن. لا تنس أن هناك
+qwen3_asr@594: sched buffer CPU -> 289.6 MB
+  ar 10035416  14.2s  7.06s  تغادر حافلات المحطة الداخلية بين المناطق عبر النهر في خلال اليوم على ا
+qwen3_asr@594: sched buffer CPU -> 154.5 MB
+  ar 16282306   7.7s  4.32s  خلق كل شيء في الكون من مادة. خلقت كل المواد من جزيئات صغيرة تسمى بالذر
+qwen3_asr@594: sched buffer CPU -> 96.5 MB
+  ar 22355278   4.7s  2.43s  كما أثنى الزملاء المصارعون على لونا.
+qwen3_asr@594: sched buffer CPU -> 173.8 MB
+  ar 18022802   8.3s  4.83s  كما أنه من بعد السورة كانت المهنة مفتوحة لجميع المتقدمين الذكور، مما س
+[qwen3-17-q4/ar] WER=10.30% (light 10.88%, raw 19.66%) CER=2.55% RTF=0.639 RTFx=1.6 p50=7029ms
+qwen3_asr@594: sched buffer CPU -> 251.0 MB
+qwen3_asr@594: sched buffer CPU -> 251.0 MB
+  en 12741024  12.6s  4.59s  Unfortunately, studying traffic flow is difficult because driver behav
+qwen3_asr@594: sched buffer CPU -> 173.8 MB
+  en 51063800   8.5s  4.49s  However, that is not true. Although there is something written on the 
+qwen3_asr@594: sched buffer CPU -> 251.0 MB
+  en 11593450  12.2s  6.13s  The Sundarbans are the largest litoral mangrove belt in the world, str
+qwen3_asr@594: sched buffer CPU -> 193.1 MB
+  en 82683563   9.2s  4.61s  Devall, who was married to two adult children, did not leave a big imp
+qwen3_asr@594: sched buffer CPU -> 251.0 MB
+  en 74893245  12.5s  5.55s  During the struggle for independence, organized by the Mao movement, a
+qwen3_asr@594: sched buffer CPU -> 135.2 MB
+  en 10899527   6.8s  2.76s  He was subsequently relocated to Addenbrooks Hospital in Cambridge.
+qwen3_asr@594: sched buffer CPU -> 115.9 MB
+  en 23726747   5.9s  3.18s  People may not anticipate that patience and understanding are also nec
+qwen3_asr@594: sched buffer CPU -> 212.4 MB
+  en 10894616  10.2s  7.11s  A well-rounded athlete, the tiger can climb, though not well, swim, le
+qwen3_asr@594: sched buffer CPU -> 193.1 MB
+  en 32084179   9.1s  7.60s  There are, of course, Christian theological explanations for this trad
+qwen3_asr@594: sched buffer CPU -> 135.2 MB
+  en 16336914   6.9s  5.57s  Goats seem to have been first domesticated roughly 10,000 years ago in
+qwen3_asr@594: sched buffer CPU -> 309.2 MB
+  en 69236789  20.7s 14.27s  The word "civilization" comes from the Latin "civlis," meaning "civil,
+qwen3_asr@594: sched buffer CPU -> 115.9 MB
+  en 68734478   5.6s  4.15s  The surface of the moon is made of rocks and dust. The outer layer of 
+qwen3_asr@594: sched buffer CPU -> 231.7 MB
+  en 10411016  11.3s  7.73s  The city is also the base to climb the Nyiragongo volcano, along with 
+qwen3_asr@594: sched buffer CPU -> 154.5 MB
+  en 13153302   7.4s  6.11s  Large areas further north are quite sparsely populated, and some is ne
+qwen3_asr@594: sched buffer CPU -> 154.5 MB
+  en 99995285   7.2s  5.35s  If you want to be close to the action, you're going to have to get in 
+qwen3_asr@594: sched buffer CPU -> 212.4 MB
+  en 15510957  10.5s  4.89s  Most of the smaller islands are independent nations, or associated wit
+qwen3_asr@594: sched buffer CPU -> 154.5 MB
+  en 30839291   7.9s  4.68s  Orohuela is Canada's charming bilingual capital and features an array 
+qwen3_asr@594: sched buffer CPU -> 173.8 MB
+  en 66052724   8.6s  5.06s  Re-entry shock comes on sooner than culture shock. There's less of a h
+qwen3_asr@594: sched buffer CPU -> 212.4 MB
+  en 39413516  10.7s  5.98s  Asus EPC earlier launched worldwide for cost-saving functionality fact
+qwen3_asr@594: sched buffer CPU -> 212.4 MB
+  en 13963903  10.1s  5.78s  NextGen is a system the FAA claims would allow aircraft to fly shorter
+qwen3_asr@594: sched buffer CPU -> 154.5 MB
+  en 67019916   7.3s  4.52s  The correlation between brain pathology and behavior supports scientis
+qwen3_asr@594: sched buffer CPU -> 96.5 MB
+  en 12820699   4.9s  3.69s  It has brought us the train, the car, and many other transportation de
+qwen3_asr@594: sched buffer CPU -> 154.5 MB
+  en 60754168   7.8s  5.63s  Due to the underwater topology, the return flow is concentrated at a f
+qwen3_asr@594: sched buffer CPU -> 173.8 MB
+  en 31119830   8.6s  4.85s  St. Petersburg cruises include time in town. Cruise passengers are exe
+qwen3_asr@594: sched buffer CPU -> 135.2 MB
+  en 63063223   7.0s  3.36s  One can only wonder what the keyboard will become when something newer
+qwen3_asr@594: sched buffer CPU -> 135.2 MB
+  en 13458636   6.7s  4.10s  They have feet with scales and claws. They lay eggs and they walk on t
+qwen3_asr@594: sched buffer CPU -> 154.5 MB
+  en 31604688   7.9s  4.81s  Last week, media announced that Apple had informed it of 34 additional
+qwen3_asr@594: sched buffer CPU -> 212.4 MB
+  en 13362021  10.3s  5.23s  Also, after revolution, occupants were open to all male applicants, al
+qwen3_asr@594: sched buffer CPU -> 135.2 MB
+  en 11531046   6.8s  4.33s  If you have watched the movie National Treasure, you may think a treas
+qwen3_asr@594: sched buffer CPU -> 289.6 MB
+  en 12728606  14.8s  7.11s  Similarly, by having a Shenzhen visa, you do not need to apply for vis
+[qwen3-17-q4/en] WER=5.05% (light 5.56%, raw 12.83%) CER=2.23% RTF=0.591 RTFx=1.7 p50=4972ms
+[qwen3-17-q4] wrote C:\Users\rn0x\Documents\Default Project\Speech-to-Text-ASR\results\qwen3-17-q4.json  peak_rss=2051.0MB

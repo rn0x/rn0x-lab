@@ -1,0 +1,74 @@
+load_backend: loaded CPU backend from C:\Users\rn0x\Documents\Default Project\Text-to-Speech\tools\audio.cpp\ggml-cpu-alderlake.dll
+family=kokoro_tts
+task=tts
+mode=offline
+request_index=0
+request_id=_warmup_en
+[TIMING] request._warmup_en.wall_ms 2610.26
+audio_out=C:\Users\rn0x\Documents\Default Project\Text-to-Speech\results\raw\kokoro_82m\_warmup_en.wav
+metrics[_warmup_en].wall_ms=2610.26
+metrics[_warmup_en].memory.peak_rss_mb=640
+metrics[_warmup_en].memory.peak_footprint_mb=3891
+metrics[_warmup_en].memory.peak_footprint_source=windows_commit
+metrics[_warmup_en].audio_duration_ms=3825
+metrics[_warmup_en].rtf=0.682422
+metrics[_warmup_en].x_realtime=1.46537
+metrics[_warmup_en].audio_duration_source=output
+metrics[_warmup_en].sample_rate=24000
+metrics[_warmup_en].channels=1
+request_index=1
+request_id=en_core
+[TIMING] request.en_core.wall_ms 5318.54
+audio_out=C:\Users\rn0x\Documents\Default Project\Text-to-Speech\results\raw\kokoro_82m\en_core.wav
+metrics[en_core].wall_ms=5318.54
+metrics[en_core].memory.peak_rss_mb=1008
+metrics[en_core].memory.peak_footprint_mb=4252
+metrics[en_core].memory.peak_footprint_source=windows_commit
+metrics[en_core].audio_duration_ms=7625
+metrics[en_core].rtf=0.697514
+metrics[en_core].x_realtime=1.43366
+metrics[en_core].audio_duration_source=output
+metrics[en_core].sample_rate=24000
+metrics[en_core].channels=1
+request_index=2
+request_id=en_numbers
+[TIMING] request.en_numbers.wall_ms 8302.85
+audio_out=C:\Users\rn0x\Documents\Default Project\Text-to-Speech\results\raw\kokoro_82m\en_numbers.wav
+metrics[en_numbers].wall_ms=8302.85
+metrics[en_numbers].memory.peak_rss_mb=1361
+metrics[en_numbers].memory.peak_footprint_mb=4599
+metrics[en_numbers].memory.peak_footprint_source=windows_commit
+metrics[en_numbers].audio_duration_ms=10850
+metrics[en_numbers].rtf=0.76524
+metrics[en_numbers].x_realtime=1.30678
+metrics[en_numbers].audio_duration_source=output
+metrics[en_numbers].sample_rate=24000
+metrics[en_numbers].channels=1
+request_index=3
+request_id=en_long
+[TIMING] request.en_long.wall_ms 13284.6
+audio_out=C:\Users\rn0x\Documents\Default Project\Text-to-Speech\results\raw\kokoro_82m\en_long.wav
+metrics[en_long].wall_ms=13284.6
+metrics[en_long].memory.peak_rss_mb=1562
+metrics[en_long].memory.peak_footprint_mb=4799
+metrics[en_long].memory.peak_footprint_source=windows_commit
+metrics[en_long].audio_duration_ms=16550
+metrics[en_long].rtf=0.802696
+metrics[en_long].x_realtime=1.2458
+metrics[en_long].audio_duration_source=output
+metrics[en_long].sample_rate=24000
+metrics[en_long].channels=1
+request_index=4
+request_id=en_expressive
+[TIMING] request.en_expressive.wall_ms 5663.05
+audio_out=C:\Users\rn0x\Documents\Default Project\Text-to-Speech\results\raw\kokoro_82m\en_expressive.wav
+metrics[en_expressive].wall_ms=5663.05
+metrics[en_expressive].memory.peak_rss_mb=1562
+metrics[en_expressive].memory.peak_footprint_mb=4799
+metrics[en_expressive].memory.peak_footprint_source=windows_commit
+metrics[en_expressive].audio_duration_ms=6975
+metrics[en_expressive].rtf=0.811907
+metrics[en_expressive].x_realtime=1.23167
+metrics[en_expressive].audio_duration_source=output
+metrics[en_expressive].sample_rate=24000
+metrics[en_expressive].channels=1

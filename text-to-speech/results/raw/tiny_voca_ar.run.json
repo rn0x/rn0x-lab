@@ -1,0 +1,84 @@
+{
+  "model_id": "tiny_voca_ar",
+  "load_ms": 1721.94,
+  "warmup_ms": 877.07,
+  "voice": "a000 (single synthetic MSA voice)",
+  "tasks": {
+    "ar_msa": {
+      "wav": "results\\raw\\tiny_voca_ar\\ar_msa.wav",
+      "wall_ms": 9236.113,
+      "audio_duration_s": 11.1787,
+      "sample_rate": 24000,
+      "rtf": 0.8262,
+      "seed": null,
+      "diacritized": "الذَّكَاءُ الِاصْطِنَاعِيُّ يُغَيِّرُ طَرِيقَةَ عَمَلِ الشَّرِكَاتِ لَكِنَّ النَّجَاحَ الْحَقِيقِيَّ يَبْدَأُ مِنْ فَهْمِ الْإِنْسَانِ وَاحْتِيَاجَاتِهِ قَبْلَ كِتَابَةِ أَيِّ سَطْرٍ بَرْمَجِيٍّ"
+    },
+    "ar_tashkeel": {
+      "wav": "results\\raw\\tiny_voca_ar\\ar_tashkeel.wav",
+      "wall_ms": 3551.035,
+      "audio_duration_s": 5.4507,
+      "sample_rate": 24000,
+      "rtf": 0.6515,
+      "seed": null,
+      "diacritized": "الْعِلْمُ نُورٌ وَالْجَهْلُ ظَلَامٌ وَمَنْ جَدَّ وَجَدَّ وَمَنْ زَرَعَ حَصَدَ"
+    },
+    "ar_numbers": {
+      "wav": "results\\raw\\tiny_voca_ar\\ar_numbers.wav",
+      "wall_ms": 8619.598,
+      "audio_duration_s": 13.2587,
+      "sample_rate": 24000,
+      "rtf": 0.6501,
+      "seed": null,
+      "diacritized": "حَضَرَ ثَلَاثَةُ آلَافٍ وَخَمْسُمِائَةٍ زَائِرٌ يَوْمَ خَمْسَةَ عَشَرَ مَارِسٌ أَلْفَانِ وَسِتَّةٌ وَعِشْرُونَ وَبَلَغَتْ الْإِيرَادَاتُ مِائَةً وَخَمْسَةً وَعِشْرُونَ أَلْفٌ وَسَبْعُمِائَةٍ وَخَمْسُونَ رِيَالًا"
+    },
+    "ar_code_switch": {
+      "wav": "results\\raw\\tiny_voca_ar\\ar_code_switch.wav",
+      "wall_ms": 4655.597,
+      "audio_duration_s": 6.816,
+      "sample_rate": 24000,
+      "rtf": 0.683,
+      "seed": null,
+      "diacritized": "عِنْدِي السَّاعَةَ ثَلَاثَةٌ ثَلَاثُونَ مَعَ ال بِخُصُوصِ ال الْجَدِيدِ خَلَّيْنَا نَأْجُلُ ال لُيُومَ الْخَمِيسِ"
+    },
+    "ar_long": {
+      "wav": "results\\raw\\tiny_voca_ar\\ar_long.wav",
+      "wall_ms": 15741.702,
+      "audio_duration_s": 19.8853,
+      "sample_rate": 24000,
+      "rtf": 0.7916,
+      "seed": null,
+      "diacritized": "فِي صَبَاحِ هَادِئٍ خَرَجَ الْبَاحِثُ مِنْ مُخْتَبَرِهِ الصَّغِيرِ حَامِلًا دَفْتَرًا مَلِيئًا بِالْمُلَاحَظَاتِ كَانَ يَعْلَمُ أَنَّ الطَّرِيقَ إلَى حَلِّ الْمُشْكِلَةِ طَوِيلٌ لَكِنَّهُ كَانَ وَاثِقًا أَنَّ الصَّبْرَ وَالتَّجْرِبَةَ سَيَقُودَانِهِ إِلَى الْإِجَابَةِ الصَّحِيحَةِ فَبَدَأَ يَوْمَهُ بِابْتِسَامَةٍ وَأَمَلٍ جَدِيدٍ"
+    }
+  },
+  "runner": "worker",
+  "total_wall_s": 45.091,
+  "peak_rss_mb": 347.8,
+  "meta": {
+    "name": "tiny-voca-arabic",
+    "name_ar": "تايني فوكا — العربية",
+    "vendor": "oddadmix",
+    "params": "4.5M",
+    "languages": [
+      "ar"
+    ],
+    "voice": "a000 (صوت فصحى واحد)",
+    "voice_id": "a000",
+    "license": "Apache 2.0",
+    "commercial": true,
+    "cloning": "لا",
+    "runtime": "ONNX Runtime · 21MB · CATT diacritizer · CPU",
+    "url": "https://huggingface.co/oddadmix/tiny-voca-arabic",
+    "source_note": "النموذج 21MB، لكن معه مشكّل CATT (~86MB) الذي يضيف زمنًا على CPU.",
+    "tone": "#d5a6ff",
+    "released": "نوفمبر 2026",
+    "tasks": [
+      "ar_msa",
+      "ar_tashkeel",
+      "ar_numbers",
+      "ar_code_switch",
+      "ar_long"
+    ]
+  },
+  "error": null,
+  "elapsed_s": 45.1
+}

@@ -1,0 +1,38 @@
+Skipping import of cpp extensions due to incompatible torch version 2.11.0+cpu for torchao version 0.14.0         Please see GitHub issue #2919 for more info
+W1230 08:50:35.980000 17608 Lib\site-packages\torch\distributed\elastic\multiprocessing\redirects.py:29] NOTE: Redirects are currently not supported in Windows or MacOs.
+
+Loading weights:   0%|          | 0/773 [00:00<?, ?it/s]
+Loading weights:   8%|▊         | 60/773 [00:00<00:01, 556.86it/s]
+Loading weights:  15%|█▌        | 116/773 [00:00<00:02, 293.16it/s]
+Loading weights:  20%|█▉        | 152/773 [00:00<00:02, 262.23it/s]
+Loading weights:  24%|██▍       | 187/773 [00:00<00:02, 273.21it/s]
+Loading weights:  28%|██▊       | 217/773 [00:00<00:02, 247.48it/s]
+Loading weights:  32%|███▏      | 244/773 [00:00<00:02, 222.54it/s]
+Loading weights:  36%|███▌      | 275/773 [00:01<00:02, 243.08it/s]
+Loading weights:  39%|███▉      | 301/773 [00:01<00:02, 190.84it/s]
+Loading weights:  45%|████▌     | 348/773 [00:01<00:01, 238.31it/s]
+Loading weights:  49%|████▉     | 382/773 [00:01<00:01, 242.73it/s]
+Loading weights:  53%|█████▎    | 409/773 [00:01<00:01, 206.13it/s]
+Loading weights:  58%|█████▊    | 446/773 [00:01<00:01, 222.51it/s]
+Loading weights:  61%|██████▏   | 474/773 [00:02<00:01, 211.42it/s]
+Loading weights:  64%|██████▍   | 497/773 [00:02<00:01, 193.96it/s]
+Loading weights:  70%|███████   | 542/773 [00:02<00:00, 240.02it/s]
+Loading weights:  73%|███████▎  | 568/773 [00:02<00:01, 197.64it/s]
+Loading weights:  78%|███████▊  | 606/773 [00:02<00:00, 226.81it/s]
+Loading weights:  83%|████████▎ | 639/773 [00:02<00:00, 233.73it/s]
+Loading weights:  86%|████████▌ | 664/773 [00:02<00:00, 210.73it/s]
+Loading weights:  89%|████████▉ | 687/773 [00:02<00:00, 214.27it/s]
+Loading weights:  95%|█████████▍| 732/773 [00:03<00:00, 244.93it/s]
+Loading weights: 100%|██████████| 773/773 [00:03<00:00, 245.32it/s]
+C:\Users\rn0x\Documents\Default Project\Text-to-Speech\.venv-audar\Lib\site-packages\torch\nn\utils\weight_norm.py:144: FutureWarning: `torch.nn.utils.weight_norm` is deprecated in favor of `torch.nn.utils.parametrizations.weight_norm`.
+  WeightNorm.apply(module, name, dim)
+llama_context: n_ctx_seq (4096) < n_ctx_train (32768) -- the full capacity of the model will not be utilized
+ar_msa: 23.83s for 13.56s audio (678 codes)
+ar_tashkeel: 12.96s for 7.12s audio (356 codes)
+ar_numbers: 72.58s for 40.00s audio (2000 codes)
+ar_code_switch: 23.90s for 14.10s audio (705 codes)
+ar_long: 47.18s for 26.56s audio (1328 codes)
+en_core: 15.50s for 9.08s audio (454 codes)
+en_numbers: 26.69s for 15.50s audio (775 codes)
+en_long: 36.86s for 21.30s audio (1065 codes)
+en_expressive: 17.11s for 10.18s audio (509 codes)

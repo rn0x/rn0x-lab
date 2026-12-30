@@ -1,0 +1,10 @@
+* text=auto eol=lf
+*.wav binary
+*.mp3 binary
+*.png binary
+*.jpg binary
+*.woff2 binary
+*.zip binary
+*.gguf binary
+*.onnx binary
+*.safetensors binary

@@ -1,0 +1,71 @@
+ggml_vulkan: Found 2 Vulkan devices:
+ggml_vulkan: 0 = Intel(R) UHD Graphics (Intel Corporation) | uma: 1 | rebar: 1 | fp16: 1 | bf16: 0 | fp4: 0 | warp size: 32 | shared memory: 32768 | int dot: 1 | matrix cores: none
+ggml_vulkan: 1 = NVIDIA GeForce RTX 2050 (NVIDIA) | uma: 0 | rebar: 1 | fp16: 1 | bf16: 1 | fp4: 0 | warp size: 32 | shared memory: 49152 | int dot: 1 | matrix cores: NV_coopmat2
+load_backend: loaded Vulkan backend from C:\Users\rn0x\AppData\Roaming\Python\Python314\site-packages\transcribe_cpp_native\_native\ggml-vulkan.dll
+load_backend: loaded CPU backend from C:\Users\rn0x\AppData\Roaming\Python\Python314\site-packages\transcribe_cpp_native\_native\ggml-cpu-alderlake.dll
+whisper: using cpu backend (strict)
+whisper: weights memory-mapped: 255.4 MiB in CPU_Mapped
+[whisper-small-ar-q8] loaded in 0.4s arch=whisper rss=121MB threads=4
+whisper@642: sched buffer CPU -> 32.3 MB
+whisper@642: sched buffer CPU -> 32.3 MB
+  ar 80630185  18.6s  5.55s  ومن بين أكثر الطرق الشيوعنة التي تستخدم لتوضيح أهمية التنشأة الاجتماعي
+whisper@642: sched buffer CPU -> 32.3 MB
+  ar 14207593  15.3s  4.24s  تشمل الموضوعات الأخرى المدرقة على جدوى الأعمال بالي الحفاظ على الغعبات
+whisper@642: sched buffer CPU -> 32.3 MB
+  ar 10366294  10.9s  4.24s  بسفة رياضيا شاملا يمكن للنمر التخلق، وإن لم يكن ذلك بشكل جيد، والسباحة
+whisper@642: sched buffer CPU -> 32.3 MB
+  ar 18227539  14.5s  4.34s  استقال هون وسيتم استبداله في مجلس الوزراء بعدو البرلمان إيد دافي، من ا
+whisper@642: sched buffer CPU -> 32.3 MB
+  ar 18137127  15.6s  4.45s  تقرى مدينة سنترى الرومانتيكية الذات الجمال الخلى بناحية الشمال في مكان
+whisper@642: sched buffer CPU -> 32.3 MB
+  ar 38511005  11.9s  3.79s  التقص القاسي هو المستطاح العام لأي ظاهرة مناخية خطيرة، قد تسبب ضررا أو
+whisper@642: sched buffer CPU -> 32.3 MB
+  ar 45203785  11.5s  3.97s  تم لئي الغابات الكسيفة منتزة بحيرود بليفيتش الوطني وتشكلها بالأساس أجج
+whisper@642: sched buffer CPU -> 32.3 MB
+  ar 11967256  12.5s  4.07s  لمدينة برشلونة لغتين رسميتين هم كاتالونية والإسبانية، يفضل حوالي نص ال
+whisper@642: sched buffer CPU -> 32.3 MB
+  ar 12896123   6.1s  3.47s  وبالرغم من ذلك، في إن المنطقة شنقن، تعامل نحد المياكة دولة واحدة في هذ
+whisper@642: sched buffer CPU -> 32.3 MB
+  ar 11777717   7.9s  3.95s  تصنع النباتات طعامها من الشمس من خلال التمثيل الضوء كما يوفرون الظل.
+whisper@642: sched buffer CPU -> 32.3 MB
+  ar 13556266  12.1s  4.64s  وأضافة أنه مع ذلك لا ينبغي أن يجبروا على تحمل إلتزامات تتجاوز مرحلة نم
+whisper@642: sched buffer CPU -> 32.3 MB
+  ar 93607078  15.9s  5.01s  كان يعمل أيضا في نقش الأوراق النقدية للعديد من البلدان، ومن الأمثلة ال
+whisper@642: sched buffer CPU -> 32.3 MB
+  ar 88654394   9.5s  4.26s  إذا أردت إن تقترب من الأحداث، فيجب عليك إن تدخل باكرا، وذلك للحصول على
+whisper@642: sched buffer CPU -> 32.3 MB
+  ar 12983716   6.6s  4.26s  سرع المبادرة بريطانيا بمحاصرة ألمانيا بحريا بعد أندلاع المناوشات.
+whisper@642: sched buffer CPU -> 32.3 MB
+  ar 89853736  11.3s 10.14s  النقد اللبرالي لمجهود إعادة الإعمار، قد ركز على منح عقود إعادة الإعمار
+whisper@642: sched buffer CPU -> 32.3 MB
+  ar 18057767  16.3s  6.37s  تتفاوت سياسات الإلغاء ولكن اعتبارا من أواخر أوزور لم تعد معظم سياسات ا
+whisper@642: sched buffer CPU -> 32.3 MB
+  ar 77487416   8.3s  5.54s  يشارك الجميع في المجتمع ويستخدمونا أنظمة المواصلات، يشتكي الجميع من أن
+whisper@642: sched buffer CPU -> 32.3 MB
+  ar 92671086  13.3s  6.17s  كان لاد الصين القديمة طريقة فريدة لعرض الفترات الزمنية المختلفة، كانت 
+whisper@642: sched buffer CPU -> 32.3 MB
+  ar 15772381  10.0s  9.49s  تمكن العلماء من إستنتاج أن المدى التاكينة تؤثر على المدى التاكينة الأخ
+whisper@642: sched buffer CPU -> 32.3 MB
+  ar 14265345  11.2s  5.25s  بدأ كومه ٥٣ عام حكمه في وقت مبكر هذا العام، ووقعه مشروع قانون الشهر ال
+whisper@642: sched buffer CPU -> 32.3 MB
+  ar 29235487  11.0s  6.09s  إذا لم تكن معتدن على القيادة على الطرق الريفية، فكن حذرا يوجد دائما من
+whisper@642: sched buffer CPU -> 32.3 MB
+  ar 65586982  11.7s  6.24s  ولا شاية يمكن رؤيته غير السماء الصفية الجميلة فوق الجبال الكثيرة المحي
+whisper@642: sched buffer CPU -> 32.3 MB
+  ar 78985186   5.3s  6.06s  إن فجرت قوم بلا واحدة خارجة مكتب الحاكم العام.
+whisper@642: sched buffer CPU -> 32.3 MB
+  ar 32878237  10.6s  5.24s  ونتيجة لذلك، يدخن الفنان ولا فائف القنبة على خشبة المصرح، ويشجع المصرح
+whisper@642: sched buffer CPU -> 32.3 MB
+  ar 11364966   6.7s  3.79s  كيف مسارة تزلق على الجليد بعتباره مسارا مماثل المشهي لمسافات طويلة.
+whisper@642: sched buffer CPU -> 32.3 MB
+  ar 34551831   9.0s  3.86s  السباعك هي بشكل أسي خليط من إثنين أو أكثر منهم ما عادن، لا تنس إن هناك
+whisper@642: sched buffer CPU -> 32.3 MB
+  ar 10035416  14.2s  4.09s  تغادر الحافلات المحطة دي خلايا بين المناطق عبر النهر في خلال اليوم على
+whisper@642: sched buffer CPU -> 32.3 MB
+  ar 16282306   7.7s  4.02s  خلقة كل شيء في الكون من مادة، خلقة كل المواد من جزايات صغيرات وسمى بال
+whisper@642: sched buffer CPU -> 32.3 MB
+  ar 22355278   4.7s  3.47s  كماء أثناء الزملاء المصارعون على لونة.
+whisper@642: sched buffer CPU -> 32.3 MB
+  ar 18022802   8.3s  3.62s  كم أنه من بعد الثورة كانت المهن مفتوحة لجميع المتقدمين الزكور، مما سمح
+[whisper-small-ar-q8/ar] WER=22.97% (light 23.81%, raw 34.70%) CER=6.22% RTF=0.456 RTFx=2.2 p50=4302ms
+[whisper-small-ar-q8] wrote C:\Users\rn0x\Documents\Default Project\Speech-to-Text-ASR\results\whisper-small-ar-q8.json  peak_rss=512.9MB

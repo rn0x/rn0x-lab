@@ -1,0 +1,132 @@
+{
+  "model_id": "supertonic_3",
+  "runner": "audiocpp",
+  "load_ms": 1762.95,
+  "total_wall_s": 34.823,
+  "peak_rss_mb": 286.0,
+  "warmups": [
+    {
+      "wav": "results\\raw\\supertonic_3\\_warmup_ar.wav",
+      "wall_ms": 1261.47,
+      "audio_duration_s": 4.7601,
+      "sample_rate": 44100,
+      "rtf": 0.265,
+      "seed": 42
+    },
+    {
+      "wav": "results\\raw\\supertonic_3\\_warmup_en.wav",
+      "wall_ms": 1066.9,
+      "audio_duration_s": 3.6395,
+      "sample_rate": 44100,
+      "rtf": 0.2931,
+      "seed": 42
+    }
+  ],
+  "tasks": {
+    "ar_msa": {
+      "wav": "results\\raw\\supertonic_3\\ar_msa.wav",
+      "wall_ms": 3816.86,
+      "audio_duration_s": 12.2116,
+      "sample_rate": 44100,
+      "rtf": 0.3126,
+      "seed": 42
+    },
+    "ar_tashkeel": {
+      "wav": "results\\raw\\supertonic_3\\ar_tashkeel.wav",
+      "wall_ms": 1858.13,
+      "audio_duration_s": 6.2777,
+      "sample_rate": 44100,
+      "rtf": 0.296,
+      "seed": 42
+    },
+    "ar_numbers": {
+      "wav": "results\\raw\\supertonic_3\\ar_numbers.wav",
+      "wall_ms": 2950.64,
+      "audio_duration_s": 9.796,
+      "sample_rate": 44100,
+      "rtf": 0.3012,
+      "seed": 42
+    },
+    "ar_code_switch": {
+      "wav": "results\\raw\\supertonic_3\\ar_code_switch.wav",
+      "wall_ms": 2776.5,
+      "audio_duration_s": 9.8089,
+      "sample_rate": 44100,
+      "rtf": 0.2831,
+      "seed": 42
+    },
+    "ar_long": {
+      "wav": "results\\raw\\supertonic_3\\ar_long.wav",
+      "wall_ms": 6328.91,
+      "audio_duration_s": 20.8952,
+      "sample_rate": 44100,
+      "rtf": 0.3029,
+      "seed": 42
+    },
+    "en_core": {
+      "wav": "results\\raw\\supertonic_3\\en_core.wav",
+      "wall_ms": 2570.02,
+      "audio_duration_s": 7.7948,
+      "sample_rate": 44100,
+      "rtf": 0.3297,
+      "seed": 42
+    },
+    "en_numbers": {
+      "wav": "results\\raw\\supertonic_3\\en_numbers.wav",
+      "wall_ms": 3113.22,
+      "audio_duration_s": 10.5194,
+      "sample_rate": 44100,
+      "rtf": 0.2959,
+      "seed": 42
+    },
+    "en_long": {
+      "wav": "results\\raw\\supertonic_3\\en_long.wav",
+      "wall_ms": 5073.91,
+      "audio_duration_s": 16.5252,
+      "sample_rate": 44100,
+      "rtf": 0.307,
+      "seed": 42
+    },
+    "en_expressive": {
+      "wav": "results\\raw\\supertonic_3\\en_expressive.wav",
+      "wall_ms": 2243.14,
+      "audio_duration_s": 7.788,
+      "sample_rate": 44100,
+      "rtf": 0.288,
+      "seed": 42
+    }
+  },
+  "meta": {
+    "name": "Supertonic 3",
+    "name_ar": "سوبرتونيك 3",
+    "vendor": "Supertone (مؤرشف)",
+    "params": "99M",
+    "languages": [
+      "ar",
+      "en"
+    ],
+    "voice": "M2 (ذكر عميق ≈88Hz)",
+    "voice_id": "M2",
+    "license": "OpenRAIL-M",
+    "commercial": true,
+    "cloning": "لا يوجد استنساخ محلي رسمي",
+    "runtime": "audio.cpp 0.9.10 · GGUF Q8_0 · CPU",
+    "url": "https://huggingface.co/supertone-oss-archive/supertonic-3",
+    "source_note": "المستودع مؤرشف (أغسطس 2026) لكن الأوزان تعمل؛ اخترنا M2 بعد قياس F0 للأصوات M1–M5.",
+    "tone": "#67d6c2",
+    "released": "أبريل 2026",
+    "tasks": [
+      "ar_msa",
+      "ar_tashkeel",
+      "ar_numbers",
+      "ar_code_switch",
+      "ar_long",
+      "en_core",
+      "en_numbers",
+      "en_long",
+      "en_expressive"
+    ]
+  },
+  "error": null,
+  "elapsed_s": 34.83
+}

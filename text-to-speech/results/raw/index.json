@@ -1,0 +1,746 @@
+{
+  "phonon_ar_40m": {
+    "model_id": "phonon_ar_40m",
+    "runner": "audiocpp",
+    "load_ms": 621.75,
+    "total_wall_s": 19.776,
+    "peak_rss_mb": 527.3,
+    "warmups": [
+      {
+        "wav": "results\\raw\\phonon_ar_40m\\_warmup_ar.wav",
+        "wall_ms": 1076.62,
+        "audio_duration_s": 2.8,
+        "sample_rate": 24000,
+        "rtf": 0.3845,
+        "seed": 42
+      }
+    ],
+    "tasks": {
+      "ar_msa": {
+        "wav": "results\\raw\\phonon_ar_40m\\ar_msa.wav",
+        "wall_ms": 4166.93,
+        "audio_duration_s": 8.8,
+        "sample_rate": 24000,
+        "rtf": 0.4735,
+        "seed": 42
+      },
+      "ar_tashkeel": {
+        "wav": "results\\raw\\phonon_ar_40m\\ar_tashkeel.wav",
+        "wall_ms": 2423.61,
+        "audio_duration_s": 4.8,
+        "sample_rate": 24000,
+        "rtf": 0.5049,
+        "seed": 42
+      },
+      "ar_numbers": {
+        "wav": "results\\raw\\phonon_ar_40m\\ar_numbers.wav",
+        "wall_ms": 3732.19,
+        "audio_duration_s": 9.12,
+        "sample_rate": 24000,
+        "rtf": 0.4092,
+        "seed": 42
+      },
+      "ar_code_switch": {
+        "wav": "results\\raw\\phonon_ar_40m\\ar_code_switch.wav",
+        "wall_ms": 2271.49,
+        "audio_duration_s": 6.96,
+        "sample_rate": 24000,
+        "rtf": 0.3264,
+        "seed": 42
+      },
+      "ar_long": {
+        "wav": "results\\raw\\phonon_ar_40m\\ar_long.wav",
+        "wall_ms": 5483.04,
+        "audio_duration_s": 16.48,
+        "sample_rate": 24000,
+        "rtf": 0.3327,
+        "seed": 42
+      }
+    },
+    "meta": {
+      "name": "Phonon 40M Arabic",
+      "name_ar": "فونون 40M — العربية",
+      "vendor": "Gradium",
+      "params": "≈40M",
+      "languages": [
+        "ar"
+      ],
+      "voice": "Bilal",
+      "voice_id": "bilal",
+      "license": "CC BY-NC 4.0",
+      "commercial": false,
+      "cloning": "عبر Gradium Studio (خارجي)",
+      "runtime": "audio.cpp 0.9.10 · GGUF Q8_0 · CPU",
+      "url": "https://huggingface.co/gradium/phonon-40m-ar",
+      "source_note": "اختُبر عبر تحويل GGUF الرسمي من audio.cpp (الوزن الأصلي على HF يحتاج قبول بوابة).",
+      "tone": "#f0b35b",
+      "released": "ديسمبر 2026",
+      "tasks": [
+        "ar_msa",
+        "ar_tashkeel",
+        "ar_numbers",
+        "ar_code_switch",
+        "ar_long"
+      ]
+    },
+    "error": null,
+    "elapsed_s": 19.78
+  },
+  "phonon_en_31m": {
+    "model_id": "phonon_en_31m",
+    "runner": "audiocpp",
+    "load_ms": 567.28,
+    "total_wall_s": 17.356,
+    "peak_rss_mb": 464.3,
+    "warmups": [
+      {
+        "wav": "results\\raw\\phonon_en_31m\\_warmup_en.wav",
+        "wall_ms": 1390.29,
+        "audio_duration_s": 3.28,
+        "sample_rate": 24000,
+        "rtf": 0.4239,
+        "seed": 42
+      }
+    ],
+    "tasks": {
+      "en_core": {
+        "wav": "results\\raw\\phonon_en_31m\\en_core.wav",
+        "wall_ms": 2861.39,
+        "audio_duration_s": 7.44,
+        "sample_rate": 24000,
+        "rtf": 0.3846,
+        "seed": 42
+      },
+      "en_numbers": {
+        "wav": "results\\raw\\phonon_en_31m\\en_numbers.wav",
+        "wall_ms": 4153.15,
+        "audio_duration_s": 10.32,
+        "sample_rate": 24000,
+        "rtf": 0.4024,
+        "seed": 42
+      },
+      "en_long": {
+        "wav": "results\\raw\\phonon_en_31m\\en_long.wav",
+        "wall_ms": 5222.25,
+        "audio_duration_s": 17.12,
+        "sample_rate": 24000,
+        "rtf": 0.305,
+        "seed": 42
+      },
+      "en_expressive": {
+        "wav": "results\\raw\\phonon_en_31m\\en_expressive.wav",
+        "wall_ms": 3161.59,
+        "audio_duration_s": 7.44,
+        "sample_rate": 24000,
+        "rtf": 0.4249,
+        "seed": 42
+      }
+    },
+    "meta": {
+      "name": "Phonon 31M English",
+      "name_ar": "فونون 31M — الإنجليزية",
+      "vendor": "Gradium",
+      "params": "≈31M",
+      "languages": [
+        "en"
+      ],
+      "voice": "Preston",
+      "voice_id": "preston",
+      "license": "Apache 2.0",
+      "commercial": true,
+      "cloning": "لا (أصوات جاهزة + Voice Builder سابقًا)",
+      "runtime": "audio.cpp 0.9.10 · GGUF Q8_0 · CPU",
+      "url": "https://huggingface.co/gradium/phonon-31m-en",
+      "source_note": "الوزن الأصلي مفتوح (Apache 2.0) ويُحمّل دون بوابة.",
+      "tone": "#f0b35b",
+      "released": "أكتوبر 2026",
+      "tasks": [
+        "en_core",
+        "en_numbers",
+        "en_long",
+        "en_expressive"
+      ]
+    },
+    "error": null,
+    "elapsed_s": 17.36
+  },
+  "phonon_en_40m": {
+    "model_id": "phonon_en_40m",
+    "runner": "audiocpp",
+    "load_ms": 750.72,
+    "total_wall_s": 19.795,
+    "peak_rss_mb": 515.0,
+    "warmups": [
+      {
+        "wav": "results\\raw\\phonon_en_40m\\_warmup_en.wav",
+        "wall_ms": 1314.28,
+        "audio_duration_s": 3.28,
+        "sample_rate": 24000,
+        "rtf": 0.4007,
+        "seed": 42
+      }
+    ],
+    "tasks": {
+      "en_core": {
+        "wav": "results\\raw\\phonon_en_40m\\en_core.wav",
+        "wall_ms": 3062.99,
+        "audio_duration_s": 7.44,
+        "sample_rate": 24000,
+        "rtf": 0.4117,
+        "seed": 42
+      },
+      "en_numbers": {
+        "wav": "results\\raw\\phonon_en_40m\\en_numbers.wav",
+        "wall_ms": 4769.43,
+        "audio_duration_s": 10.16,
+        "sample_rate": 24000,
+        "rtf": 0.4694,
+        "seed": 42
+      },
+      "en_long": {
+        "wav": "results\\raw\\phonon_en_40m\\en_long.wav",
+        "wall_ms": 7031.1,
+        "audio_duration_s": 17.04,
+        "sample_rate": 24000,
+        "rtf": 0.4126,
+        "seed": 42
+      },
+      "en_expressive": {
+        "wav": "results\\raw\\phonon_en_40m\\en_expressive.wav",
+        "wall_ms": 2866.43,
+        "audio_duration_s": 7.84,
+        "sample_rate": 24000,
+        "rtf": 0.3656,
+        "seed": 42
+      }
+    },
+    "meta": {
+      "name": "Phonon 40M English",
+      "name_ar": "فونون 40M — الإنجليزية",
+      "vendor": "Gradium",
+      "params": "≈40M",
+      "languages": [
+        "en"
+      ],
+      "voice": "Preston",
+      "voice_id": "preston",
+      "license": "CC BY-NC 4.0",
+      "commercial": false,
+      "cloning": "عبر Gradium Studio (خارجي)",
+      "runtime": "audio.cpp 0.9.10 · GGUF Q8_0 · CPU",
+      "url": "https://huggingface.co/gradium/phonon-40m-en",
+      "source_note": "اختُبر عبر تحويل GGUF الرسمي من audio.cpp.",
+      "tone": "#f0b35b",
+      "released": "أكتوبر 2026",
+      "tasks": [
+        "en_core",
+        "en_numbers",
+        "en_long",
+        "en_expressive"
+      ]
+    },
+    "error": null,
+    "elapsed_s": 19.8
+  },
+  "supertonic_3": {
+    "model_id": "supertonic_3",
+    "runner": "audiocpp",
+    "load_ms": 1762.95,
+    "total_wall_s": 34.823,
+    "peak_rss_mb": 286.0,
+    "warmups": [
+      {
+        "wav": "results\\raw\\supertonic_3\\_warmup_ar.wav",
+        "wall_ms": 1261.47,
+        "audio_duration_s": 4.7601,
+        "sample_rate": 44100,
+        "rtf": 0.265,
+        "seed": 42
+      },
+      {
+        "wav": "results\\raw\\supertonic_3\\_warmup_en.wav",
+        "wall_ms": 1066.9,
+        "audio_duration_s": 3.6395,
+        "sample_rate": 44100,
+        "rtf": 0.2931,
+        "seed": 42
+      }
+    ],
+    "tasks": {
+      "ar_msa": {
+        "wav": "results\\raw\\supertonic_3\\ar_msa.wav",
+        "wall_ms": 3816.86,
+        "audio_duration_s": 12.2116,
+        "sample_rate": 44100,
+        "rtf": 0.3126,
+        "seed": 42
+      },
+      "ar_tashkeel": {
+        "wav": "results\\raw\\supertonic_3\\ar_tashkeel.wav",
+        "wall_ms": 1858.13,
+        "audio_duration_s": 6.2777,
+        "sample_rate": 44100,
+        "rtf": 0.296,
+        "seed": 42
+      },
+      "ar_numbers": {
+        "wav": "results\\raw\\supertonic_3\\ar_numbers.wav",
+        "wall_ms": 2950.64,
+        "audio_duration_s": 9.796,
+        "sample_rate": 44100,
+        "rtf": 0.3012,
+        "seed": 42
+      },
+      "ar_code_switch": {
+        "wav": "results\\raw\\supertonic_3\\ar_code_switch.wav",
+        "wall_ms": 2776.5,
+        "audio_duration_s": 9.8089,
+        "sample_rate": 44100,
+        "rtf": 0.2831,
+        "seed": 42
+      },
+      "ar_long": {
+        "wav": "results\\raw\\supertonic_3\\ar_long.wav",
+        "wall_ms": 6328.91,
+        "audio_duration_s": 20.8952,
+        "sample_rate": 44100,
+        "rtf": 0.3029,
+        "seed": 42
+      },
+      "en_core": {
+        "wav": "results\\raw\\supertonic_3\\en_core.wav",
+        "wall_ms": 2570.02,
+        "audio_duration_s": 7.7948,
+        "sample_rate": 44100,
+        "rtf": 0.3297,
+        "seed": 42
+      },
+      "en_numbers": {
+        "wav": "results\\raw\\supertonic_3\\en_numbers.wav",
+        "wall_ms": 3113.22,
+        "audio_duration_s": 10.5194,
+        "sample_rate": 44100,
+        "rtf": 0.2959,
+        "seed": 42
+      },
+      "en_long": {
+        "wav": "results\\raw\\supertonic_3\\en_long.wav",
+        "wall_ms": 5073.91,
+        "audio_duration_s": 16.5252,
+        "sample_rate": 44100,
+        "rtf": 0.307,
+        "seed": 42
+      },
+      "en_expressive": {
+        "wav": "results\\raw\\supertonic_3\\en_expressive.wav",
+        "wall_ms": 2243.14,
+        "audio_duration_s": 7.788,
+        "sample_rate": 44100,
+        "rtf": 0.288,
+        "seed": 42
+      }
+    },
+    "meta": {
+      "name": "Supertonic 3",
+      "name_ar": "سوبرتونيك 3",
+      "vendor": "Supertone (مؤرشف)",
+      "params": "99M",
+      "languages": [
+        "ar",
+        "en"
+      ],
+      "voice": "M2 (ذكر عميق ≈88Hz)",
+      "voice_id": "M2",
+      "license": "OpenRAIL-M",
+      "commercial": true,
+      "cloning": "لا يوجد استنساخ محلي رسمي",
+      "runtime": "audio.cpp 0.9.10 · GGUF Q8_0 · CPU",
+      "url": "https://huggingface.co/supertone-oss-archive/supertonic-3",
+      "source_note": "المستودع مؤرشف (أغسطس 2026) لكن الأوزان تعمل؛ اخترنا M2 بعد قياس F0 للأصوات M1–M5.",
+      "tone": "#67d6c2",
+      "released": "أبريل 2026",
+      "tasks": [
+        "ar_msa",
+        "ar_tashkeel",
+        "ar_numbers",
+        "ar_code_switch",
+        "ar_long",
+        "en_core",
+        "en_numbers",
+        "en_long",
+        "en_expressive"
+      ]
+    },
+    "error": null,
+    "elapsed_s": 34.83
+  },
+  "kokoro_82m": {
+    "model_id": "kokoro_82m",
+    "runner": "audiocpp",
+    "load_ms": 1214.94,
+    "total_wall_s": 36.394,
+    "peak_rss_mb": 1562.0,
+    "warmups": [
+      {
+        "wav": "results\\raw\\kokoro_82m\\_warmup_en.wav",
+        "wall_ms": 2610.26,
+        "audio_duration_s": 3.825,
+        "sample_rate": 24000,
+        "rtf": 0.6824,
+        "seed": 42
+      }
+    ],
+    "tasks": {
+      "en_core": {
+        "wav": "results\\raw\\kokoro_82m\\en_core.wav",
+        "wall_ms": 5318.54,
+        "audio_duration_s": 7.625,
+        "sample_rate": 24000,
+        "rtf": 0.6975,
+        "seed": 42
+      },
+      "en_numbers": {
+        "wav": "results\\raw\\kokoro_82m\\en_numbers.wav",
+        "wall_ms": 8302.85,
+        "audio_duration_s": 10.85,
+        "sample_rate": 24000,
+        "rtf": 0.7652,
+        "seed": 42
+      },
+      "en_long": {
+        "wav": "results\\raw\\kokoro_82m\\en_long.wav",
+        "wall_ms": 13284.6,
+        "audio_duration_s": 16.55,
+        "sample_rate": 24000,
+        "rtf": 0.8027,
+        "seed": 42
+      },
+      "en_expressive": {
+        "wav": "results\\raw\\kokoro_82m\\en_expressive.wav",
+        "wall_ms": 5663.05,
+        "audio_duration_s": 6.975,
+        "sample_rate": 24000,
+        "rtf": 0.8119,
+        "seed": 42
+      }
+    },
+    "meta": {
+      "name": "Kokoro 82M",
+      "name_ar": "كوكورو 82M",
+      "vendor": "hexgrad",
+      "params": "82M",
+      "languages": [
+        "en"
+      ],
+      "voice": "am_onyx",
+      "voice_id": "am_onyx",
+      "license": "Apache 2.0",
+      "commercial": true,
+      "cloning": "لا",
+      "runtime": "audio.cpp 0.9.10 · GGUF Q8_0 + eSpeak-ng · CPU",
+      "url": "https://huggingface.co/hexgrad/Kokoro-82M",
+      "source_note": "لا يدعم العربية؛ يُستخدم كخط أساس إنجليزي خفيف. يتطلب مكتبة eSpeak-ng للتحويل الصوتي.",
+      "tone": "#8fb8ff",
+      "released": "يناير 2025",
+      "tasks": [
+        "en_core",
+        "en_numbers",
+        "en_long",
+        "en_expressive"
+      ]
+    },
+    "error": null,
+    "elapsed_s": 36.4
+  },
+  "tiny_voca_ar": {
+    "model_id": "tiny_voca_ar",
+    "load_ms": 1721.94,
+    "warmup_ms": 877.07,
+    "voice": "a000 (single synthetic MSA voice)",
+    "tasks": {
+      "ar_msa": {
+        "wav": "results\\raw\\tiny_voca_ar\\ar_msa.wav",
+        "wall_ms": 9236.113,
+        "audio_duration_s": 11.1787,
+        "sample_rate": 24000,
+        "rtf": 0.8262,
+        "seed": null,
+        "diacritized": "الذَّكَاءُ الِاصْطِنَاعِيُّ يُغَيِّرُ طَرِيقَةَ عَمَلِ الشَّرِكَاتِ لَكِنَّ النَّجَاحَ الْحَقِيقِيَّ يَبْدَأُ مِنْ فَهْمِ الْإِنْسَانِ وَاحْتِيَاجَاتِهِ قَبْلَ كِتَابَةِ أَيِّ سَطْرٍ بَرْمَجِيٍّ"
+      },
+      "ar_tashkeel": {
+        "wav": "results\\raw\\tiny_voca_ar\\ar_tashkeel.wav",
+        "wall_ms": 3551.035,
+        "audio_duration_s": 5.4507,
+        "sample_rate": 24000,
+        "rtf": 0.6515,
+        "seed": null,
+        "diacritized": "الْعِلْمُ نُورٌ وَالْجَهْلُ ظَلَامٌ وَمَنْ جَدَّ وَجَدَّ وَمَنْ زَرَعَ حَصَدَ"
+      },
+      "ar_numbers": {
+        "wav": "results\\raw\\tiny_voca_ar\\ar_numbers.wav",
+        "wall_ms": 8619.598,
+        "audio_duration_s": 13.2587,
+        "sample_rate": 24000,
+        "rtf": 0.6501,
+        "seed": null,
+        "diacritized": "حَضَرَ ثَلَاثَةُ آلَافٍ وَخَمْسُمِائَةٍ زَائِرٌ يَوْمَ خَمْسَةَ عَشَرَ مَارِسٌ أَلْفَانِ وَسِتَّةٌ وَعِشْرُونَ وَبَلَغَتْ الْإِيرَادَاتُ مِائَةً وَخَمْسَةً وَعِشْرُونَ أَلْفٌ وَسَبْعُمِائَةٍ وَخَمْسُونَ رِيَالًا"
+      },
+      "ar_code_switch": {
+        "wav": "results\\raw\\tiny_voca_ar\\ar_code_switch.wav",
+        "wall_ms": 4655.597,
+        "audio_duration_s": 6.816,
+        "sample_rate": 24000,
+        "rtf": 0.683,
+        "seed": null,
+        "diacritized": "عِنْدِي السَّاعَةَ ثَلَاثَةٌ ثَلَاثُونَ مَعَ ال بِخُصُوصِ ال الْجَدِيدِ خَلَّيْنَا نَأْجُلُ ال لُيُومَ الْخَمِيسِ"
+      },
+      "ar_long": {
+        "wav": "results\\raw\\tiny_voca_ar\\ar_long.wav",
+        "wall_ms": 15741.702,
+        "audio_duration_s": 19.8853,
+        "sample_rate": 24000,
+        "rtf": 0.7916,
+        "seed": null,
+        "diacritized": "فِي صَبَاحِ هَادِئٍ خَرَجَ الْبَاحِثُ مِنْ مُخْتَبَرِهِ الصَّغِيرِ حَامِلًا دَفْتَرًا مَلِيئًا بِالْمُلَاحَظَاتِ كَانَ يَعْلَمُ أَنَّ الطَّرِيقَ إلَى حَلِّ الْمُشْكِلَةِ طَوِيلٌ لَكِنَّهُ كَانَ وَاثِقًا أَنَّ الصَّبْرَ وَالتَّجْرِبَةَ سَيَقُودَانِهِ إِلَى الْإِجَابَةِ الصَّحِيحَةِ فَبَدَأَ يَوْمَهُ بِابْتِسَامَةٍ وَأَمَلٍ جَدِيدٍ"
+      }
+    },
+    "runner": "worker",
+    "total_wall_s": 45.091,
+    "peak_rss_mb": 347.8,
+    "meta": {
+      "name": "tiny-voca-arabic",
+      "name_ar": "تايني فوكا — العربية",
+      "vendor": "oddadmix",
+      "params": "4.5M",
+      "languages": [
+        "ar"
+      ],
+      "voice": "a000 (صوت فصحى واحد)",
+      "voice_id": "a000",
+      "license": "Apache 2.0",
+      "commercial": true,
+      "cloning": "لا",
+      "runtime": "ONNX Runtime · 21MB · CATT diacritizer · CPU",
+      "url": "https://huggingface.co/oddadmix/tiny-voca-arabic",
+      "source_note": "النموذج 21MB، لكن معه مشكّل CATT (~86MB) الذي يضيف زمنًا على CPU.",
+      "tone": "#d5a6ff",
+      "released": "نوفمبر 2026",
+      "tasks": [
+        "ar_msa",
+        "ar_tashkeel",
+        "ar_numbers",
+        "ar_code_switch",
+        "ar_long"
+      ]
+    },
+    "error": null,
+    "elapsed_s": 45.1
+  },
+  "audar_flash": {
+    "model_id": "audar_flash",
+    "load_ms": 35533.92,
+    "warmup_ms": 12335.4,
+    "voice": "demo_male_1 (built-in synthetic voice, zero-shot clone)",
+    "reference_audio": "models\\audar-flash\\samples\\demo_male_3_source.wav",
+    "reference_text": "يا هلا والله شفيك بعد الحفل اللي صار في نون؟ سمعت إن واحد من الجمهور صار يتنبأ بالمستقبل بعد سماع الناي.",
+    "quantization": "GGUF Q4_K_M",
+    "tasks": {
+      "ar_msa": {
+        "wav": "results\\raw\\audar_flash\\ar_msa.wav",
+        "wall_ms": 23831.217,
+        "audio_duration_s": 13.56,
+        "sample_rate": 24000,
+        "rtf": 1.7575,
+        "codes": 678,
+        "seed": 42
+      },
+      "ar_tashkeel": {
+        "wav": "results\\raw\\audar_flash\\ar_tashkeel.wav",
+        "wall_ms": 12958.849,
+        "audio_duration_s": 7.12,
+        "sample_rate": 24000,
+        "rtf": 1.8201,
+        "codes": 356,
+        "seed": 42
+      },
+      "ar_numbers": {
+        "wav": "results\\raw\\audar_flash\\ar_numbers.wav",
+        "wall_ms": 72579.36,
+        "audio_duration_s": 40.0,
+        "sample_rate": 24000,
+        "rtf": 1.8145,
+        "codes": 2000,
+        "seed": 42
+      },
+      "ar_code_switch": {
+        "wav": "results\\raw\\audar_flash\\ar_code_switch.wav",
+        "wall_ms": 23899.978,
+        "audio_duration_s": 14.1,
+        "sample_rate": 24000,
+        "rtf": 1.695,
+        "codes": 705,
+        "seed": 42
+      },
+      "ar_long": {
+        "wav": "results\\raw\\audar_flash\\ar_long.wav",
+        "wall_ms": 47181.415,
+        "audio_duration_s": 26.56,
+        "sample_rate": 24000,
+        "rtf": 1.7764,
+        "codes": 1328,
+        "seed": 42
+      },
+      "en_core": {
+        "wav": "results\\raw\\audar_flash\\en_core.wav",
+        "wall_ms": 15500.289,
+        "audio_duration_s": 9.08,
+        "sample_rate": 24000,
+        "rtf": 1.7071,
+        "codes": 454,
+        "seed": 42
+      },
+      "en_numbers": {
+        "wav": "results\\raw\\audar_flash\\en_numbers.wav",
+        "wall_ms": 26693.438,
+        "audio_duration_s": 15.5,
+        "sample_rate": 24000,
+        "rtf": 1.7222,
+        "codes": 775,
+        "seed": 42
+      },
+      "en_long": {
+        "wav": "results\\raw\\audar_flash\\en_long.wav",
+        "wall_ms": 36864.068,
+        "audio_duration_s": 21.3,
+        "sample_rate": 24000,
+        "rtf": 1.7307,
+        "codes": 1065,
+        "seed": 42
+      },
+      "en_expressive": {
+        "wav": "results\\raw\\audar_flash\\en_expressive.wav",
+        "wall_ms": 17108.525,
+        "audio_duration_s": 10.18,
+        "sample_rate": 24000,
+        "rtf": 1.6806,
+        "codes": 509,
+        "seed": 42
+      }
+    },
+    "runner": "worker",
+    "total_wall_s": 329.113,
+    "peak_rss_mb": 5245.4,
+    "meta": {
+      "name": "Audar-TTS-V1-Flash",
+      "name_ar": "أودار فلاش",
+      "vendor": "AudarAI",
+      "params": "553M",
+      "languages": [
+        "ar",
+        "en"
+      ],
+      "voice": "demo_male_3 (استنساخ)",
+      "voice_id": "demo_male_3",
+      "license": "AudarAI Open License v1.0",
+      "commercial": true,
+      "cloning": "نعم — 5–15 ثانية",
+      "runtime": "llama.cpp GGUF Q4_K_M + NeuCodec · CPU",
+      "url": "https://huggingface.co/audarai/Audar-TTS-V1-Flash",
+      "source_note": "استنساخ من عيّنة صوت deep male اصطناعية من معرض Audar (demo_male_3، 13.4ث)؛ التوليد والترميز على CPU.",
+      "tone": "#ff8b7a",
+      "released": "يوليو 2026",
+      "tasks": [
+        "ar_msa",
+        "ar_tashkeel",
+        "ar_numbers",
+        "ar_code_switch",
+        "ar_long",
+        "en_core",
+        "en_numbers",
+        "en_long",
+        "en_expressive"
+      ]
+    },
+    "error": null,
+    "elapsed_s": 329.12
+  },
+  "fasih_tts_v1": {
+    "model_id": "fasih_tts_v1",
+    "load_ms": 22001.52,
+    "warmup_ms": 35431.09,
+    "voice": "single built-in MSA male voice (news-anchor style)",
+    "tasks": {
+      "ar_msa": {
+        "wav": "results\\raw\\fasih_tts_v1\\ar_msa.wav",
+        "wall_ms": 148400.294,
+        "audio_duration_s": 11.7013,
+        "sample_rate": 24000,
+        "rtf": 12.6823,
+        "seed": null
+      },
+      "ar_tashkeel": {
+        "wav": "results\\raw\\fasih_tts_v1\\ar_tashkeel.wav",
+        "wall_ms": 36437.765,
+        "audio_duration_s": 5.7493,
+        "sample_rate": 24000,
+        "rtf": 6.3377,
+        "seed": null
+      },
+      "ar_numbers": {
+        "wav": "results\\raw\\fasih_tts_v1\\ar_numbers.wav",
+        "wall_ms": 287223.744,
+        "audio_duration_s": 11.8827,
+        "sample_rate": 24000,
+        "rtf": 24.1717,
+        "seed": null
+      },
+      "ar_code_switch": {
+        "wav": "results\\raw\\fasih_tts_v1\\ar_code_switch.wav",
+        "wall_ms": 64988.511,
+        "audio_duration_s": 10.2613,
+        "sample_rate": 24000,
+        "rtf": 6.3333,
+        "seed": null
+      },
+      "ar_long": {
+        "wav": "results\\raw\\fasih_tts_v1\\ar_long.wav",
+        "wall_ms": 91202.372,
+        "audio_duration_s": 17.9627,
+        "sample_rate": 24000,
+        "rtf": 5.0773,
+        "seed": null
+      }
+    },
+    "runner": "worker",
+    "total_wall_s": 701.007,
+    "peak_rss_mb": 4154.0,
+    "meta": {
+      "name": "Fasih-TTS-V1",
+      "name_ar": "فصيح — V1",
+      "vendor": "NightPrince",
+      "params": "467M",
+      "languages": [
+        "ar"
+      ],
+      "voice": "Muslim (صوت مذيع فصحى ثابت)",
+      "voice_id": "muslim",
+      "license": "CPML (غير تجاري)",
+      "commercial": false,
+      "cloning": "لا (صوت واحد)",
+      "runtime": "Coqui XTTS-v2 · PyTorch CPU",
+      "url": "https://huggingface.co/NightPrince/Fasih-TTS-V1",
+      "source_note": "أفضل صوت فصحى رجالي جاهز في الاختبار، لكنه ثقيل على CPU وغير تجاري.",
+      "tone": "#f5d77a",
+      "released": "2026",
+      "tasks": [
+        "ar_msa",
+        "ar_tashkeel",
+        "ar_numbers",
+        "ar_code_switch",
+        "ar_long"
+      ]
+    },
+    "error": null,
+    "elapsed_s": 701.02
+  }
+}

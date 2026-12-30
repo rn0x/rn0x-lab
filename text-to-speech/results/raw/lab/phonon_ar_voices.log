@@ -1,0 +1,32 @@
+family=gradium_phonon
+task=tts
+mode=offline
+request_index=0
+request_id=phonon_ar_ammar
+[TIMING] request.phonon_ar_ammar.wall_ms 2176.58
+audio_out=C:\Users\rn0x\Documents\Default Project\Text-to-Speech\results\raw\lab\phonon_ar_ammar.wav
+metrics[phonon_ar_ammar].wall_ms=2176.58
+metrics[phonon_ar_ammar].memory.peak_rss_mb=454
+metrics[phonon_ar_ammar].memory.peak_footprint_mb=2620
+metrics[phonon_ar_ammar].memory.peak_footprint_source=windows_commit
+metrics[phonon_ar_ammar].audio_duration_ms=8720
+metrics[phonon_ar_ammar].rtf=0.249607
+metrics[phonon_ar_ammar].x_realtime=4.00629
+metrics[phonon_ar_ammar].audio_duration_source=output
+metrics[phonon_ar_ammar].sample_rate=24000
+metrics[phonon_ar_ammar].channels=1
+request_index=1
+request_id=phonon_ar_suhaib
+[TIMING] request.phonon_ar_suhaib.wall_ms 2882.43
+audio_out=C:\Users\rn0x\Documents\Default Project\Text-to-Speech\results\raw\lab\phonon_ar_suhaib.wav
+metrics[phonon_ar_suhaib].wall_ms=2882.43
+metrics[phonon_ar_suhaib].memory.peak_rss_mb=455
+metrics[phonon_ar_suhaib].memory.peak_footprint_mb=2622
+metrics[phonon_ar_suhaib].memory.peak_footprint_source=windows_commit
+metrics[phonon_ar_suhaib].audio_duration_ms=8720
+metrics[phonon_ar_suhaib].rtf=0.330554
+metrics[phonon_ar_suhaib].x_realtime=3.02522
+metrics[phonon_ar_suhaib].audio_duration_source=output
+metrics[phonon_ar_suhaib].sample_rate=24000
+metrics[phonon_ar_suhaib].channels=1
+load_backend: loaded CPU backend from C:\Users\rn0x\Documents\Default Project\Text-to-Speech\tools\audio.cpp\ggml-cpu-alderlake.dll

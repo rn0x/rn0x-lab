@@ -1,0 +1,82 @@
+{
+  "phonon_ar_bilal": {
+    "wav": "results\\raw\\lab\\phonon_ar_bilal.wav",
+    "wall_ms": 3393.24,
+    "audio_duration_ms": 8960.0,
+    "voice": "bilal",
+    "lang": "ar",
+    "key": "gradium_phonon:bilal"
+  },
+  "phonon_ar_ammar": {
+    "wav": "results\\raw\\lab\\phonon_ar_ammar.wav",
+    "wall_ms": 3383.51,
+    "audio_duration_ms": 8720.0,
+    "voice": "ammar",
+    "lang": "ar",
+    "key": "gradium_phonon:ammar"
+  },
+  "phonon_ar_suhaib": {
+    "wav": "results\\raw\\lab\\phonon_ar_suhaib.wav",
+    "wall_ms": 3630.38,
+    "audio_duration_ms": 8880.0,
+    "voice": "suhaib",
+    "lang": "ar",
+    "key": "gradium_phonon:suhaib"
+  },
+  "phonon_en_preston": {
+    "wav": "results\\raw\\lab\\phonon_en_preston.wav",
+    "wall_ms": 2539.94,
+    "audio_duration_ms": 7600.0,
+    "voice": "preston",
+    "lang": "en",
+    "key": "gradium_phonon:preston"
+  },
+  "phonon_en_sterling": {
+    "wav": "results\\raw\\lab\\phonon_en_sterling.wav",
+    "wall_ms": 2068.47,
+    "audio_duration_ms": 6720.0,
+    "voice": "sterling",
+    "lang": "en",
+    "key": "gradium_phonon:sterling"
+  },
+  "phonon_en_trevor": {
+    "wav": "results\\raw\\lab\\phonon_en_trevor.wav",
+    "wall_ms": 2359.3,
+    "audio_duration_ms": 7440.0,
+    "voice": "trevor",
+    "lang": "en",
+    "key": "gradium_phonon:trevor"
+  },
+  "supertonic_ar_m2": {
+    "wav": "results\\raw\\lab\\supertonic_ar_m2.wav",
+    "wall_ms": 3628.48,
+    "audio_duration_ms": 12211.6,
+    "voice": "M2",
+    "lang": "ar",
+    "key": "supertonic:M2"
+  },
+  "supertonic_ar_m5": {
+    "wav": "results\\raw\\lab\\supertonic_ar_m5.wav",
+    "wall_ms": 3725.61,
+    "audio_duration_ms": 12445.9,
+    "voice": "M5",
+    "lang": "ar",
+    "key": "supertonic:M5"
+  },
+  "supertonic_en_m2": {
+    "wav": "results\\raw\\lab\\supertonic_en_m2.wav",
+    "wall_ms": 2588.09,
+    "audio_duration_ms": 7794.78,
+    "voice": "M2",
+    "lang": "en",
+    "key": "supertonic:M2"
+  },
+  "supertonic_en_m5": {
+    "wav": "results\\raw\\lab\\supertonic_en_m5.wav",
+    "wall_ms": 2682.7,
+    "audio_duration_ms": 7944.33,
+    "voice": "M5",
+    "lang": "en",
+    "key": "supertonic:M5"
+  }
+}

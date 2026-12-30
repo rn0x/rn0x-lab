@@ -1,0 +1,18 @@
+{
+  "requests": [
+    {
+      "id": "supertonic_ar_m5",
+      "text": "الذكاء الاصطناعي يغيّر طريقة عمل الشركات، لكن النجاح الحقيقي يبدأ من فهم الإنسان واحتياجاته قبل كتابة أي سطر برمجي.",
+      "language": "ar",
+      "voice_id": "M5",
+      "seed": 42
+    },
+    {
+      "id": "supertonic_en_m5",
+      "text": "Artificial intelligence is changing how companies work, but real success starts with understanding people and their needs.",
+      "language": "en",
+      "voice_id": "M5",
+      "seed": 42
+    }
+  ]
+}

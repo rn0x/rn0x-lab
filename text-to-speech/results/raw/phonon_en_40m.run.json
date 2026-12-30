@@ -1,0 +1,78 @@
+{
+  "model_id": "phonon_en_40m",
+  "runner": "audiocpp",
+  "load_ms": 750.72,
+  "total_wall_s": 19.795,
+  "peak_rss_mb": 515.0,
+  "warmups": [
+    {
+      "wav": "results\\raw\\phonon_en_40m\\_warmup_en.wav",
+      "wall_ms": 1314.28,
+      "audio_duration_s": 3.28,
+      "sample_rate": 24000,
+      "rtf": 0.4007,
+      "seed": 42
+    }
+  ],
+  "tasks": {
+    "en_core": {
+      "wav": "results\\raw\\phonon_en_40m\\en_core.wav",
+      "wall_ms": 3062.99,
+      "audio_duration_s": 7.44,
+      "sample_rate": 24000,
+      "rtf": 0.4117,
+      "seed": 42
+    },
+    "en_numbers": {
+      "wav": "results\\raw\\phonon_en_40m\\en_numbers.wav",
+      "wall_ms": 4769.43,
+      "audio_duration_s": 10.16,
+      "sample_rate": 24000,
+      "rtf": 0.4694,
+      "seed": 42
+    },
+    "en_long": {
+      "wav": "results\\raw\\phonon_en_40m\\en_long.wav",
+      "wall_ms": 7031.1,
+      "audio_duration_s": 17.04,
+      "sample_rate": 24000,
+      "rtf": 0.4126,
+      "seed": 42
+    },
+    "en_expressive": {
+      "wav": "results\\raw\\phonon_en_40m\\en_expressive.wav",
+      "wall_ms": 2866.43,
+      "audio_duration_s": 7.84,
+      "sample_rate": 24000,
+      "rtf": 0.3656,
+      "seed": 42
+    }
+  },
+  "meta": {
+    "name": "Phonon 40M English",
+    "name_ar": "فونون 40M — الإنجليزية",
+    "vendor": "Gradium",
+    "params": "≈40M",
+    "languages": [
+      "en"
+    ],
+    "voice": "Preston",
+    "voice_id": "preston",
+    "license": "CC BY-NC 4.0",
+    "commercial": false,
+    "cloning": "عبر Gradium Studio (خارجي)",
+    "runtime": "audio.cpp 0.9.10 · GGUF Q8_0 · CPU",
+    "url": "https://huggingface.co/gradium/phonon-40m-en",
+    "source_note": "اختُبر عبر تحويل GGUF الرسمي من audio.cpp.",
+    "tone": "#f0b35b",
+    "released": "أكتوبر 2026",
+    "tasks": [
+      "en_core",
+      "en_numbers",
+      "en_long",
+      "en_expressive"
+    ]
+  },
+  "error": null,
+  "elapsed_s": 19.8
+}

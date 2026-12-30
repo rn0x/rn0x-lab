@@ -1,0 +1,92 @@
+{
+  "model_id": "audar_flash",
+  "load_ms": 35533.92,
+  "warmup_ms": 12335.4,
+  "voice": "demo_male_1 (built-in synthetic voice, zero-shot clone)",
+  "reference_audio": "models\\audar-flash\\samples\\demo_male_3_source.wav",
+  "reference_text": "يا هلا والله شفيك بعد الحفل اللي صار في نون؟ سمعت إن واحد من الجمهور صار يتنبأ بالمستقبل بعد سماع الناي.",
+  "quantization": "GGUF Q4_K_M",
+  "tasks": {
+    "ar_msa": {
+      "wav": "results\\raw\\audar_flash\\ar_msa.wav",
+      "wall_ms": 23831.217,
+      "audio_duration_s": 13.56,
+      "sample_rate": 24000,
+      "rtf": 1.7575,
+      "codes": 678,
+      "seed": 42
+    },
+    "ar_tashkeel": {
+      "wav": "results\\raw\\audar_flash\\ar_tashkeel.wav",
+      "wall_ms": 12958.849,
+      "audio_duration_s": 7.12,
+      "sample_rate": 24000,
+      "rtf": 1.8201,
+      "codes": 356,
+      "seed": 42
+    },
+    "ar_numbers": {
+      "wav": "results\\raw\\audar_flash\\ar_numbers.wav",
+      "wall_ms": 72579.36,
+      "audio_duration_s": 40.0,
+      "sample_rate": 24000,
+      "rtf": 1.8145,
+      "codes": 2000,
+      "seed": 42
+    },
+    "ar_code_switch": {
+      "wav": "results\\raw\\audar_flash\\ar_code_switch.wav",
+      "wall_ms": 23899.978,
+      "audio_duration_s": 14.1,
+      "sample_rate": 24000,
+      "rtf": 1.695,
+      "codes": 705,
+      "seed": 42
+    },
+    "ar_long": {
+      "wav": "results\\raw\\audar_flash\\ar_long.wav",
+      "wall_ms": 47181.415,
+      "audio_duration_s": 26.56,
+      "sample_rate": 24000,
+      "rtf": 1.7764,
+      "codes": 1328,
+      "seed": 42
+    },
+    "en_core": {
+      "wav": "results\\raw\\audar_flash\\en_core.wav",
+      "wall_ms": 15500.289,
+      "audio_duration_s": 9.08,
+      "sample_rate": 24000,
+      "rtf": 1.7071,
+      "codes": 454,
+      "seed": 42
+    },
+    "en_numbers": {
+      "wav": "results\\raw\\audar_flash\\en_numbers.wav",
+      "wall_ms": 26693.438,
+      "audio_duration_s": 15.5,
+      "sample_rate": 24000,
+      "rtf": 1.7222,
+      "codes": 775,
+      "seed": 42
+    },
+    "en_long": {
+      "wav": "results\\raw\\audar_flash\\en_long.wav",
+      "wall_ms": 36864.068,
+      "audio_duration_s": 21.3,
+      "sample_rate": 24000,
+      "rtf": 1.7307,
+      "codes": 1065,
+      "seed": 42
+    },
+    "en_expressive": {
+      "wav": "results\\raw\\audar_flash\\en_expressive.wav",
+      "wall_ms": 17108.525,
+      "audio_duration_s": 10.18,
+      "sample_rate": 24000,
+      "rtf": 1.6806,
+      "codes": 509,
+      "seed": 42
+    }
+  }
+}
