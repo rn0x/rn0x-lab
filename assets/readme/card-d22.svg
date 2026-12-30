@@ -26,7 +26,7 @@
 
   <text x="26" y="35" font-family="'JetBrains Mono','SFMono-Regular',Consolas,monospace" font-size="11.5" letter-spacing="1.3" fill="#7dd3fc">03 / PROJECT</text>
   <rect x="464" y="19" width="70" height="22" rx="11" fill="#0f2638" stroke="#7dd3fc" stroke-opacity="0.45"/>
-  <text x="499" y="34" text-anchor="middle" font-family="'JetBrains Mono','SFMono-Regular',Consolas,monospace" font-size="10" letter-spacing="1" fill="#7dd3fc">FOLDER</text>
+  <text x="499" y="34" text-anchor="middle" font-family="'JetBrains Mono','SFMono-Regular',Consolas,monospace" font-size="10" letter-spacing="1" fill="#7dd3fc">PAGE</text>
 
   <rect x="26" y="56" width="52" height="52" rx="13" fill="url(#tile)" stroke="#7dd3fc" stroke-opacity="0.45"/>
   <g transform="translate(40.5,71)" fill="none" stroke="#7dd3fc" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
@@ -38,6 +38,6 @@
   <text x="94" y="102" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="13" fill="#8fa3bd">ESP32 + servo mechanism</text>
 
   <line x1="26" y1="124" x2="534" y2="124" stroke="#1c3047"/>
-  <text x="26" y="145" font-family="'JetBrains Mono','SFMono-Regular',Consolas,monospace" font-size="12" fill="#6b819c">nissan-d22-plate-servo/</text>
+  <text x="26" y="145" font-family="'JetBrains Mono','SFMono-Regular',Consolas,monospace" font-size="12" fill="#6b819c">lab.i8x.net/nissan-d22-plate-servo</text>
   <circle cx="518" cy="141" r="3" fill="#7dd3fc"/>
 </svg>

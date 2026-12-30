@@ -33,9 +33,9 @@
 </tr>
 <tr>
 <td width="50%" valign="top" dir="rtl">
-  <a href="nissan-d22-plate-servo/"><img src="assets/readme/card-d22.svg" alt="Nissan D22 Plate Servo" width="100%"></a>
+  <a href="https://lab.i8x.net/nissan-d22-plate-servo/"><img src="assets/readme/card-d22.svg" alt="Nissan D22 Plate Servo" width="100%"></a>
   <p><strong>Nissan D22 Plate Servo</strong><br>التحكم بلوحة سيارة نيسان ددسن D22 عبر سيرفو RDS3218 ولوحة ESP32.</p>
-  <p><a href="nissan-d22-plate-servo/">المجلد</a></p>
+  <p><a href="https://lab.i8x.net/nissan-d22-plate-servo/">الصفحة</a> · <a href="nissan-d22-plate-servo/">المجلد</a></p>
 </td>
 <td width="50%" valign="top"></td>
 </tr>

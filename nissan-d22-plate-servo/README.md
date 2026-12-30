@@ -2,6 +2,8 @@
 
 التحكم بلوحة سيارة **نيسان ددسن (Nissan D22)** عبر سيرفو **DSSERVO RDS3218 20KG** ولوحة **ESP32**، مع صفحة تحكم من الجوال عبر شبكة واي فاي خاصة باللوحة (Access Point). يحرّك السيرفو اللوحة بين وضع الظهور تحت الصدام ووضع الإخفاء خلفه.
 
+**الصفحة:** <https://lab.i8x.net/nissan-d22-plate-servo/>
+
 <img src="media/photos/01-servo-bracket-install.jpg" width="320" alt="السيرفو والبراكيت مثبتان خلف الصدام">
 
 ## الفكرة
@@ -76,11 +78,23 @@
 
 ## الفيديو
 
-| الفيديو | الوصف |
-|---|---|
-| [حركة اللوحة — لقطة أمامية قريبة](media/videos/01-front-plate-motion-closeup.mp4) | اللوحة تظهر من تحت الصدام وتختفي (5 ثوانٍ) |
-| [الآلية من الجانب](media/videos/02-plate-mechanism-side-view.mp4) | الأسلاك وحركة اللوحة جانب الصدام (6 ثوانٍ) |
-| [ظهور اللوحة واختفاؤها من بعيد](media/videos/03-plate-show-hide-front-view.mp4) | لقطة أوسع للسيارة أثناء حركة اللوحة (14 ثانية) |
+معاينات متحركة (GIF) — اضغط على أي معاينة لتشغيل الفيديو الكامل بصيغة MP4:
+
+<table>
+<tr>
+<td width="33%" align="center"><a href="media/videos/03-plate-show-hide-front-view.mp4"><img src="media/videos/previews/03-plate-show-hide-front-view.gif" alt="ظهور اللوحة واختفاؤها من بعيد" width="240"></a><br><sub>ظهور اللوحة واختفاؤها — من بعيد</sub></td>
+<td width="33%" align="center"><a href="media/videos/01-front-plate-motion-closeup.mp4"><img src="media/videos/previews/01-front-plate-motion-closeup.gif" alt="حركة اللوحة — لقطة قريبة" width="240"></a><br><sub>حركة اللوحة — لقطة قريبة</sub></td>
+<td width="33%" align="center"><a href="media/videos/02-plate-mechanism-side-view.mp4"><img src="media/videos/previews/02-plate-mechanism-side-view.gif" alt="آلية السيرفو من الجانب" width="240"></a><br><sub>الآلية من الجانب</sub></td>
+</tr>
+</table>
+
+| الفيديو الكامل (MP4) | المدة | الحجم |
+|---|---|---|
+| [ظهور اللوحة واختفاؤها — من بعيد](media/videos/03-plate-show-hide-front-view.mp4) | 14 ثانية | 1.0 MB |
+| [حركة اللوحة — لقطة قريبة](media/videos/01-front-plate-motion-closeup.mp4) | 5.5 ثانية | 243 KB |
+| [آلية السيرفو من الجانب](media/videos/02-plate-mechanism-side-view.mp4) | 6 ثوانٍ | 683 KB |
+
+> الفيديوهات مضغوطة بصيغة H.264 (بجودة مناسبة للتوثيق) وتُشغَّل مباشرة من صفحة المشروع: <https://lab.i8x.net/nissan-d22-plate-servo/#videos>
 
 ## بنية المجلد
 
@@ -88,13 +102,18 @@
 nissan-d22-plate-servo/
 ├── project.json
 ├── README.md
+├── index.html            # صفحة المشروع على lab.i8x.net
 ├── firmware/
 │   ├── README.md
 │   └── servo_esp32/
 │       └── servo_esp32.ino
 └── media/
-    ├── photos/   8 صور (القطع، صفحة التحكم، مخطط التوصيل، التثبيت)
-    └── videos/   3 فيديوهات لحركة اللوحة
+    ├── og-cover.jpg      # صورة المشاركة (SEO / Open Graph)
+    ├── photos/           # 8 صور (القطع، صفحة التحكم، المخطط، التثبيت)
+    └── videos/
+        ├── *.mp4         # 3 فيديوهات مضغوطة H.264
+        ├── previews/     # معاينات GIF للتوثيق
+        └── posters/      # صور غلاف للفيديوهات
 ```
 
 ## ملاحظات

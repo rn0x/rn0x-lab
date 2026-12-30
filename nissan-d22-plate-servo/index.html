@@ -1,0 +1,531 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Nissan D22 Plate Servo — ESP32 وتحكم لوحة السيارة | rn0x-lab</title>
+<meta name="description" content="مشروع التحكم بلوحة سيارة نيسان ددسن D22 عبر ESP32 وسيرفو DSSERVO RDS3218 20KG: فيديوهات، صور، الأدوات، مخطط التوصيل، وكود Arduino كامل مع صفحة تحكم عبر الواي فاي.">
+<meta name="keywords" content="نيسان ددسن, Nissan D22, ESP32, سيرفو, RDS3218, DSSERVO, لوحة سيارة, تحكم باللوحة, license plate servo, Arduino, Wi-Fi, IoT, رنكس لاب, rn0x-lab">
+<meta name="author" content="rn0x">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta name="theme-color" content="#060911">
+<link rel="canonical" href="https://lab.i8x.net/nissan-d22-plate-servo/">
+<meta property="og:locale" content="ar_AR">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="rn0x-lab">
+<meta property="og:title" content="Nissan D22 Plate Servo — ESP32 وتحكم لوحة السيارة">
+<meta property="og:description" content="التحكم بلوحة سيارة نيسان ددسن D22 عبر سيرفو RDS3218 ولوحة ESP32: فيديوهات، صور، مخطط التوصيل، وكود Arduino مع صفحة تحكم عبر الواي فاي.">
+<meta property="og:url" content="https://lab.i8x.net/nissan-d22-plate-servo/">
+<meta property="og:image" content="https://lab.i8x.net/nissan-d22-plate-servo/media/og-cover.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Nissan D22 Plate Servo — مخطط توصيل ESP32 والسيرفو ومحوّل 5V 3A">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Nissan D22 Plate Servo — ESP32 وتحكم لوحة السيارة">
+<meta name="twitter:description" content="التحكم بلوحة سيارة نيسان ددسن D22 عبر سيرفو RDS3218 ولوحة ESP32 مع صفحة تحكم عبر الواي فاي.">
+<meta name="twitter:image" content="https://lab.i8x.net/nissan-d22-plate-servo/media/og-cover.jpg">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230b1220'/%3E%3Cpath d='M14 44V20h7l12 15V20h7v24h-7L21 29v15z' fill='%235eead4'/%3E%3Ccircle cx='47' cy='40' r='5' fill='%23fbbf24'/%3E%3C/svg%3E">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebPage",
+      "@id": "https://lab.i8x.net/nissan-d22-plate-servo/#webpage",
+      "url": "https://lab.i8x.net/nissan-d22-plate-servo/",
+      "name": "Nissan D22 Plate Servo — ESP32 وتحكم لوحة السيارة",
+      "description": "مشروع التحكم بلوحة سيارة نيسان ددسن D22 عبر ESP32 وسيرفو DSSERVO RDS3218 20KG مع صفحة تحكم عبر الواي فاي.",
+      "inLanguage": "ar",
+      "isPartOf": { "@type": "WebSite", "name": "rn0x-lab", "url": "https://lab.i8x.net/" },
+      "primaryImageOfPage": { "@type": "ImageObject", "url": "https://lab.i8x.net/nissan-d22-plate-servo/media/og-cover.jpg", "width": 1200, "height": 630 },
+      "datePublished": "2026-12-30",
+      "dateModified": "2026-12-30",
+      "mainEntity": { "@id": "https://lab.i8x.net/nissan-d22-plate-servo/#project" }
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://lab.i8x.net/nissan-d22-plate-servo/#project",
+      "name": "Nissan D22 Plate Servo",
+      "alternateName": "التحكم بلوحة نيسان ددسن D22 عبر ESP32",
+      "description": "نظام للتحكم بلوحة سيارة نيسان D22 عبر سيرفو DSSERVO RDS3218 20KG ولوحة ESP32 مع صفحة تحكم من الجوال عبر شبكة واي فاي خاصة.",
+      "url": "https://lab.i8x.net/nissan-d22-plate-servo/",
+      "image": "https://lab.i8x.net/nissan-d22-plate-servo/media/og-cover.jpg",
+      "inLanguage": "ar",
+      "author": { "@type": "Person", "name": "rn0x", "url": "https://github.com/rn0x" },
+      "publisher": { "@type": "Organization", "name": "rn0x-lab", "url": "https://lab.i8x.net/" },
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "keywords": "Nissan D22, نيسان ددسن, ESP32, سيرفو, RDS3218, DSSERVO, license plate, Arduino, Wi-Fi, IoT",
+      "about": ["Nissan D22", "ESP32", "Servo motor", "License plate"],
+      "datePublished": "2026-12-30",
+      "dateModified": "2026-12-30"
+    },
+    {
+      "@type": "VideoObject",
+      "name": "ظهور اللوحة واختفاؤها — Nissan D22",
+      "description": "لقطة أوسع لسيارة نيسان D22 أثناء حركة اللوحة بين الظهور والإخفاء.",
+      "thumbnailUrl": "https://lab.i8x.net/nissan-d22-plate-servo/media/videos/posters/03-plate-show-hide-front-view.jpg",
+      "uploadDate": "2026-12-30T19:00:00+03:00",
+      "duration": "PT13.87S",
+      "contentUrl": "https://lab.i8x.net/nissan-d22-plate-servo/media/videos/03-plate-show-hide-front-view.mp4",
+      "width": 480,
+      "height": 852
+    },
+    {
+      "@type": "VideoObject",
+      "name": "حركة اللوحة — لقطة قريبة",
+      "description": "اللوحة تظهر من تحت الصدام وتختفي — لقطة أمامية قريبة.",
+      "thumbnailUrl": "https://lab.i8x.net/nissan-d22-plate-servo/media/videos/posters/01-front-plate-motion-closeup.jpg",
+      "uploadDate": "2026-12-30T19:00:00+03:00",
+      "duration": "PT5.5S",
+      "contentUrl": "https://lab.i8x.net/nissan-d22-plate-servo/media/videos/01-front-plate-motion-closeup.mp4",
+      "width": 480,
+      "height": 624
+    },
+    {
+      "@type": "VideoObject",
+      "name": "آلية السيرفو من الجانب",
+      "description": "الأسلاك وحركة اللوحة جانب الصدام في سيارة نيسان D22.",
+      "thumbnailUrl": "https://lab.i8x.net/nissan-d22-plate-servo/media/videos/posters/02-plate-mechanism-side-view.jpg",
+      "uploadDate": "2026-12-30T19:00:00+03:00",
+      "duration": "PT6.03S",
+      "contentUrl": "https://lab.i8x.net/nissan-d22-plate-servo/media/videos/02-plate-mechanism-side-view.mp4",
+      "width": 480,
+      "height": 848
+    }
+  ]
+}
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#060911; --panel:#0e1628; --panel-2:#111c33;
+  --line:rgba(148,163,184,.16); --line-strong:rgba(148,163,184,.3);
+  --text:#e8eef7; --muted:#94a3b8; --dim:#64748b;
+  --teal:#5eead4; --sky:#7dd3fc; --amber:#fbbf24;
+  --radius:18px; --maxw:1080px;
+  --font:"IBM Plex Sans Arabic","Segoe UI",Tahoma,Arial,sans-serif;
+  --mono:"JetBrains Mono",ui-monospace,Consolas,monospace;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth; scroll-padding-top:76px}
+body{
+  margin:0; color:var(--text); font-family:var(--font); line-height:1.8;
+  background:
+    radial-gradient(900px 520px at 88% -6%, rgba(94,234,212,.11), transparent 62%),
+    radial-gradient(820px 480px at 6% 2%, rgba(125,211,252,.09), transparent 60%),
+    radial-gradient(700px 420px at 50% 110%, rgba(251,191,36,.06), transparent 60%),
+    var(--bg);
+  -webkit-font-smoothing:antialiased;
+}
+a{color:inherit; text-decoration:none}
+img,video{max-width:100%; display:block}
+.wrap{max-width:var(--maxw); margin-inline:auto; padding-inline:22px}
+::selection{background:rgba(94,234,212,.28)}
+
+/* header */
+header.top{
+  position:sticky; top:0; z-index:30;
+  background:rgba(6,9,17,.82); backdrop-filter:blur(12px);
+  border-bottom:1px solid var(--line);
+}
+.top .wrap{display:flex; align-items:center; justify-content:space-between; gap:16px; min-height:62px}
+.brand{display:flex; align-items:center; gap:10px; font-family:var(--mono); font-weight:600; font-size:1.02rem; letter-spacing:-.02em}
+.brand .mark{width:30px; height:30px; border-radius:9px; display:grid; place-items:center;
+  background:linear-gradient(140deg, rgba(94,234,212,.22), rgba(125,211,252,.10));
+  border:1px solid rgba(94,234,212,.35); color:var(--teal); font-size:.82rem; font-family:var(--mono)}
+.brand small{color:var(--dim); font-weight:400; font-size:.8rem}
+nav.links{display:flex; align-items:center; gap:4px; flex-wrap:wrap}
+nav.links a{font-size:.88rem; color:var(--muted); padding:7px 11px; border-radius:10px; transition:color .15s, background .15s}
+nav.links a:hover{color:var(--text); background:rgba(148,163,184,.10)}
+nav.links a.ext{color:var(--teal); border:1px solid rgba(94,234,212,.25)}
+nav.links a.ext:hover{background:rgba(94,234,212,.10)}
+
+/* hero */
+.hero{padding:70px 0 34px}
+.eyebrow{display:inline-flex; align-items:center; gap:9px; font-size:.82rem; color:var(--teal);
+  border:1px solid rgba(94,234,212,.28); background:rgba(94,234,212,.07);
+  padding:6px 14px; border-radius:999px; font-weight:600}
+.eyebrow .dot{width:7px; height:7px; border-radius:50%; background:var(--teal); box-shadow:0 0 0 4px rgba(94,234,212,.15)}
+h1{font-size:clamp(2rem, 4.8vw, 3.2rem); line-height:1.25; margin:20px 0 12px; font-weight:700; letter-spacing:-.02em}
+h1 .en{font-family:var(--mono); font-size:.95em; background:linear-gradient(100deg, var(--teal), var(--sky) 55%, var(--amber)); -webkit-background-clip:text; background-clip:text; color:transparent}
+.lede{max-width:70ch; color:var(--muted); font-size:clamp(1rem, 1.5vw, 1.1rem); margin:0 0 22px}
+.chips{display:flex; flex-wrap:wrap; gap:9px; list-style:none; margin:0; padding:0}
+.chips li{font-family:var(--mono); font-size:.78rem; color:var(--muted); direction:ltr;
+  border:1px solid var(--line); background:rgba(14,22,40,.62); padding:6px 12px; border-radius:999px}
+.chips li b{color:var(--teal); font-weight:600}
+
+/* sections */
+section.sec{padding:34px 0 6px}
+.sec-head{display:flex; align-items:end; justify-content:space-between; gap:14px; flex-wrap:wrap; margin-bottom:18px}
+.sec-head h2{font-size:clamp(1.3rem, 2.5vw, 1.65rem); margin:0; font-weight:700; letter-spacing:-.01em}
+.sec-head h2 i{font-style:normal; font-family:var(--mono); color:var(--teal); font-size:.72em; margin-inline-end:8px}
+.sec-head p{margin:0; color:var(--dim); font-size:.9rem}
+
+/* cards */
+.card{background:linear-gradient(175deg, rgba(17,28,51,.78), rgba(10,16,32,.78)); border:1px solid var(--line); border-radius:var(--radius); overflow:hidden}
+.grid-2{display:grid; grid-template-columns:repeat(2, minmax(0,1fr)); gap:16px}
+.grid-3{display:grid; grid-template-columns:repeat(3, minmax(0,1fr)); gap:16px}
+
+/* videos */
+.videos{display:grid; grid-template-columns:repeat(3, minmax(0,1fr)); gap:16px}
+.video-card{display:flex; flex-direction:column}
+.video-card video{width:100%; height:440px; background:#04070e; object-fit:contain}
+.video-card .cap{padding:12px 16px 14px}
+.video-card .cap b{display:block; font-size:.98rem; font-weight:600}
+.video-card .cap span{display:block; color:var(--muted); font-size:.84rem; margin-top:2px}
+.video-card .cap a{color:var(--sky); font-size:.8rem; border-bottom:1px dotted rgba(125,211,252,.45)}
+
+/* steps / overview */
+.overview{display:grid; grid-template-columns:repeat(3, minmax(0,1fr)); gap:16px}
+.step{padding:18px 20px; border:1px solid var(--line); border-radius:16px; background:rgba(10,16,32,.5)}
+.step .n{font-family:var(--mono); font-size:.76rem; color:var(--teal); letter-spacing:.08em}
+.step h3{margin:6px 0 4px; font-size:1rem; font-weight:600}
+.step p{margin:0; color:var(--muted); font-size:.88rem}
+
+/* components */
+.parts{display:grid; grid-template-columns:repeat(3, minmax(0,1fr)); gap:16px}
+.part{display:flex; gap:14px; align-items:center; padding:14px; border:1px solid var(--line); border-radius:16px; background:rgba(10,16,32,.5)}
+.part img{width:78px; height:78px; object-fit:cover; border-radius:12px; border:1px solid var(--line); flex:0 0 auto}
+.part .ph{width:78px; height:78px; border-radius:12px; border:1px solid var(--line); flex:0 0 auto; display:grid; place-items:center;
+  font-family:var(--mono); font-size:.85rem; color:var(--amber); background:rgba(251,191,36,.07)}
+.part b{display:block; font-size:.95rem; font-weight:600; line-height:1.45}
+.part span{display:block; color:var(--muted); font-size:.82rem; line-height:1.6}
+
+/* wiring */
+.wiring{display:grid; grid-template-columns:1.05fr .95fr; gap:18px; align-items:start}
+.fig{padding:10px; background:#04070e; border:1px solid var(--line); border-radius:16px}
+.fig img{border-radius:10px; width:100%; height:auto}
+.fig figcaption{padding:8px 6px 2px; color:var(--dim); font-size:.8rem; text-align:center}
+table.tbl{width:100%; border-collapse:collapse; font-size:.9rem}
+.tbl th,.tbl td{text-align:right; padding:10px 12px; border-bottom:1px solid var(--line); vertical-align:top}
+.tbl th{color:var(--dim); font-weight:600; font-size:.8rem; letter-spacing:.02em}
+.tbl td:first-child{color:var(--muted)}
+.tbl tr:last-child td{border-bottom:0}
+.tbl code, code.k{font-family:var(--mono); font-size:.84em; color:var(--sky); background:rgba(125,211,252,.08); padding:2px 6px; border-radius:6px; direction:ltr; display:inline-block}
+.notes{margin:14px 0 0; padding:14px 18px 14px 18px; border:1px dashed rgba(251,191,36,.32); border-radius:14px; background:rgba(251,191,36,.05); color:var(--muted); font-size:.86rem}
+.notes li{margin:4px 0}
+.notes li::marker{color:var(--amber)}
+
+/* gallery */
+.gallery{display:grid; grid-template-columns:repeat(4, minmax(0,1fr)); gap:12px}
+.gallery a{position:relative; display:block; border:1px solid var(--line); border-radius:14px; overflow:hidden; background:#04070e; aspect-ratio:1/1}
+.gallery img{width:100%; height:100%; object-fit:cover; transition:transform .25s ease, opacity .2s}
+.gallery a:hover img{transform:scale(1.04); opacity:.92}
+.gallery .gcap{position:absolute; inset-inline:0; bottom:0; padding:22px 10px 8px; font-size:.78rem; color:#e2e8f0;
+  background:linear-gradient(180deg, transparent, rgba(3,6,12,.85))}
+.gallery a.tall{grid-row:span 2; aspect-ratio:auto}
+.gallery a.tall img{height:100%}
+
+/* code */
+.codebox{background:#04070e; border:1px solid var(--line); border-radius:14px; padding:16px 18px; overflow-x:auto; direction:ltr; text-align:left;
+  font-family:var(--mono); font-size:.84rem; line-height:1.85; color:#cbd5e1}
+.codebox .c{color:#64748b}.codebox .s{color:#fbbf24}.codebox .k{color:#7dd3fc}.codebox .n{color:#5eead4}
+ol.steps{margin:0; padding-inline-start:20px; color:var(--muted); font-size:.92rem}
+ol.steps li{margin:6px 0}
+ol.steps b{color:var(--text); font-weight:600}
+.btn-row{display:flex; flex-wrap:wrap; gap:10px; margin-top:16px}
+.btn{display:inline-flex; align-items:center; gap:8px; font-weight:600; font-size:.9rem; padding:10px 16px; border-radius:12px; transition:background .15s, border-color .15s}
+.btn.primary{background:linear-gradient(135deg, var(--teal), var(--sky)); color:#04121a}
+.btn.ghost{color:var(--muted); border:1px solid var(--line-strong)}
+.btn.ghost:hover{color:var(--text); background:rgba(148,163,184,.08)}
+.btn.primary:hover{filter:brightness(1.06)}
+a:focus-visible, video:focus-visible{outline:2px solid var(--teal); outline-offset:3px; border-radius:12px}
+
+/* footer */
+footer{margin-top:56px; border-top:1px solid var(--line); padding:26px 0 42px; color:var(--dim); font-size:.85rem}
+footer .row{display:flex; align-items:center; justify-content:space-between; gap:14px; flex-wrap:wrap}
+footer .lic{display:flex; flex-wrap:wrap; gap:6px 12px; align-items:center}
+footer a{color:var(--muted)}
+footer a:hover{color:var(--teal)}
+footer .mono{font-family:var(--mono); font-size:.8rem}
+
+@media (max-width: 900px){
+  .videos{grid-template-columns:1fr; max-width:420px; margin-inline:auto}
+  .parts{grid-template-columns:repeat(2, minmax(0,1fr))}
+  .wiring{grid-template-columns:1fr}
+  .gallery{grid-template-columns:repeat(2, minmax(0,1fr))}
+  .overview{grid-template-columns:1fr}
+}
+@media (max-width: 620px){
+  nav.links a:not(.ext){display:none}
+  .hero{padding:48px 0 24px}
+  .parts{grid-template-columns:1fr}
+  .video-card video{height:400px}
+  section.sec{padding-top:26px}
+}
+@media (prefers-reduced-motion: reduce){
+  *{transition:none !important; scroll-behavior:auto !important}
+}
+</style>
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="../" aria-label="rn0x-lab — المكتبة">
+      <span class="mark" aria-hidden="true">r/</span>
+      rn0x<span>.lab</span><small>library</small>
+    </a>
+    <nav class="links" aria-label="أقسام المشروع">
+      <a href="#videos">الفيديو</a>
+      <a href="#tools">الأدوات</a>
+      <a href="#wiring">التوصيل</a>
+      <a href="#gallery">الصور</a>
+      <a href="#code">الكود</a>
+      <a class="ext" href="https://github.com/rn0x/rn0x-lab/tree/main/nissan-d22-plate-servo" target="_blank" rel="noopener">GitHub ↗</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <!-- HERO -->
+  <section class="hero">
+    <div class="wrap">
+      <span class="eyebrow"><span class="dot" aria-hidden="true"></span> مشروع · ESP32 + سيرفو</span>
+      <h1>Nissan D22 <span class="en">Plate Servo</span></h1>
+      <p class="lede">
+        التحكم بلوحة سيارة نيسان ددسن (D22) عبر سيرفو DSSERVO RDS3218 20KG ولوحة ESP32:
+        صفحة تحكم من الجوال عبر شبكة واي فاي خاصة باللوحة، مع ضبط الزوايا والسرعة
+        ومنحنى الحركة والتكرار وحفظ الإعدادات في ذاكرة اللوحة.
+      </p>
+      <ul class="chips" aria-label="ملخص المكوّنات">
+        <li><b>MCU</b> ESP32 DevKit</li>
+        <li><b>SERVO</b> DSSERVO RDS3218 20KG</li>
+        <li><b>POWER</b> 12V → 5V 3A</li>
+        <li><b>CONTROL</b> Wi-Fi AP + Web UI</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- OVERVIEW -->
+  <section class="sec" id="overview">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2><i>01</i> نظرة عامة</h2>
+        <p>فكرة العمل وآلية الحركة.</p>
+      </div>
+      <div class="overview">
+        <div class="step">
+          <span class="n">STEP 01</span>
+          <h3>التثبيت الميكانيكي</h3>
+          <p>سيرفو RDS3218 مثبَّت على براكيت معدني خلف الصدام الأمامي، وذراعه مرتبطة بمحور اللوحة.</p>
+        </div>
+        <div class="step">
+          <span class="n">STEP 02</span>
+          <h3>التحكم عبر الواي فاي</h3>
+          <p>لوحة ESP32 تشغّل شبكة <code class="k">Servo-ESP32</code> وصفحة تحكم على <code class="k">192.168.4.1</code> تعمل من أي متصفح جوال.</p>
+        </div>
+        <div class="step">
+          <span class="n">STEP 03</span>
+          <h3>الحركة والإعدادات</h3>
+          <p>اختر الزاويتين A و B والسرعة ومنحنى الحركة، وفعّل التكرار أو الاتجاه العكسي، واحفظ الإعدادات في ESP32.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- VIDEOS -->
+  <section class="sec" id="videos">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2><i>02</i> الفيديو</h2>
+        <p>ثلاث لقطات لحركة اللوحة والآلية.</p>
+      </div>
+      <div class="videos">
+        <div class="card video-card">
+          <video controls playsinline preload="metadata" poster="media/videos/posters/03-plate-show-hide-front-view.jpg">
+            <source src="media/videos/03-plate-show-hide-front-view.mp4" type="video/mp4">
+            <a href="media/videos/03-plate-show-hide-front-view.mp4">تحميل الفيديو</a>
+          </video>
+          <div class="cap">
+            <b>ظهور اللوحة واختفاؤها</b>
+            <span>لقطة أوسع للسيارة أثناء حركة اللوحة · 14 ثانية</span>
+          </div>
+        </div>
+        <div class="card video-card">
+          <video controls playsinline preload="metadata" poster="media/videos/posters/01-front-plate-motion-closeup.jpg">
+            <source src="media/videos/01-front-plate-motion-closeup.mp4" type="video/mp4">
+            <a href="media/videos/01-front-plate-motion-closeup.mp4">تحميل الفيديو</a>
+          </video>
+          <div class="cap">
+            <b>حركة اللوحة — لقطة قريبة</b>
+            <span>اللوحة تظهر من تحت الصدام وتختفي · 5 ثوانٍ</span>
+          </div>
+        </div>
+        <div class="card video-card">
+          <video controls playsinline preload="metadata" poster="media/videos/posters/02-plate-mechanism-side-view.jpg">
+            <source src="media/videos/02-plate-mechanism-side-view.mp4" type="video/mp4">
+            <a href="media/videos/02-plate-mechanism-side-view.mp4">تحميل الفيديو</a>
+          </video>
+          <div class="cap">
+            <b>الآلية من الجانب</b>
+            <span>الأسلاك وحركة اللوحة جانب الصدام · 6 ثوانٍ</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TOOLS -->
+  <section class="sec" id="tools">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2><i>03</i> الأدوات والمكوّنات</h2>
+        <p>ما استُخدم في تنفيذ المشروع.</p>
+      </div>
+      <div class="parts">
+        <div class="part">
+          <img src="media/photos/07-esp32-devkit.jpg" alt="لوحة ESP32 DevKit" loading="lazy">
+          <div><b>لوحة ESP32 DevKit</b><span>المتحكم الرئيسي: إشارة السيرفو على D18، ونقطة الواي فاي وصفحة الويب.</span></div>
+        </div>
+        <div class="part">
+          <img src="media/photos/04-dsservo-rds3218-20kg.jpg" alt="سيرفو DSSERVO RDS3218 20KG" loading="lazy">
+          <div><b>سيرفو DSSERVO RDS3218</b><span>سيرفو رقمي بعزم 20KG لتحريك اللوحة بين وضعي الظهور والإخفاء.</span></div>
+        </div>
+        <div class="part">
+          <img src="media/photos/01-servo-bracket-install.jpg" alt="البراكيت المعدني والسيرفو مثبتان خلف الصدام" loading="lazy">
+          <div><b>براكيت تثبيت معدني</b><span>يثبّت السيرفو خلف الصدام الأمامي للسيارة.</span></div>
+        </div>
+        <div class="part">
+          <img src="media/photos/06-dc-dc-converter-12v-5v.jpg" alt="محوّل جهد 15W من 12/24V إلى 5V 3A" loading="lazy">
+          <div><b>محوّل جهد 15W DC-DC</b><span>إدخال 12/24V من البطارية ← خرج 5V 3A لتغذية ESP32 والسيرفو.</span></div>
+        </div>
+        <div class="part">
+          <img src="media/photos/05-dupont-jumper-wires.jpg" alt="علبة أسلاك Dupont 20cm" loading="lazy">
+          <div><b>أسلاك Dupont 20cm</b><span>لتوصيل الإشارة والتغذية والأرضي المشترك.</span></div>
+        </div>
+        <div class="part">
+          <span class="ph" aria-hidden="true">12V</span>
+          <div><b>بطارية السيارة 12V</b><span>مصدر الطاقة الداخل إلى المحوّل، والاستخدام النهائي على سيارة نيسان D22.</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- WIRING -->
+  <section class="sec" id="wiring">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2><i>04</i> التوصيل</h2>
+        <p>مخطط التوصيل والربط طرفًا بطرف.</p>
+      </div>
+      <div class="wiring">
+        <figure class="fig" style="margin:0">
+          <a href="media/photos/08-wiring-diagram.jpg" target="_blank" rel="noopener">
+            <img src="media/photos/08-wiring-diagram.jpg" alt="مخطط التوصيل: بطارية 12V ← محوّل 5V 3A ← ESP32 والسيرفو عبر D18" loading="lazy">
+          </a>
+          <figcaption>اضغط على المخطط لفتح الصورة بالحجم الكامل</figcaption>
+        </figure>
+        <div>
+          <div class="card" style="padding:6px 8px">
+            <table class="tbl">
+              <thead><tr><th>الطرف</th><th>يتصل بـ</th></tr></thead>
+              <tbody>
+                <tr><td>بطارية السيارة + (12V)</td><td>مدخل المحوّل DC-DC (+12V)</td></tr>
+                <tr><td>بطارية السيارة − (GND)</td><td>مدخل المحوّل DC-DC (−)</td></tr>
+                <tr><td>خرج المحوّل 5V (+)</td><td><code>VIN</code> في ESP32 + سلك VCC (أحمر) في السيرفو</td></tr>
+                <tr><td>خرج المحوّل GND (−)</td><td><code>GND</code> في ESP32 + سلك GND (بني/أسود) في السيرفو</td></tr>
+                <tr><td>إشارة السيرفو (برتقالي/أصفر)</td><td><code>D18</code> في ESP32</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <ul class="notes">
+            <li>الأرضي مشترك بين ESP32 والسيرفو ومخرج المحوّل.</li>
+            <li>السيرفو RDS3218 يسحب تيارًا كبيرًا (حتى نحو 2.5A)؛ لا تغذِّه من منفذ USB ولا من 5V الخاص بلوحة ESP32.</li>
+            <li>إذا حدثت رجفة أو إعادة تشغيل عند الحركة أضف مكثفًا 470–1000µF بين + و− قرب السيرفو.</li>
+            <li>القيم الافتراضية للنبضات <code>minUs=500</code> و<code>maxUs=2500</code>؛ اضبطها من تبويب «معايرة» إن طنّ السيرفو عند الأطراف.</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- GALLERY -->
+  <section class="sec" id="gallery">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2><i>05</i> الصور</h2>
+        <p>صور المكوّنات، التثبيت، صفحة التحكم، والمخطط.</p>
+      </div>
+      <div class="gallery">
+        <a href="media/photos/01-servo-bracket-install.jpg" target="_blank" rel="noopener"><img src="media/photos/01-servo-bracket-install.jpg" alt="السيرفو والبراكيت مثبتان خلف الصدام" loading="lazy"><span class="gcap">التثبيت خلف الصدام</span></a>
+        <a href="media/photos/02-app-control-tab.jpg" target="_blank" rel="noopener"><img src="media/photos/02-app-control-tab.jpg" alt="تبويب التحكم في صفحة الويب" loading="lazy"><span class="gcap">صفحة التحكم — تحكم</span></a>
+        <a href="media/photos/03-app-motion-tab.jpg" target="_blank" rel="noopener"><img src="media/photos/03-app-motion-tab.jpg" alt="تبويب الحركة في صفحة الويب" loading="lazy"><span class="gcap">صفحة التحكم — الحركة</span></a>
+        <a href="media/photos/04-dsservo-rds3218-20kg.jpg" target="_blank" rel="noopener"><img src="media/photos/04-dsservo-rds3218-20kg.jpg" alt="سيرفو DSSERVO RDS3218 20KG" loading="lazy"><span class="gcap">DSSERVO RDS3218</span></a>
+        <a href="media/photos/05-dupont-jumper-wires.jpg" target="_blank" rel="noopener"><img src="media/photos/05-dupont-jumper-wires.jpg" alt="أسلاك Dupont Jumper Wire 20cm" loading="lazy"><span class="gcap">أسلاك Dupont</span></a>
+        <a href="media/photos/06-dc-dc-converter-12v-5v.jpg" target="_blank" rel="noopener"><img src="media/photos/06-dc-dc-converter-12v-5v.jpg" alt="محوّل جهد 15W من 12/24V إلى 5V 3A" loading="lazy"><span class="gcap">المحوّل 12/24V ← 5V 3A</span></a>
+        <a href="media/photos/07-esp32-devkit.jpg" target="_blank" rel="noopener"><img src="media/photos/07-esp32-devkit.jpg" alt="لوحة ESP32 DevKit" loading="lazy"><span class="gcap">ESP32 DevKit</span></a>
+        <a href="media/photos/08-wiring-diagram.jpg" target="_blank" rel="noopener"><img src="media/photos/08-wiring-diagram.jpg" alt="مخطط التوصيل الكامل" loading="lazy"><span class="gcap">مخطط التوصيل</span></a>
+      </div>
+    </div>
+  </section>
+
+  <!-- CODE -->
+  <section class="sec" id="code">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2><i>06</i> الكود والتشغيل</h2>
+        <p>مكتبة ESP32Servo · Arduino IDE · لوحة ESP32 Dev Module.</p>
+      </div>
+      <div class="grid-2">
+        <div class="card" style="padding:20px 22px">
+          <ol class="steps">
+            <li><b>ثبّت المكتبة:</b> من Arduino IDE ← Library Manager ← ابحث عن <b>ESP32Servo</b> وثبّتها.</li>
+            <li><b>اختر اللوحة:</b> ESP32 Dev Module.</li>
+            <li><b>ارفع الكود:</b> افتح ملف <code class="k">servo_esp32.ino</code> وارفعه على اللوحة.</li>
+            <li><b>اتصل بالشبكة:</b> من الجوال اتصل بـ <code class="k">Servo-ESP32</code> — كلمة المرور <code class="k">12345678</code>.</li>
+            <li><b>افتح الصفحة:</b> <code class="k">http://192.168.4.1</code> أو من إشعار «تسجيل الدخول للشبكة».</li>
+            <li><b>تحكّم:</b> تبويب «تحكم» للتشغيل والإيقاف والاتجاه والتكرار، «الحركة» للزوايا والسرعة والمنحنى، و«معايرة» لحدود النبضات.</li>
+          </ol>
+          <div class="btn-row">
+            <a class="btn primary" href="https://github.com/rn0x/rn0x-lab/blob/main/nissan-d22-plate-servo/firmware/servo_esp32/servo_esp32.ino" target="_blank" rel="noopener">الكود على GitHub ↗</a>
+            <a class="btn ghost" href="https://github.com/rn0x/rn0x-lab/blob/main/nissan-d22-plate-servo/firmware/README.md" target="_blank" rel="noopener">دليل الكود التفصيلي</a>
+          </div>
+        </div>
+        <div class="codebox" aria-label="إعدادات الشبكة والسيرفو في الكود"><span class="c">// إعدادات الشبكة والسيرفو (أعلى الكود)</span>
+<span class="k">const char</span>* AP_SSID = <span class="s">"Servo-ESP32"</span>;
+<span class="k">const char</span>* AP_PASS = <span class="s">"12345678"</span>;
+<span class="k">const uint8_t</span> SERVO_PIN = <span class="n">18</span>;
+
+<span class="c">// وضع التشغيل: نقطة وصول (Access Point)</span>
+WiFi.mode(WIFI_AP);
+WiFi.softAP(AP_SSID, AP_PASS);
+dnsServer.start(<span class="n">53</span>, <span class="s">"*"</span>, WiFi.softAPIP());
+
+<span class="c">// الصفحة تُقدَّم على المنفذ 80: http://192.168.4.1</span></div>
+      </div>
+      <ul class="notes" style="margin-top:16px">
+        <li>يمكن تغيير اسم الشبكة وكلمة المرور من <code>AP_SSID</code> و<code>AP_PASS</code> في أعلى الكود.</li>
+        <li>استخدم النظام ضمن الأنظمة المحلية؛ إخفاء اللوحة أثناء السير في الطرق العامة قد يخالف أنظمة المرور.</li>
+      </ul>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="row">
+      <div class="lic">
+        <span>© 2026 <b style="color:var(--text);font-weight:600">rn0x</b></span>
+        <span>·</span>
+        <span>rn0x-lab · مشروع Nissan D22 Plate Servo</span>
+      </div>
+      <div class="lic">
+        <a href="../">المكتبة</a>
+        <span>·</span>
+        <a href="https://github.com/rn0x/rn0x-lab/tree/main/nissan-d22-plate-servo" target="_blank" rel="noopener">المستودع ↗</a>
+        <span>·</span>
+        <a href="https://github.com/rn0x/rn0x-lab/blob/main/LICENSE" target="_blank" rel="noopener">MIT</a>
+        <span>·</span>
+        <a href="https://github.com/rn0x/rn0x-lab/blob/main/LICENSE-CONTENT" target="_blank" rel="noopener">CC BY 4.0</a>
+        <span>·</span>
+        <span class="mono">lab.i8x.net</span>
+      </div>
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>
