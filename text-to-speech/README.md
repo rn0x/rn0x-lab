@@ -3,9 +3,9 @@
 تقرير اختبار عملي (عربي/إنجليزي) لثمانية نماذج TTS خفيفة على **CPU فقط**، بدون GPU.
 الصفحة النهائية: `index.html` (تعمل محليًا بفتحها في المتصفح، دون سيرفر أو إنترنت).
 
-> 🌐 **التقرير المباشر:** <https://lab.i8x.net/text-to-speech/> · **المصدر:** [rn0x-lab/text-to-speech](https://github.com/rn0x/rn0x-lab/tree/main/text-to-speech)
->
-> **النماذج والأوزان والبيئات والأدوات التنفيذية غير مضمّنة في المستودع** (‎~9GB) — استعدها بأمر واحد عبر `python scripts/download_models.py` وفق [`MODELS.md`](MODELS.md).
+**التقرير المباشر:** <https://lab.i8x.net/text-to-speech/> · **المصدر:** [rn0x-lab/text-to-speech](https://github.com/rn0x/rn0x-lab/tree/main/text-to-speech)
+
+**النماذج والأوزان والبيئات والأدوات التنفيذية غير مضمّنة في المستودع** (‎~9GB) — تُستعاد عبر `python scripts/download_models.py` وفق [`MODELS.md`](MODELS.md).
 
 ## ما تم اختباره
 

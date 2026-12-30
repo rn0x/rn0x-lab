@@ -2,7 +2,7 @@
 
 تقرير بحثي وتقييم عملي مستقل لنماذج ASR الخفيفة التي تدعم العربية والإنجليزية، مع قياس فعلي للدقة (WER/CER) والسرعة على المعالج والذاكرة والحجم.
 
-> 🌐 **التقرير المباشر:** <https://lab.i8x.net/speech-to-text-asr/> · **المصدر:** [rn0x-lab/speech-to-text-asr](https://github.com/rn0x/rn0x-lab/tree/main/speech-to-text-asr)
+**التقرير المباشر:** <https://lab.i8x.net/speech-to-text-asr/> · **المصدر:** [rn0x-lab/speech-to-text-asr](https://github.com/rn0x/rn0x-lab/tree/main/speech-to-text-asr)
 
 - **التقرير الكامل (يعمل محليًا أيضًا):** [`index.html`](index.html) — صفحة عربية RTL تفاعلية برسوم بيانية وبطاقات لكل نموذج وأمثلة حقيقية مع تمييز الأخطاء.
 - **البيانات الخام:** `results/<model>.json` (نص كل مقطع لكل نموذج) و`results/summary.json`.

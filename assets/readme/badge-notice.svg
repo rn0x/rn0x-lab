@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="186" height="30" viewBox="0 0 186 30" role="img" aria-label="Third-party notices">
+  <defs><clipPath id="c"><rect width="186" height="30" rx="7"/></clipPath></defs>
+  <g clip-path="url(#c)">
+    <rect width="76" height="30" fill="#111c31"/>
+    <rect x="76" width="110" height="30" fill="#10283f"/>
+    <rect x="76" width="1" height="30" fill="#1f3a4d"/>
+  </g>
+  <circle cx="13" cy="15" r="3.5" fill="#7dd3fc"/>
+  <text x="24" y="19.2" font-family="'JetBrains Mono','SFMono-Regular',Consolas,monospace" font-size="11" font-weight="600" letter-spacing="0.6" fill="#cbd5e1">NOTICES</text>
+  <text x="86" y="19.2" font-family="'JetBrains Mono','SFMono-Regular',Consolas,monospace" font-size="11" font-weight="600" letter-spacing="0.4" fill="#7dd3fc">THIRD-PARTY</text>
+  <rect x="0.5" y="0.5" width="185" height="29" rx="6.5" fill="none" stroke="#24344f"/>
+</svg>
