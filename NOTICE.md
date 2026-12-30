@@ -69,6 +69,8 @@
 | نصوص الاختبار في `text-to-speech/scripts/prompts.json` | من إعداد المشروع | مرخّصة CC BY 4.0 ضمن محتوى المكتبة |
 | العيّنات الصوتية المرجعية من `audarai/Audar-TTS-V1-Flash` (`samples/`) | تخضع لترخيص النموذج | يحمّلها السكربت إلى `models/audar-flash/samples/` |
 | صور وفيديو مشروع `nissan-d22-plate-servo` | CC BY 4.0 | من إنتاج صاحب المستودع ضمن محتوى المكتبة |
+| مخططات الكتالوج (EPC) في دليل `d22-ka24de-coolant-guide` | حقوقها لأصحابها (Nissan) | صور مرجعية من كتالوج قطع Nissan Frontier/Xterra 1998–2004 (KA24DE) |
+| دليل ومخططات `d22-ka24de-coolant-guide` (غير مخططات EPC) | CC BY 4.0 | ضمن محتوى المكتبة |
 
 ## 5) الخطوط
 
